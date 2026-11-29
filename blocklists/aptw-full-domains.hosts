@@ -1,7 +1,7 @@
 # Title: APT Watch — Full Domain Blocklist
 # Description: All threat domains — merged internal + external feeds
-# Generated: 2026-11-29 12:33:44
-# Entries: 527166
+# Generated: 2026-11-29 18:34:35
+# Entries: 527167
 # Homepage: https://aptwatch.org
 # Sources: APT Watch + StevenBlack (base) + URLhaus + Phishing.Database + CoinBlockerLists
 #
@@ -52346,6 +52346,7 @@
 0.0.0.0 acridoxena.online
 0.0.0.0 acridoxena.ru
 0.0.0.0 acridtwist.com
+0.0.0.0 acrilicoporto.pt
 0.0.0.0 acrimony.bluestacko.ru
 0.0.0.0 acrindoline.vadilops.ru
 0.0.0.0 acris.dedspac.ru
@@ -168749,6 +168750,7 @@
 0.0.0.0 ccmnllnss.com
 0.0.0.0 ccmptpacvpvtavhdbxppvbwfqtaqxatvudhhjazq.pingyiao88.cn
 0.0.0.0 ccmxarfkpeqhsokd-dot-millinium.ey.r.appspot.com
+0.0.0.0 ccn.fdstat.vip
 0.0.0.0 ccn2.vn
 0.0.0.0 ccnetworksllc.com
 0.0.0.0 ccnfh.blogspot.tw
@@ -209247,7 +209249,6 @@
 0.0.0.0 disjungere.ru
 0.0.0.0 disk-4fb5.pre-ooauth.workers.dev
 0.0.0.0 disk-previewer.com
-0.0.0.0 disk.accord1key.cn
 0.0.0.0 disk.dedspac.ru
 0.0.0.0 disk.vwwv.workers.dev
 0.0.0.0 diskbae.com
@@ -210495,6 +210496,7 @@
 0.0.0.0 dmobrirwflwkhzdy-dot-millinium.ey.r.appspot.com
 0.0.0.0 dmocoz.com
 0.0.0.0 dmokvcilmnxhkokrspctmmzbfp-dot-gle39404049.rj.r.appspot.com
+0.0.0.0 dmoneii.com
 0.0.0.0 dmotewlccpss.tk
 0.0.0.0 dmow.advslisboa.com.br
 0.0.0.0 dmp-log.yomedia.vn
@@ -213105,6 +213107,7 @@
 0.0.0.0 down.irntoken-zf.biz
 0.0.0.0 down.metamask-us.cc
 0.0.0.0 down.pcclear.com
+0.0.0.0 down.qqfarmer.com.cn
 0.0.0.0 down.rmsitexzweb.cc
 0.0.0.0 down.sqlnetcat.com
 0.0.0.0 down.t0kanpoaket.biz
@@ -213178,7 +213181,6 @@
 0.0.0.0 download.freeshare.link
 0.0.0.0 download.fyxm.net
 0.0.0.0 download.grandcloud.cn
-0.0.0.0 download.haozip.com
 0.0.0.0 download.heato.ru
 0.0.0.0 download.hitbox.com
 0.0.0.0 download.hivdakarakoc.com
@@ -241943,7 +241945,6 @@
 0.0.0.0 fdsfsewfdsf.cf
 0.0.0.0 fdsgdsgs.easy.co
 0.0.0.0 fdshrtgds.yourtrap.com
-0.0.0.0 fdstat.vip
 0.0.0.0 fdsxaz2cds.pages.dev
 0.0.0.0 fdsxc.cckqatx.cn
 0.0.0.0 fdsyfmtfoa.duckdns.org
@@ -245095,6 +245096,7 @@
 0.0.0.0 files.stample.com
 0.0.0.0 files.tailsweep.com
 0.0.0.0 files.topcashng.com
+0.0.0.0 files.trade4rex.com
 0.0.0.0 files.tsetsenbileg.com
 0.0.0.0 files.ukr.net.ssl2.in
 0.0.0.0 files.ulitron.ru
@@ -266080,7 +266082,6 @@
 0.0.0.0 gox.ulitron.ru
 0.0.0.0 goxboom.com
 0.0.0.0 goxdluyvfenfkkzvoesiiadjri-dot-gleowayel400503.uc.r.appspot.com
-0.0.0.0 goxlr.live
 0.0.0.0 goxrczcnklgjmpyc-dot-millinium.ey.r.appspot.com
 0.0.0.0 goxscarpa.shop
 0.0.0.0 goxtrade.com
@@ -284029,7 +284030,6 @@
 0.0.0.0 hobo.dedspac.ru
 0.0.0.0 hobo.ulitron.ru
 0.0.0.0 hoboauvitrznpoer-dot-millinium.ey.r.appspot.com
-0.0.0.0 hobobot.net
 0.0.0.0 hobokenpetz.com
 0.0.0.0 hobos.ulitron.ru
 0.0.0.0 hobs.amaniwa.ru
@@ -287450,6 +287450,7 @@
 0.0.0.0 hsecurity-accountprotection.000webhostapp.com
 0.0.0.0 hsecuritypayees.com
 0.0.0.0 hsecuritystoprequest.com
+0.0.0.0 hseda.com
 0.0.0.0 hsegbpscrbnatxeufgqjkpvzqz-dot-goff039302032323.rj.r.appspot.com
 0.0.0.0 hsegeeqjqx.duckdns.org
 0.0.0.0 hsehome.ga
@@ -287627,7 +287628,6 @@
 0.0.0.0 htcsupport.webhop.me
 0.0.0.0 htd.com.np
 0.0.0.0 htd5.vip
-0.0.0.0 htdentshop.com
 0.0.0.0 htdf-id.xyz
 0.0.0.0 htdjhdetjethbsdhrhgaehrehsge-h288.vercel.app
 0.0.0.0 htdocs-bn2.pages.dev
@@ -320504,6 +320504,7 @@
 0.0.0.0 kiryanaoffers.com
 0.0.0.0 kis.dedspac.ru
 0.0.0.0 kis.hosteurope.de.rechnungcheck.live
+0.0.0.0 kis.marketing
 0.0.0.0 kis.ulitron.ru
 0.0.0.0 kish.dedspac.ru
 0.0.0.0 kish.io
@@ -342449,7 +342450,6 @@
 0.0.0.0 lum4.com
 0.0.0.0 luma.dedspac.ru
 0.0.0.0 lumacpredi.store
-0.0.0.0 lumacrea.com
 0.0.0.0 lumakkitchenware.com
 0.0.0.0 lumanfountiose.com
 0.0.0.0 lumaqest.vercel.app
@@ -355502,6 +355502,7 @@
 0.0.0.0 matkmslogin.gitbook.io
 0.0.0.0 matkomplex.pl
 0.0.0.0 matkowski.ca
+0.0.0.0 matlabworks.com
 0.0.0.0 matland.cf
 0.0.0.0 matmamsklogn.webflow.io
 0.0.0.0 matmasskilogins.webflow.io
@@ -366821,7 +366822,6 @@
 0.0.0.0 miaungcqbf.duckdns.org
 0.0.0.0 miawb.top
 0.0.0.0 mib.dedspac.ru
-0.0.0.0 mibd.org
 0.0.0.0 mibell.vercel.app
 0.0.0.0 mibii1t.com
 0.0.0.0 mibp.com.co
@@ -390708,6 +390708,7 @@
 0.0.0.0 nkrilejmvhcarjwbkhtetoiulp-dot-polished-shore-301017.uk.r.appspot.com
 0.0.0.0 nkrilejmvhcarjwbkhtetoiulp.polished-shore-301017.uk.r.appspot.com
 0.0.0.0 nkrklxhlqjksjdjm-dot-millinium.ey.r.appspot.com
+0.0.0.0 nkrnl.cfd
 0.0.0.0 nkrnvqppeh.duckdns.org
 0.0.0.0 nkromeo.ru
 0.0.0.0 nkruhyregl.duckdns.org
@@ -439940,6 +439941,7 @@
 0.0.0.0 qingtian.wtshaabp.cyou
 0.0.0.0 qingtian.zypofl.xyz
 0.0.0.0 qingyutiankong.github.io
+0.0.0.0 qiniuyunxz.yxflzs.com
 0.0.0.0 qinnan.pilot45.com
 0.0.0.0 qino.shop
 0.0.0.0 qinrenwang.com.cn
@@ -450387,6 +450389,7 @@
 0.0.0.0 reshma-17.github.io
 0.0.0.0 reshmi557.github.io
 0.0.0.0 reshotelinaprovies-visitorconferma.com
+0.0.0.0 reshow35.com
 0.0.0.0 reshu22.github.io
 0.0.0.0 reside-etudes1.pilote-message.com
 0.0.0.0 residence-la-medina.com
@@ -461362,7 +461365,6 @@
 0.0.0.0 sales.expofranchise.com.br
 0.0.0.0 sales.healthrxbd.com
 0.0.0.0 sales.idio.co
-0.0.0.0 sales.ifree.page
 0.0.0.0 sales.pilonce.co.uk
 0.0.0.0 sales.sales.theperfectpocketbook.com
 0.0.0.0 sales.sales.utdllc.com
@@ -467271,7 +467273,6 @@
 0.0.0.0 sghiatopic.store
 0.0.0.0 sgin12-dhl.mdbgo.io
 0.0.0.0 sgin9-alibaba.mdbgo.io
-0.0.0.0 sgivertise.xyz
 0.0.0.0 sgjzvxxu5g5kd3p.moolin.ru
 0.0.0.0 sgkb-service.secppmerchge.my
 0.0.0.0 sgluco.shop
@@ -468592,6 +468593,7 @@
 0.0.0.0 simplylovingproducts.com
 0.0.0.0 simplys-voting.ct.ws
 0.0.0.0 simplytech.pl
+0.0.0.0 simpol.info
 0.0.0.0 simubukiff.pro
 0.0.0.0 simulacaocredito.info
 0.0.0.0 simulador-fb.ddns.net
@@ -490401,7 +490403,6 @@
 0.0.0.0 vamparo.ru
 0.0.0.0 vampire.dj
 0.0.0.0 vamps.dedspac.ru
-0.0.0.0 vampstlr.xyz
 0.0.0.0 vamsi-333.github.io
 0.0.0.0 vamsi-bje.github.io
 0.0.0.0 vamsoupowoa.com
@@ -507048,6 +507049,7 @@
 0.0.0.0 www.gervan.shop
 0.0.0.0 www.ges.wesrki2bil.info
 0.0.0.0 www.gesedol.top
+0.0.0.0 www.gestroom.it
 0.0.0.0 www.gesuarivac.store
 0.0.0.0 www.get-avast.com
 0.0.0.0 www.get-derila.com
@@ -509746,7 +509748,6 @@
 0.0.0.0 www.lamerextra.store
 0.0.0.0 www.lamisrod.adyditdamisatiob.com
 0.0.0.0 www.lamnganvuong.store
-0.0.0.0 www.lamperll.com
 0.0.0.0 www.lamphuhung.store
 0.0.0.0 www.lampyswiatlo.pl
 0.0.0.0 www.lanaita.com
