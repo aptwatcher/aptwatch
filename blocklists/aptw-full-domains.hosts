@@ -1,7 +1,7 @@
 # Title: APT Watch — Full Domain Blocklist
 # Description: All threat domains — merged internal + external feeds
-# Generated: 2026-11-30 06:04:31
-# Entries: 527094
+# Generated: 2026-11-30 06:34:52
+# Entries: 527095
 # Homepage: https://aptwatch.org
 # Sources: APT Watch + StevenBlack (base) + URLhaus + Phishing.Database + CoinBlockerLists
 #
@@ -138388,6 +138388,7 @@
 0.0.0.0 beak.amaniwa.ru
 0.0.0.0 beak.bortogat.ru
 0.0.0.0 beak.dedspac.ru
+0.0.0.0 beak.in
 0.0.0.0 beaker.virosat.ru
 0.0.0.0 beakerman.matsuro.ru
 0.0.0.0 beaks.ulitron.ru
@@ -244896,6 +244897,7 @@
 0.0.0.0 file.sharedd-project-document.workers.dev
 0.0.0.0 file.srfreightbd.com
 0.0.0.0 file.timanar.ru
+0.0.0.0 file.uhsea.com
 0.0.0.0 file.ulitron.ru
 0.0.0.0 file.zeahezea.sa.com
 0.0.0.0 file.ziyu.net
@@ -322935,6 +322937,7 @@
 0.0.0.0 kpkysnlfod.duckdns.org
 0.0.0.0 kplhsapp.com
 0.0.0.0 kpli.likesyou.org
+0.0.0.0 kplks.hypstok.info
 0.0.0.0 kplkss.hypstok.info
 0.0.0.0 kploapakangpowchwy219382.my.id
 0.0.0.0 kplusd.far.ru
@@ -329450,7 +329453,6 @@
 0.0.0.0 leandrohenriq.github.io
 0.0.0.0 leandroserain.com.br
 0.0.0.0 leanldedyjerlogh-dot-millinium.ey.r.appspot.com
-0.0.0.0 leanmaestro.com
 0.0.0.0 leanmanagement.ro
 0.0.0.0 leanmobi.fusetracking.com
 0.0.0.0 leannethdam.buzz
@@ -474019,7 +474021,6 @@
 0.0.0.0 static.ifa.empflixlive.com
 0.0.0.0 static.ifa.slutloadlive.com
 0.0.0.0 static.ifa.yobtcams.com
-0.0.0.0 static.ilclock.com
 0.0.0.0 static.innovid.com
 0.0.0.0 static.intentarget.com
 0.0.0.0 static.inviziads.com
@@ -486944,6 +486945,7 @@
 0.0.0.0 umtrack.com
 0.0.0.0 umu.dedspac.ru
 0.0.0.0 umu.kurskmed.com
+0.0.0.0 umutlukoop.com
 0.0.0.0 umxnezhpntzfp.website
 0.0.0.0 un-ruly.fr
 0.0.0.0 un-unicef.org
@@ -490626,7 +490628,6 @@
 0.0.0.0 vdocs.sasktel.mmspos.com
 0.0.0.0 vdopia.com
 0.0.0.0 vdrgvrtgrstgvr.weebly.com
-0.0.0.0 vdsina.vg
 0.0.0.0 vdterms.samsungcloudsolution.com
 0.0.0.0 ve1.claker.top
 0.0.0.0 ve1.techgeetam.com
@@ -506975,7 +506976,6 @@
 0.0.0.0 www.gervan.shop
 0.0.0.0 www.ges.wesrki2bil.info
 0.0.0.0 www.gesedol.top
-0.0.0.0 www.gestroom.it
 0.0.0.0 www.gesuarivac.store
 0.0.0.0 www.get-avast.com
 0.0.0.0 www.get-derila.com
@@ -509676,6 +509676,7 @@
 0.0.0.0 www.lamerextra.store
 0.0.0.0 www.lamisrod.adyditdamisatiob.com
 0.0.0.0 www.lamnganvuong.store
+0.0.0.0 www.lamperll.com
 0.0.0.0 www.lamphuhung.store
 0.0.0.0 www.lampyswiatlo.pl
 0.0.0.0 www.lanaita.com
