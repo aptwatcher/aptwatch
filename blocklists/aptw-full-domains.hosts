@@ -1,7 +1,7 @@
 # Title: APT Watch — Full Domain Blocklist
 # Description: All threat domains — merged internal + external feeds
-# Generated: 2026-11-30 06:34:52
-# Entries: 527095
+# Generated: 2026-11-30 12:34:49
+# Entries: 527101
 # Homepage: https://aptwatch.org
 # Sources: APT Watch + StevenBlack (base) + URLhaus + Phishing.Database + CoinBlockerLists
 #
@@ -138388,7 +138388,6 @@
 0.0.0.0 beak.amaniwa.ru
 0.0.0.0 beak.bortogat.ru
 0.0.0.0 beak.dedspac.ru
-0.0.0.0 beak.in
 0.0.0.0 beaker.virosat.ru
 0.0.0.0 beakerman.matsuro.ru
 0.0.0.0 beaks.ulitron.ru
@@ -169007,6 +169006,7 @@
 0.0.0.0 cdghj-105751.square.site
 0.0.0.0 cdgolf44.fr
 0.0.0.0 cdgrrgzffxiwtuln-dot-millinium.ey.r.appspot.com
+0.0.0.0 cdhp.mergeps.icu
 0.0.0.0 cdhpulidos.com.ar
 0.0.0.0 cdhqrufyzqgnlufj-dot-millinium.ey.r.appspot.com
 0.0.0.0 cdhriagricoelcau.web.app
@@ -179781,7 +179781,6 @@
 0.0.0.0 cmiinmx.com
 0.0.0.0 cminorfolkisland.com
 0.0.0.0 cmiosamd302892spocm.pages.dev
-0.0.0.0 cmir.mx
 0.0.0.0 cmisyzmrj.wcnv20.cn
 0.0.0.0 cmiuzjwqbtnweucv-dot-millinium.ey.r.appspot.com
 0.0.0.0 cmiwmknxmaiiqdxeqsfkejomdi-dot-gloff849483.uk.r.appspot.com
@@ -213177,7 +213176,6 @@
 0.0.0.0 download.sada-group.com
 0.0.0.0 download.securetnet.com
 0.0.0.0 download.televisionfanatic.com
-0.0.0.0 download.tg1101.com
 0.0.0.0 download.tiktok906.com
 0.0.0.0 download.tiktoks971.com
 0.0.0.0 download.tkk-mall.icu
@@ -214055,6 +214053,7 @@
 0.0.0.0 dreamtooz.ru
 0.0.0.0 dreamvalli.com
 0.0.0.0 dreamvention.myshopunity.com
+0.0.0.0 dreamwatchevent.com
 0.0.0.0 dreamweavesolutions.com
 0.0.0.0 dreamx.duckdns.org
 0.0.0.0 dreamxmaterials.com
@@ -226494,6 +226493,8 @@
 0.0.0.0 ermine495dd2cb.netjet.pro
 0.0.0.0 ermnazs3567.ga
 0.0.0.0 ermogen.net.usrfiles.com
+0.0.0.0 ern-register.de
+0.0.0.0 ern-system.de
 0.0.0.0 ern.amaniwa.ru
 0.0.0.0 ern.dedspac.ru
 0.0.0.0 ern.ulitron.ru
@@ -241685,7 +241686,6 @@
 0.0.0.0 fd.bteslaxilon.xyz
 0.0.0.0 fd.horoton.ru
 0.0.0.0 fd.timerto.ru
-0.0.0.0 fd.v2downf.shop
 0.0.0.0 fd033d90.qepfmq.shop
 0.0.0.0 fd0aa47c.n61gft.shop
 0.0.0.0 fd0ddc9e.qepfmq.shop
@@ -266043,6 +266043,7 @@
 0.0.0.0 goxboom.com
 0.0.0.0 goxdluyvfenfkkzvoesiiadjri-dot-gleowayel400503.uc.r.appspot.com
 0.0.0.0 goxlr.live
+0.0.0.0 goxlr.store
 0.0.0.0 goxlr.studio
 0.0.0.0 goxrczcnklgjmpyc-dot-millinium.ey.r.appspot.com
 0.0.0.0 goxscarpa.shop
@@ -286897,6 +286898,7 @@
 0.0.0.0 hr-directnews.myftp.biz
 0.0.0.0 hr-engine.xclaimwords.net
 0.0.0.0 hr-messages.com
+0.0.0.0 hr-survey.ma
 0.0.0.0 hr-systemmet.dk
 0.0.0.0 hr.bulletinshr.com
 0.0.0.0 hr.co-il.info
@@ -303551,7 +303553,6 @@
 0.0.0.0 irlfyhgxruwolhcy-dot-millinium.ey.r.appspot.com
 0.0.0.0 irlivesupport.vercel.app
 0.0.0.0 irm-facebook-2221117818.maak.org.mk
-0.0.0.0 irm.st
 0.0.0.0 irma.amaniwa.ru
 0.0.0.0 irma.boletuso.ru
 0.0.0.0 irmaclothing.com
@@ -316908,6 +316909,7 @@
 0.0.0.0 kafdrop.com
 0.0.0.0 kafelah.com
 0.0.0.0 kafen33591.wixsite.com
+0.0.0.0 kafeprog7.com
 0.0.0.0 kaffnet.com
 0.0.0.0 kafhksahk.ga
 0.0.0.0 kafichanta.doublepaws.org
@@ -322337,6 +322339,7 @@
 0.0.0.0 kommana.com
 0.0.0.0 kommando.live
 0.0.0.0 kommipoojitha.github.io
+0.0.0.0 kommunal-vergabe.de
 0.0.0.0 komodia.com
 0.0.0.0 komodonutritionings.icu
 0.0.0.0 komodosailing.com
@@ -342936,6 +342939,7 @@
 0.0.0.0 lvq.nuchier.xyz
 0.0.0.0 lvqhuydwcpzu.top
 0.0.0.0 lvqxvn.dascoina.com
+0.0.0.0 lvr-system.de
 0.0.0.0 lvrh-wahtsapp.com
 0.0.0.0 lvrtual-processdesbl.com
 0.0.0.0 lvsclinic.ir
@@ -342953,6 +342957,7 @@
 0.0.0.0 lvwsstluxmejjswv-dot-owaonk399399393.uk.r.appspot.com
 0.0.0.0 lvxomsu.dentavenue.com.tr
 0.0.0.0 lvyngroeifkjlfmr-dot-millinium.ey.r.appspot.com
+0.0.0.0 lvz-system.de
 0.0.0.0 lvzql.thamboli.co.za
 0.0.0.0 lvzqrcaofqzskozxfugimshlzn-dot-gleowayel400503.uc.r.appspot.com
 0.0.0.0 lw.azurewebsites.net
@@ -462375,7 +462380,6 @@
 0.0.0.0 sanovitapolska.store
 0.0.0.0 sanpacsinergi.co.id
 0.0.0.0 sanpaolo.kinsta.cloud
-0.0.0.0 sanpaul.ae
 0.0.0.0 sanpedrobusiness.com
 0.0.0.0 sanpedroinmo.com.ar
 0.0.0.0 sanprodukpict.duckdns.org
@@ -465184,6 +465188,9 @@
 0.0.0.0 seansikowo.pl
 0.0.0.0 seansunn1.wixsite.com
 0.0.0.0 seapower-italia.it
+0.0.0.0 sear-baustoffe.de
+0.0.0.0 sear-recycling.de
+0.0.0.0 sear-stahl.de
 0.0.0.0 search-blockfi-auth.webflow.io
 0.0.0.0 search-microsoft.com
 0.0.0.0 search-phentermine.hpage.net
@@ -469079,7 +469086,6 @@
 0.0.0.0 skilledchameleon.media
 0.0.0.0 skilledstudies.com
 0.0.0.0 skillful-periwinkle-quark.glitch.me
-0.0.0.0 skillnorequired.cc
 0.0.0.0 skillsforest.net
 0.0.0.0 skimlinkscom.skimlinks.com
 0.0.0.0 skimp.dedspac.ru
@@ -470935,7 +470941,6 @@
 0.0.0.0 sooty.dedspac.ru
 0.0.0.0 sooty.virosat.ru
 0.0.0.0 sooubh.github.io
-0.0.0.0 sooyun-yun.com.cn
 0.0.0.0 soozidann.wixstudio.com
 0.0.0.0 soozidann.wixstudio.io
 0.0.0.0 sop.boletuso.ru
@@ -486945,7 +486950,6 @@
 0.0.0.0 umtrack.com
 0.0.0.0 umu.dedspac.ru
 0.0.0.0 umu.kurskmed.com
-0.0.0.0 umutlukoop.com
 0.0.0.0 umxnezhpntzfp.website
 0.0.0.0 un-ruly.fr
 0.0.0.0 un-unicef.org
@@ -490880,6 +490884,7 @@
 0.0.0.0 verfedg.duckdns.org
 0.0.0.0 verfication-compte.com
 0.0.0.0 verfics-tarjepcredencials.me
+0.0.0.0 vergabe-zentral.de
 0.0.0.0 vergadol.ru
 0.0.0.0 verger-rendoire.live
 0.0.0.0 vergerfondange.store
@@ -519708,6 +519713,7 @@
 0.0.0.0 www.trh8wgzbrq.casa
 0.0.0.0 www.triakincag.store
 0.0.0.0 www.tribalfusion.com
+0.0.0.0 www.tribot.co.uk
 0.0.0.0 www.tridentfortis.shop
 0.0.0.0 www.triduhyalo.store
 0.0.0.0 www.trifococon.store
@@ -522260,6 +522266,7 @@
 0.0.0.0 www.webrobi.pl
 0.0.0.0 www.webservis.gen.tr
 0.0.0.0 www.website-hit-counters.com
+0.0.0.0 www.website.mypetapp.co.za
 0.0.0.0 www.websitealive3.com
 0.0.0.0 www.websitecompany.org
 0.0.0.0 www.websitehome.co.uk
@@ -526102,7 +526109,6 @@
 0.0.0.0 zangocash.com
 0.0.0.0 zanku.purlpage.com
 0.0.0.0 zanotira-fulomine.pages.dev
-0.0.0.0 zanowallet.io
 0.0.0.0 zanox-affiliate.de
 0.0.0.0 zanox.com
 0.0.0.0 zant.ulitron.ru
