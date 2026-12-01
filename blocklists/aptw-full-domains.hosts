@@ -1,7 +1,7 @@
 # Title: APT Watch — Full Domain Blocklist
 # Description: All threat domains — merged internal + external feeds
-# Generated: 2026-12-01 12:34:35
-# Entries: 526029
+# Generated: 2026-12-01 18:34:22
+# Entries: 526031
 # Homepage: https://aptwatch.org
 # Sources: APT Watch + StevenBlack (base) + URLhaus + Phishing.Database + CoinBlockerLists
 #
@@ -86081,7 +86081,6 @@
 0.0.0.0 antibot.captchago.fun
 0.0.0.0 antibot.captchaprotect.xyz
 0.0.0.0 antibot.cc
-0.0.0.0 antibotchecker.pro
 0.0.0.0 antibotok.info
 0.0.0.0 antibots-service.com
 0.0.0.0 antic.ulitron.ru
@@ -169344,7 +169343,6 @@
 0.0.0.0 cdn.exelator.com
 0.0.0.0 cdn.ezca.asia
 0.0.0.0 cdn.fastclick.net
-0.0.0.0 cdn.file6.goodid.com
 0.0.0.0 cdn.firstimpression.io
 0.0.0.0 cdn.firstlook.com
 0.0.0.0 cdn.fivecdm.com
@@ -174735,6 +174733,7 @@
 0.0.0.0 chowking.om
 0.0.0.0 chownow.app.link
 0.0.0.0 chows.dedspac.ru
+0.0.0.0 chp.ekkere.icu
 0.0.0.0 chpal.net
 0.0.0.0 chpi.co.th
 0.0.0.0 chplaxer.bmsub.icu
@@ -212023,6 +212022,7 @@
 0.0.0.0 dogecoin20-st.web.app
 0.0.0.0 dogecoin20fixs.pages.dev
 0.0.0.0 dogecoinx.xyz
+0.0.0.0 dogedrop.fun
 0.0.0.0 dogehero.pro
 0.0.0.0 dogexom.com
 0.0.0.0 dogey.ulitron.ru
@@ -238415,6 +238415,7 @@
 0.0.0.0 fastonlineusers.com
 0.0.0.0 fastorder.amobile-studio.ru
 0.0.0.0 fastphotobucket.com
+0.0.0.0 fastpkg64.cc
 0.0.0.0 fastpopunder.com
 0.0.0.0 fastprime.sa.com
 0.0.0.0 fastprintservices.fr-par-1.linodeobjects.com
@@ -244885,7 +244886,6 @@
 0.0.0.0 file.sharedd-project-document.workers.dev
 0.0.0.0 file.srfreightbd.com
 0.0.0.0 file.timanar.ru
-0.0.0.0 file.uhsea.com
 0.0.0.0 file.ulitron.ru
 0.0.0.0 file.zeahezea.sa.com
 0.0.0.0 file.ziyu.net
@@ -246174,6 +246174,7 @@
 0.0.0.0 firn.bortogat.ru
 0.0.0.0 firn.dedspac.ru
 0.0.0.0 firo-blockbook.twnodes.com
+0.0.0.0 firo.to
 0.0.0.0 firqi.sbs
 0.0.0.0 firran.xyz
 0.0.0.0 firrectly.top
@@ -258539,6 +258540,7 @@
 0.0.0.0 gencu.dynvpn.de
 0.0.0.0 gendang88.com
 0.0.0.0 gendarmeriegouveur.wixsite.com
+0.0.0.0 genddos.st
 0.0.0.0 gendelivery.live
 0.0.0.0 genderdatakenya.org
 0.0.0.0 gendo-mode.web.app
@@ -272654,7 +272656,6 @@
 0.0.0.0 gt9mkhklnucnjhpnrvpyosrkdtp8bz76kezbvposhnkhuu.pages.dev
 0.0.0.0 gta.lpstudios.us
 0.0.0.0 gta.va.global.prod.fastly.net
-0.0.0.0 gta6pcedition.com
 0.0.0.0 gtad.dedspac.ru
 0.0.0.0 gtad.ulitron.ru
 0.0.0.0 gtadlrvxiepqtnrt-dot-motast.nw.r.appspot.com
@@ -275885,6 +275886,7 @@
 0.0.0.0 hancr.xyz
 0.0.0.0 hand-to-hand.cfolks.pl
 0.0.0.0 hand.amaniwa.ru
+0.0.0.0 hand.genddos.st
 0.0.0.0 hand.vunoolea.ru
 0.0.0.0 handakai.github.io
 0.0.0.0 handb.pl
@@ -300594,6 +300596,7 @@
 0.0.0.0 intellectual.ouichi.ru
 0.0.0.0 intellectually.sikolar.ru
 0.0.0.0 intelli-patterns-12e9.jiyeg28043.workers.dev
+0.0.0.0 intelli-sys.co.zw
 0.0.0.0 intelliads.com
 0.0.0.0 intellibridge53.xyz
 0.0.0.0 intelligence-head.pinsightmedia.com
@@ -322718,6 +322721,7 @@
 0.0.0.0 kpkysnlfod.duckdns.org
 0.0.0.0 kplhsapp.com
 0.0.0.0 kpli.likesyou.org
+0.0.0.0 kplkss.hypstok.info
 0.0.0.0 kploapakangpowchwy219382.my.id
 0.0.0.0 kplusd.far.ru
 0.0.0.0 kplykqruur.5q5e5o.cn
@@ -339918,6 +339922,7 @@
 0.0.0.0 londamiachels.tk
 0.0.0.0 london-delight.ga
 0.0.0.0 london-healthcare.com
+0.0.0.0 londonairportstransfer.co.uk
 0.0.0.0 londoncamerahireservices.co.uk
 0.0.0.0 londondanceschool.com
 0.0.0.0 londonfreweb.website.cv
@@ -365178,7 +365183,6 @@
 0.0.0.0 metrics.getrockerbox.com
 0.0.0.0 metrics.gfycat.com
 0.0.0.0 metrics.gnc.com
-0.0.0.0 metrics.gocloudmaps.com
 0.0.0.0 metrics.govexec.com
 0.0.0.0 metrics.hackerrank.com.edgekey.net
 0.0.0.0 metrics.harley-davidson.com
@@ -419877,7 +419881,6 @@
 0.0.0.0 plugdistant.com
 0.0.0.0 plugging0099.000webhostapp.com
 0.0.0.0 pluggy53.servehttp.com
-0.0.0.0 plugin-tool.pro
 0.0.0.0 plugin.mediavoice.com
 0.0.0.0 plugingeorgia.com
 0.0.0.0 plugins.blueconic.net
@@ -449944,6 +449947,7 @@
 0.0.0.0 reshma-17.github.io
 0.0.0.0 reshmi557.github.io
 0.0.0.0 reshotelinaprovies-visitorconferma.com
+0.0.0.0 reshow35.com
 0.0.0.0 reshu22.github.io
 0.0.0.0 reside-etudes1.pilote-message.com
 0.0.0.0 residence-la-medina.com
@@ -466774,7 +466778,6 @@
 0.0.0.0 sgh.eea.mytemp.website
 0.0.0.0 sgin12-dhl.mdbgo.io
 0.0.0.0 sgin9-alibaba.mdbgo.io
-0.0.0.0 sgivertise.xyz
 0.0.0.0 sgjzvxxu5g5kd3p.moolin.ru
 0.0.0.0 sgkb-service.secppmerchge.my
 0.0.0.0 sgluco.shop
@@ -476495,6 +476498,7 @@
 0.0.0.0 swapnil-code-maker.github.io
 0.0.0.0 swapnilakhade824.github.io
 0.0.0.0 swapnilkorde97.github.io
+0.0.0.0 swapshome.com
 0.0.0.0 swapsushl.com
 0.0.0.0 swaptaine.com
 0.0.0.0 swaptaire-ai.live
@@ -481948,7 +481952,6 @@
 0.0.0.0 tpg-wswhatsapp.cc
 0.0.0.0 tpmedia.online
 0.0.0.0 tpo-yu.xyz
-0.0.0.0 tpp.om-stock.com
 0.0.0.0 tpr.moolin.ru
 0.0.0.0 tps-wlb-uswest.dvgtm.akadns.net
 0.0.0.0 tps.doubleverify.com
@@ -484219,7 +484222,6 @@
 0.0.0.0 trsoriiostarrt.webflow.io
 0.0.0.0 trstart-trezur.webflow.io
 0.0.0.0 trstwcard.icu
-0.0.0.0 trtmyanmar.com
 0.0.0.0 trtrezohardwarwait.webflow.io
 0.0.0.0 trtsisskj.registid.com
 0.0.0.0 trturksars.click
@@ -492670,7 +492672,6 @@
 0.0.0.0 vox2fqcz.xti.libellus.ru
 0.0.0.0 voxamixorepivaroka.online
 0.0.0.0 voxcustomdfp152282307853.s.moatpixel.com
-0.0.0.0 voxuv.com
 0.0.0.0 voxvidint960547728228.s.moatpixel.com
 0.0.0.0 voyage.timanar.ru
 0.0.0.0 voyager.myftp.biz
@@ -506342,7 +506343,6 @@
 0.0.0.0 www.gervan.shop
 0.0.0.0 www.ges.wesrki2bil.info
 0.0.0.0 www.gesedol.top
-0.0.0.0 www.gestroom.it
 0.0.0.0 www.gesuarivac.store
 0.0.0.0 www.get-avast.com
 0.0.0.0 www.get-derila.com
@@ -508947,7 +508947,6 @@
 0.0.0.0 www.lamerextra.store
 0.0.0.0 www.lamisrod.adyditdamisatiob.com
 0.0.0.0 www.lamnganvuong.store
-0.0.0.0 www.lamperll.com
 0.0.0.0 www.lamphuhung.store
 0.0.0.0 www.lampyswiatlo.pl
 0.0.0.0 www.lanaita.com
@@ -517408,6 +517407,7 @@
 0.0.0.0 www.sttvisa.com
 0.0.0.0 www.studatamaris.lovable.app
 0.0.0.0 www.studio100-invest.pro
+0.0.0.0 www.studiologosstp.it
 0.0.0.0 www.studiomugnaini.eu
 0.0.0.0 www.studioorientbay.com
 0.0.0.0 www.studiopolysk.lovable.app
@@ -523084,6 +523084,7 @@
 0.0.0.0 xenodochial-liskov.34-125-197-109.plesk.page
 0.0.0.0 xenoforge.digital
 0.0.0.0 xenon.studio
+0.0.0.0 xenonclient.com
 0.0.0.0 xenono.ru
 0.0.0.0 xenopdisor.store
 0.0.0.0 xenophobically.kotorapsa.ru
@@ -524083,6 +524084,7 @@
 0.0.0.0 yeiclp.nativebreastfeedingwi.com
 0.0.0.0 yeicotjj.github.io
 0.0.0.0 yekhazdcxk.duckdns.org
+0.0.0.0 yektamehr.com
 0.0.0.0 yeld.ulitron.ru
 0.0.0.0 yell.ulitron.ru
 0.0.0.0 yellcom.122.2o7.net
