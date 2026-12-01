@@ -1,7 +1,7 @@
 # Title: APT Watch — APT Combined Blocklist
 # Description: All validated APT IPs + malicious domains
-# Last modified: 2026-12-01 00:34:14
-# Entries: 13612
+# Last modified: 2026-12-01 06:05:49
+# Entries: 13613
 # Homepage: https://aptwatch.org
 # License: TLP:AMBER — do not share publicly
 #
@@ -13565,6 +13565,7 @@
 0.0.0.0 joinnow.diasporamedia.net
 0.0.0.0 js-stable.pupplements.com
 0.0.0.0 kerotilex.com
+0.0.0.0 kinesis.korakanokorganic.com
 0.0.0.0 knowledge.md
 0.0.0.0 libraryadvances.com
 0.0.0.0 lucidamiproductions.com

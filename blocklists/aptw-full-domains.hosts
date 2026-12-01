@@ -1,7 +1,7 @@
 # Title: APT Watch — Full Domain Blocklist
 # Description: All threat domains — merged internal + external feeds
-# Generated: 2026-12-01 00:34:14
-# Entries: 526027
+# Generated: 2026-12-01 06:05:52
+# Entries: 526028
 # Homepage: https://aptwatch.org
 # Sources: APT Watch + StevenBlack (base) + URLhaus + Phishing.Database + CoinBlockerLists
 #
@@ -24744,7 +24744,6 @@
 0.0.0.0 4ebd0208-8328-5d69-8c44-ec50939c0967.slaxy.net
 0.0.0.0 4eblzrt1rhql0bsprc.53244ds.xyz
 0.0.0.0 4ecd2.z6.web.core.windows.net
-0.0.0.0 4eclient.com
 0.0.0.0 4ed0c23b.huaxinsbm.com
 0.0.0.0 4ed51712.cnhls.com.cn
 0.0.0.0 4ed760a1.adorn-insight.co.uk
@@ -259310,10 +259309,10 @@
 0.0.0.0 gestiscionline.com
 0.0.0.0 gestiscismartbper.com
 0.0.0.0 gestmsmions.firebaseapp.com
+0.0.0.0 gestordeconfort.com
 0.0.0.0 gestordepartes.com
 0.0.0.0 gestoriacampalans.com
 0.0.0.0 gestoriaenparaguay.com.py
-0.0.0.0 gestroom.it
 0.0.0.0 gests.virosat.ru
 0.0.0.0 gesuarivac.store
 0.0.0.0 gesundheit-zu-hause.com
@@ -300596,7 +300595,6 @@
 0.0.0.0 intellectual.ouichi.ru
 0.0.0.0 intellectually.sikolar.ru
 0.0.0.0 intelli-patterns-12e9.jiyeg28043.workers.dev
-0.0.0.0 intelli-sys.co.zw
 0.0.0.0 intelliads.com
 0.0.0.0 intellibridge53.xyz
 0.0.0.0 intelligence-head.pinsightmedia.com
@@ -408782,6 +408780,7 @@
 0.0.0.0 paletdrewno.com
 0.0.0.0 paletimpot.beget.tech
 0.0.0.0 palettoa.vercel.app
+0.0.0.0 palharesinformatica.com.br
 0.0.0.0 paliatorio.ru.com
 0.0.0.0 palickaz24plll.eu.cc
 0.0.0.0 palimpsest-17.pages.dev
@@ -496245,6 +496244,7 @@
 0.0.0.0 win3656.cc
 0.0.0.0 winadiscount.com
 0.0.0.0 winaproduct.com
+0.0.0.0 winbitbrowser.com
 0.0.0.0 wince.dedspac.ru
 0.0.0.0 wincert.us.intellitxt.com
 0.0.0.0 wincleaner.com
@@ -506342,6 +506342,7 @@
 0.0.0.0 www.gervan.shop
 0.0.0.0 www.ges.wesrki2bil.info
 0.0.0.0 www.gesedol.top
+0.0.0.0 www.gestroom.it
 0.0.0.0 www.gesuarivac.store
 0.0.0.0 www.get-avast.com
 0.0.0.0 www.get-derila.com
