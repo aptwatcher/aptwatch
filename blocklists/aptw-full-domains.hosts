@@ -1,7 +1,7 @@
 # Title: APT Watch — Full Domain Blocklist
 # Description: All threat domains — merged internal + external feeds
-# Generated: 2026-12-01 06:34:06
-# Entries: 526028
+# Generated: 2026-12-01 12:34:35
+# Entries: 526029
 # Homepage: https://aptwatch.org
 # Sources: APT Watch + StevenBlack (base) + URLhaus + Phishing.Database + CoinBlockerLists
 #
@@ -54983,6 +54983,7 @@
 0.0.0.0 adcel.vrvm.com
 0.0.0.0 adcell.de
 0.0.0.0 adcenter.net
+0.0.0.0 adcentral.com.mx
 0.0.0.0 adcentre.it-advanced.com
 0.0.0.0 adcentric.randomseed.com
 0.0.0.0 adcentriconline.com
@@ -199541,6 +199542,7 @@
 0.0.0.0 dd.connextra.com
 0.0.0.0 dd.cosxdr.biz.id
 0.0.0.0 dd.elitoras.ru
+0.0.0.0 dd.kiptip.icu
 0.0.0.0 dd.l146.com
 0.0.0.0 dd.leisureor.com
 0.0.0.0 dd.lqmeter.workers.dev
@@ -213084,7 +213086,6 @@
 0.0.0.0 down.irntoken-zf.biz
 0.0.0.0 down.metamask-us.cc
 0.0.0.0 down.pcclear.com
-0.0.0.0 down.qqfarmer.com.cn
 0.0.0.0 down.rmsitexzweb.cc
 0.0.0.0 down.sqlnetcat.com
 0.0.0.0 down.t0kanpoaket.biz
@@ -230779,7 +230780,6 @@
 0.0.0.0 exmgcyyjos.duckdns.org
 0.0.0.0 exmykjb.tk
 0.0.0.0 exnessbroker.review
-0.0.0.0 exo-api.tf
 0.0.0.0 exo-confirm.com
 0.0.0.0 exo-fwb-at.40net.org
 0.0.0.0 exo-red.com
@@ -253104,7 +253104,6 @@
 0.0.0.0 fuckl.myftp.org
 0.0.0.0 fuckmebook.com
 0.0.0.0 fucknet.club
-0.0.0.0 fucktermedfir.st
 0.0.0.0 fuckworld.com
 0.0.0.0 fuckyou8.duckdns.org
 0.0.0.0 fucons.com.vn
@@ -259311,6 +259310,7 @@
 0.0.0.0 gestordepartes.com
 0.0.0.0 gestoriacampalans.com
 0.0.0.0 gestoriaenparaguay.com.py
+0.0.0.0 gestroom.it
 0.0.0.0 gests.virosat.ru
 0.0.0.0 gesuarivac.store
 0.0.0.0 gesundheit-zu-hause.com
@@ -272654,6 +272654,7 @@
 0.0.0.0 gt9mkhklnucnjhpnrvpyosrkdtp8bz76kezbvposhnkhuu.pages.dev
 0.0.0.0 gta.lpstudios.us
 0.0.0.0 gta.va.global.prod.fastly.net
+0.0.0.0 gta6pcedition.com
 0.0.0.0 gtad.dedspac.ru
 0.0.0.0 gtad.ulitron.ru
 0.0.0.0 gtadlrvxiepqtnrt-dot-motast.nw.r.appspot.com
@@ -287224,7 +287225,6 @@
 0.0.0.0 hsecurity-accountprotection.000webhostapp.com
 0.0.0.0 hsecuritypayees.com
 0.0.0.0 hsecuritystoprequest.com
-0.0.0.0 hseda.com
 0.0.0.0 hsegbpscrbnatxeufgqjkpvzqz-dot-goff039302032323.rj.r.appspot.com
 0.0.0.0 hsegeeqjqx.duckdns.org
 0.0.0.0 hsehome.ga
@@ -321411,6 +321411,7 @@
 0.0.0.0 kmernjerw.com
 0.0.0.0 kmeroswzashop.com
 0.0.0.0 kmertfwdzas.org
+0.0.0.0 kmeslo.com
 0.0.0.0 kmet.dedspac.ru
 0.0.0.0 kmet.ulitron.ru
 0.0.0.0 kmfbwlxftihvqhdg-dot-millinium.ey.r.appspot.com
@@ -339917,7 +339918,6 @@
 0.0.0.0 londamiachels.tk
 0.0.0.0 london-delight.ga
 0.0.0.0 london-healthcare.com
-0.0.0.0 londonairportstransfer.co.uk
 0.0.0.0 londoncamerahireservices.co.uk
 0.0.0.0 londondanceschool.com
 0.0.0.0 londonfreweb.website.cv
@@ -374382,6 +374382,7 @@
 0.0.0.0 mrstiffanyip.com
 0.0.0.0 mrstuzzichini.com.au
 0.0.0.0 mrsumii.github.io
+0.0.0.0 mrsweaterltd.com
 0.0.0.0 mrt-dvstpp.twswst.top
 0.0.0.0 mrt-soft.net
 0.0.0.0 mrt.org
@@ -419876,6 +419877,7 @@
 0.0.0.0 plugdistant.com
 0.0.0.0 plugging0099.000webhostapp.com
 0.0.0.0 pluggy53.servehttp.com
+0.0.0.0 plugin-tool.pro
 0.0.0.0 plugin.mediavoice.com
 0.0.0.0 plugingeorgia.com
 0.0.0.0 plugins.blueconic.net
@@ -444635,7 +444637,6 @@
 0.0.0.0 rcdtjtournarkb7895.ml
 0.0.0.0 rcenter.co.uk
 0.0.0.0 rception2.wixsite.com
-0.0.0.0 rcf.co.mz
 0.0.0.0 rcfb6s.cranfordlodge.com
 0.0.0.0 rcfb6s.wwwdreriv.com
 0.0.0.0 rcflightline-1316850103.cos.na-siliconvalley.myqcloud.com
@@ -449943,7 +449944,6 @@
 0.0.0.0 reshma-17.github.io
 0.0.0.0 reshmi557.github.io
 0.0.0.0 reshotelinaprovies-visitorconferma.com
-0.0.0.0 reshow35.com
 0.0.0.0 reshu22.github.io
 0.0.0.0 reside-etudes1.pilote-message.com
 0.0.0.0 residence-la-medina.com
@@ -468730,7 +468730,6 @@
 0.0.0.0 skyauction.122.2o7.net
 0.0.0.0 skybarrow-system.com
 0.0.0.0 skybarrowfundvia-app.com
-0.0.0.0 skyblockaddons.org
 0.0.0.0 skybydream.com
 0.0.0.0 skycithereforeit.com
 0.0.0.0 skye.amaniwa.ru
@@ -476380,6 +476379,7 @@
 0.0.0.0 suwws.sbs
 0.0.0.0 suxap.comfortykive.xyz
 0.0.0.0 suysbqwuxg.my
+0.0.0.0 suyson.com
 0.0.0.0 suz.amaniwa.ru
 0.0.0.0 suz.bortogat.ru
 0.0.0.0 suzannecass.com
@@ -492670,6 +492670,7 @@
 0.0.0.0 vox2fqcz.xti.libellus.ru
 0.0.0.0 voxamixorepivaroka.online
 0.0.0.0 voxcustomdfp152282307853.s.moatpixel.com
+0.0.0.0 voxuv.com
 0.0.0.0 voxvidint960547728228.s.moatpixel.com
 0.0.0.0 voyage.timanar.ru
 0.0.0.0 voyager.myftp.biz
@@ -507306,7 +507307,6 @@
 0.0.0.0 www.hrstzk.cyou
 0.0.0.0 www.hryu378w0ujedu.pages.dev
 0.0.0.0 www.hsdf6ws.shop
-0.0.0.0 www.hseda.com
 0.0.0.0 www.hst2ci.pdesbookclub.com
 0.0.0.0 www.hswlxx.com
 0.0.0.0 www.hsy5.t2m9w4b.cyou
@@ -508947,6 +508947,7 @@
 0.0.0.0 www.lamerextra.store
 0.0.0.0 www.lamisrod.adyditdamisatiob.com
 0.0.0.0 www.lamnganvuong.store
+0.0.0.0 www.lamperll.com
 0.0.0.0 www.lamphuhung.store
 0.0.0.0 www.lampyswiatlo.pl
 0.0.0.0 www.lanaita.com
