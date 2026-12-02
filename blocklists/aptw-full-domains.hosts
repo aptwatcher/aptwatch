@@ -1,7 +1,7 @@
 # Title: APT Watch — Full Domain Blocklist
 # Description: All threat domains — merged internal + external feeds
-# Generated: 2026-12-02 12:34:22
-# Entries: 526029
+# Generated: 2026-12-02 18:34:07
+# Entries: 526033
 # Homepage: https://aptwatch.org
 # Sources: APT Watch + StevenBlack (base) + URLhaus + Phishing.Database + CoinBlockerLists
 #
@@ -52349,7 +52349,6 @@
 0.0.0.0 acridoxena.online
 0.0.0.0 acridoxena.ru
 0.0.0.0 acridtwist.com
-0.0.0.0 acrilicoporto.pt
 0.0.0.0 acrimony.bluestacko.ru
 0.0.0.0 acrindoline.vadilops.ru
 0.0.0.0 acris.dedspac.ru
@@ -169344,6 +169343,7 @@
 0.0.0.0 cdn.exelator.com
 0.0.0.0 cdn.ezca.asia
 0.0.0.0 cdn.fastclick.net
+0.0.0.0 cdn.file6.goodid.com
 0.0.0.0 cdn.firstimpression.io
 0.0.0.0 cdn.firstlook.com
 0.0.0.0 cdn.fivecdm.com
@@ -188273,7 +188273,6 @@
 0.0.0.0 copperindia.org
 0.0.0.0 copperjohn.com
 0.0.0.0 copperkitchenmd.com
-0.0.0.0 copperlark.cyou
 0.0.0.0 copperquoin.digital
 0.0.0.0 copperstills.net
 0.0.0.0 coppinbbfsaellog.godaddysites.com
@@ -194333,7 +194332,6 @@
 0.0.0.0 cutebaitsforum.cc
 0.0.0.0 cutecams.space
 0.0.0.0 cutechin.com
-0.0.0.0 cutecraft.shop
 0.0.0.0 cutedolls.top
 0.0.0.0 cutegirls.cc
 0.0.0.0 cutely.virosat.ru
@@ -224137,6 +224135,7 @@
 0.0.0.0 en.service-paypal.net
 0.0.0.0 en.smartappweb.org
 0.0.0.0 en.super-cleaning.be
+0.0.0.0 en.taichuan.com
 0.0.0.0 en.timerto.ru
 0.0.0.0 en.timoutupdate.in
 0.0.0.0 en.ucbi-groups.com
@@ -287403,6 +287402,7 @@
 0.0.0.0 htcsupport.webhop.me
 0.0.0.0 htd.com.np
 0.0.0.0 htd5.vip
+0.0.0.0 htdentshop.com
 0.0.0.0 htdf-id.xyz
 0.0.0.0 htdjhdetjethbsdhrhgaehrehsge-h288.vercel.app
 0.0.0.0 htdocs-bn2.pages.dev
@@ -294599,6 +294599,7 @@
 0.0.0.0 immorally.bortogat.ru
 0.0.0.0 immorally.sikolar.ru
 0.0.0.0 immortal.rs
+0.0.0.0 immortaldefense.biz
 0.0.0.0 immortally.bortogat.ru
 0.0.0.0 immortalnight.com
 0.0.0.0 immortalpos.co.za
@@ -302641,6 +302642,7 @@
 0.0.0.0 ios.bugly.qq.com
 0.0.0.0 ios.com.xiwzv.cn
 0.0.0.0 ios.lnc.siasxu.cn
+0.0.0.0 ios.qnios.cn
 0.0.0.0 ios.sufke.com
 0.0.0.0 ios.tinsmr.cn
 0.0.0.0 ios.unid.go.com
@@ -316703,7 +316705,6 @@
 0.0.0.0 kafdrop.com
 0.0.0.0 kafelah.com
 0.0.0.0 kafen33591.wixsite.com
-0.0.0.0 kafeprog7.com
 0.0.0.0 kaffnet.com
 0.0.0.0 kafhksahk.ga
 0.0.0.0 kafichanta.doublepaws.org
@@ -320632,6 +320633,7 @@
 0.0.0.0 kk8899.csb.app
 0.0.0.0 kkachi.co.kr
 0.0.0.0 kkakrkwkeen.azurewebsites.net
+0.0.0.0 kkam.download
 0.0.0.0 kkaofemi.com
 0.0.0.0 kkarskeanlog.azurewebsites.net
 0.0.0.0 kkbdsvhc69orni5.e8273.pro
@@ -422804,6 +422806,7 @@
 0.0.0.0 post-47554981.pytsoluciones.com
 0.0.0.0 post-48023377.pytsoluciones.com
 0.0.0.0 post-48494210.pytsoluciones.com
+0.0.0.0 post-49.com
 0.0.0.0 post-49117611.pytsoluciones.com
 0.0.0.0 post-49668266.pytsoluciones.com
 0.0.0.0 post-49931141.pytsoluciones.com
@@ -449941,7 +449944,6 @@
 0.0.0.0 reshma-17.github.io
 0.0.0.0 reshmi557.github.io
 0.0.0.0 reshotelinaprovies-visitorconferma.com
-0.0.0.0 reshow35.com
 0.0.0.0 reshu22.github.io
 0.0.0.0 reside-etudes1.pilote-message.com
 0.0.0.0 residence-la-medina.com
@@ -452463,7 +452465,6 @@
 0.0.0.0 rift.dedspac.ru
 0.0.0.0 rift.ulitron.ru
 0.0.0.0 riftbars.com
-0.0.0.0 riftbornesoftware.com
 0.0.0.0 riftescapes.com
 0.0.0.0 riftoticm.com
 0.0.0.0 riftshaft.ga
@@ -464293,6 +464294,7 @@
 0.0.0.0 scoparius.xyz
 0.0.0.0 scope-consent-purger.vercel.app
 0.0.0.0 scope.dedspac.ru
+0.0.0.0 scope68.com
 0.0.0.0 scopelight.com
 0.0.0.0 scopenewauth-govportal.se-sto-1.linodeobjects.com
 0.0.0.0 scopolia.space
@@ -465356,6 +465358,7 @@
 0.0.0.0 secure-web--blockfi--app--so--cdn.webflow.io
 0.0.0.0 secure-web-ndxxa-cdns.typedream.app
 0.0.0.0 secure-web-trezorio.typedream.app
+0.0.0.0 secure-webrez.com
 0.0.0.0 secure-webs-trezorcom.typedream.app
 0.0.0.0 secure-wetranferfiles.fr
 0.0.0.0 secure-www-robinhood-auths.typedream.app
@@ -481951,7 +481954,6 @@
 0.0.0.0 tpg-wswhatsapp.cc
 0.0.0.0 tpmedia.online
 0.0.0.0 tpo-yu.xyz
-0.0.0.0 tpp.om-stock.com
 0.0.0.0 tpr.moolin.ru
 0.0.0.0 tps-wlb-uswest.dvgtm.akadns.net
 0.0.0.0 tps.doubleverify.com
@@ -494577,6 +494579,7 @@
 0.0.0.0 webreseau.com
 0.0.0.0 webresourcer.com
 0.0.0.0 webresources.live
+0.0.0.0 webrezpro.me
 0.0.0.0 webring.heato.ru
 0.0.0.0 webrobi.pl
 0.0.0.0 webrocketpool.com
@@ -524083,6 +524086,7 @@
 0.0.0.0 yeiclp.nativebreastfeedingwi.com
 0.0.0.0 yeicotjj.github.io
 0.0.0.0 yekhazdcxk.duckdns.org
+0.0.0.0 yektamehr.com
 0.0.0.0 yeld.ulitron.ru
 0.0.0.0 yell.ulitron.ru
 0.0.0.0 yellcom.122.2o7.net
