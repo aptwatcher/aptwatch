@@ -1,7 +1,7 @@
 # Title: APT Watch — Full Domain Blocklist
 # Description: All threat domains — merged internal + external feeds
-# Generated: 2026-12-02 06:34:25
-# Entries: 526026
+# Generated: 2026-12-02 12:34:22
+# Entries: 526029
 # Homepage: https://aptwatch.org
 # Sources: APT Watch + StevenBlack (base) + URLhaus + Phishing.Database + CoinBlockerLists
 #
@@ -55049,7 +55049,6 @@
 0.0.0.0 adcrops.net
 0.0.0.0 adcropswnet.ru
 0.0.0.0 adcs.rqmob.com
-0.0.0.0 adctanzania.co.tz
 0.0.0.0 adctsgakcjkjwchn-dot-millinium.ey.r.appspot.com
 0.0.0.0 adcuratorstechtrail.vercel.app
 0.0.0.0 adcv.jp
@@ -86127,6 +86126,7 @@
 0.0.0.0 antillophone.com
 0.0.0.0 antilopes.ru
 0.0.0.0 antimailspam.com
+0.0.0.0 antimalwarediagnostics.st
 0.0.0.0 antimonarchist-mate.000webhostapp.com
 0.0.0.0 antimusic.us.intellitxt.com
 0.0.0.0 anting.dedspac.ru
@@ -132432,6 +132432,7 @@
 0.0.0.0 ball.bortogat.ru
 0.0.0.0 ball2nitehappy.com
 0.0.0.0 balladism.matsuro.ru
+0.0.0.0 balladquartz.com
 0.0.0.0 ballan.dedspac.ru
 0.0.0.0 ballan.virosat.ru
 0.0.0.0 ballantd.com
@@ -170558,6 +170559,7 @@
 0.0.0.0 ceramic.sikolar.ru
 0.0.0.0 ceramicacano.es
 0.0.0.0 ceramicasalinas.com
+0.0.0.0 ceramicasaosebastiao.com.br
 0.0.0.0 ceramide.bortogat.ru
 0.0.0.0 ceramide.timanar.ru
 0.0.0.0 ceramikaczary.pl
@@ -188271,6 +188273,7 @@
 0.0.0.0 copperindia.org
 0.0.0.0 copperjohn.com
 0.0.0.0 copperkitchenmd.com
+0.0.0.0 copperlark.cyou
 0.0.0.0 copperquoin.digital
 0.0.0.0 copperstills.net
 0.0.0.0 coppinbbfsaellog.godaddysites.com
@@ -192459,6 +192462,7 @@
 0.0.0.0 cs.emxdgt.com
 0.0.0.0 cs.esportsvotes.com
 0.0.0.0 cs.exitmonitor.com
+0.0.0.0 cs.go.kg
 0.0.0.0 cs.hustorla.ru
 0.0.0.0 cs.jungara.com.au
 0.0.0.0 cs.lkqd.net
@@ -194329,6 +194333,7 @@
 0.0.0.0 cutebaitsforum.cc
 0.0.0.0 cutecams.space
 0.0.0.0 cutechin.com
+0.0.0.0 cutecraft.shop
 0.0.0.0 cutedolls.top
 0.0.0.0 cutegirls.cc
 0.0.0.0 cutely.virosat.ru
@@ -195572,6 +195577,7 @@
 0.0.0.0 d.ulitron.ru
 0.0.0.0 d.us.criteo.com
 0.0.0.0 d.vip3656qwe.cc
+0.0.0.0 d.wanyouxi7.com
 0.0.0.0 d.watanet.work
 0.0.0.0 d.whathcapp.com
 0.0.0.0 d.xiaomi321.eu.org
@@ -206747,6 +206753,7 @@
 0.0.0.0 dhl-package-up.azurewebsites.net
 0.0.0.0 dhl-paket-express-international.cfolks.pl
 0.0.0.0 dhl-paketshop.com
+0.0.0.0 dhl-paketstatus.de
 0.0.0.0 dhl-parc.el.numerix360.com
 0.0.0.0 dhl-parcel-service.com
 0.0.0.0 dhl-pending.000webhostapp.com
@@ -213082,6 +213089,7 @@
 0.0.0.0 down.irntoken-zf.biz
 0.0.0.0 down.metamask-us.cc
 0.0.0.0 down.pcclear.com
+0.0.0.0 down.qqfarmer.com.cn
 0.0.0.0 down.rmsitexzweb.cc
 0.0.0.0 down.sqlnetcat.com
 0.0.0.0 down.t0kanpoaket.biz
@@ -242751,6 +242759,7 @@
 0.0.0.0 fern-steep-tachometer.glitch.me
 0.0.0.0 fern.bortogat.ru
 0.0.0.0 fern.dedspac.ru
+0.0.0.0 fern46.com
 0.0.0.0 fernako-yala-b8dee5.ingress-erytho.ewp.live
 0.0.0.0 fernanda-avila.github.io
 0.0.0.0 fernanda-vieira.com
@@ -262419,7 +262428,6 @@
 0.0.0.0 globalniche.net
 0.0.0.0 globalobjectiveform.com
 0.0.0.0 globalofficecenter.com
-0.0.0.0 globaloneassist.com
 0.0.0.0 globalp.lol
 0.0.0.0 globalparcelservice.com
 0.0.0.0 globalphysicsgpm.com
@@ -287395,7 +287403,6 @@
 0.0.0.0 htcsupport.webhop.me
 0.0.0.0 htd.com.np
 0.0.0.0 htd5.vip
-0.0.0.0 htdentshop.com
 0.0.0.0 htdf-id.xyz
 0.0.0.0 htdjhdetjethbsdhrhgaehrehsge-h288.vercel.app
 0.0.0.0 htdocs-bn2.pages.dev
@@ -320625,7 +320632,6 @@
 0.0.0.0 kk8899.csb.app
 0.0.0.0 kkachi.co.kr
 0.0.0.0 kkakrkwkeen.azurewebsites.net
-0.0.0.0 kkam.download
 0.0.0.0 kkaofemi.com
 0.0.0.0 kkarskeanlog.azurewebsites.net
 0.0.0.0 kkbdsvhc69orni5.e8273.pro
@@ -333146,6 +333152,7 @@
 0.0.0.0 linenizer.sikolar.ru
 0.0.0.0 linenizers.sikolar.ru
 0.0.0.0 linenmia.com
+0.0.0.0 linenquill.com
 0.0.0.0 linensecretsupercollider--carlosalberttos.repl.co
 0.0.0.0 linenspirestonecove.com
 0.0.0.0 linenstylish.com
@@ -365171,7 +365178,6 @@
 0.0.0.0 metrics.getrockerbox.com
 0.0.0.0 metrics.gfycat.com
 0.0.0.0 metrics.gnc.com
-0.0.0.0 metrics.gocloudmaps.com
 0.0.0.0 metrics.govexec.com
 0.0.0.0 metrics.hackerrank.com.edgekey.net
 0.0.0.0 metrics.harley-davidson.com
@@ -378655,7 +378661,6 @@
 0.0.0.0 myauspost.receiving.collect-package.biomed.com.bd
 0.0.0.0 myauteix.web.app
 0.0.0.0 myawesomebank.com
-0.0.0.0 myayurvedashoppe.com
 0.0.0.0 myb0aonline.com
 0.0.0.0 mybaby-aln.pages.dev
 0.0.0.0 mybagspavn.com
@@ -422799,7 +422804,6 @@
 0.0.0.0 post-47554981.pytsoluciones.com
 0.0.0.0 post-48023377.pytsoluciones.com
 0.0.0.0 post-48494210.pytsoluciones.com
-0.0.0.0 post-49.com
 0.0.0.0 post-49117611.pytsoluciones.com
 0.0.0.0 post-49668266.pytsoluciones.com
 0.0.0.0 post-49931141.pytsoluciones.com
@@ -449937,6 +449941,7 @@
 0.0.0.0 reshma-17.github.io
 0.0.0.0 reshmi557.github.io
 0.0.0.0 reshotelinaprovies-visitorconferma.com
+0.0.0.0 reshow35.com
 0.0.0.0 reshu22.github.io
 0.0.0.0 reside-etudes1.pilote-message.com
 0.0.0.0 residence-la-medina.com
@@ -452458,6 +452463,7 @@
 0.0.0.0 rift.dedspac.ru
 0.0.0.0 rift.ulitron.ru
 0.0.0.0 riftbars.com
+0.0.0.0 riftbornesoftware.com
 0.0.0.0 riftescapes.com
 0.0.0.0 riftoticm.com
 0.0.0.0 riftshaft.ga
@@ -463271,6 +463277,7 @@
 0.0.0.0 satin-ms-pool-england.trycloudflare.com
 0.0.0.0 satin.ulitron.ru
 0.0.0.0 satine.uk
+0.0.0.0 satinmaple4.com
 0.0.0.0 satinnaaoabbs.weebly.com
 0.0.0.0 satiny-development.000webhostapp.com
 0.0.0.0 satiranews.com
@@ -464286,7 +464293,6 @@
 0.0.0.0 scoparius.xyz
 0.0.0.0 scope-consent-purger.vercel.app
 0.0.0.0 scope.dedspac.ru
-0.0.0.0 scope68.com
 0.0.0.0 scopelight.com
 0.0.0.0 scopenewauth-govportal.se-sto-1.linodeobjects.com
 0.0.0.0 scopolia.space
@@ -476581,7 +476587,6 @@
 0.0.0.0 swiftdryblowdryers.org
 0.0.0.0 swiftedgefinvexor-system.com
 0.0.0.0 swiftfieldxc.vercel.app
-0.0.0.0 swiftfusion.tech
 0.0.0.0 swiftnodeaccessrefix.pages.dev
 0.0.0.0 swiftnoderessolves.pages.dev
 0.0.0.0 swiftonyx16.com
@@ -477576,7 +477581,6 @@
 0.0.0.0 taiwan.news-pravda.com
 0.0.0.0 taiyangchengwangshangkaihuqunaliya.verifytoken.com
 0.0.0.0 taizfbuhgowpawhafyuq23nb2v9kq0rmg.oast.fun
-0.0.0.0 taizi.fdstat.vip
 0.0.0.0 taj.dedspac.ru
 0.0.0.0 tajikistan.noyaidetipio.qpon
 0.0.0.0 tajnder.pl
@@ -524079,7 +524083,6 @@
 0.0.0.0 yeiclp.nativebreastfeedingwi.com
 0.0.0.0 yeicotjj.github.io
 0.0.0.0 yekhazdcxk.duckdns.org
-0.0.0.0 yektamehr.com
 0.0.0.0 yeld.ulitron.ru
 0.0.0.0 yell.ulitron.ru
 0.0.0.0 yellcom.122.2o7.net
