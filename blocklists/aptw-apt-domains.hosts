@@ -1,7 +1,7 @@
 # Title: APT Watch — APT Malicious Domains
 # Description: Domains from APT threat intelligence reports
-# Last modified: 2026-12-02 00:33:59
-# Entries: 99
+# Last modified: 2026-12-02 06:05:53
+# Entries: 100
 # Homepage: https://aptwatch.org
 # License: TLP:AMBER — do not share publicly
 #
@@ -30,6 +30,7 @@
 0.0.0.0 buildtoolsrvcore.com
 0.0.0.0 cdn14.quran.edu.eu.org
 0.0.0.0 cf-cdn.viktorkraynov.com
+0.0.0.0 classify-c.lodimax.com
 0.0.0.0 codeforprofessionalusers.com
 0.0.0.0 config.yaml
 0.0.0.0 cpanel.sbkollel.org

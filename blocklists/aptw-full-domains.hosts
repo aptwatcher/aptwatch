@@ -1,7 +1,7 @@
 # Title: APT Watch — Full Domain Blocklist
 # Description: All threat domains — merged internal + external feeds
-# Generated: 2026-12-02 00:34:01
-# Entries: 526023
+# Generated: 2026-12-02 06:05:55
+# Entries: 526024
 # Homepage: https://aptwatch.org
 # Sources: APT Watch + StevenBlack (base) + URLhaus + Phishing.Database + CoinBlockerLists
 #
@@ -170557,7 +170557,6 @@
 0.0.0.0 ceramic.sikolar.ru
 0.0.0.0 ceramicacano.es
 0.0.0.0 ceramicasalinas.com
-0.0.0.0 ceramicasaosebastiao.com.br
 0.0.0.0 ceramide.bortogat.ru
 0.0.0.0 ceramide.timanar.ru
 0.0.0.0 ceramikaczary.pl
@@ -173618,7 +173617,6 @@
 0.0.0.0 checkings-achwc.run-us-west2.goorm.io
 0.0.0.0 checkingus.duckdns.org
 0.0.0.0 checkingyandex.ddns.net
-0.0.0.0 checkinidadd.com
 0.0.0.0 checkinrooms41.world
 0.0.0.0 checkintests.azurewebsites.net
 0.0.0.0 checkit.com.au
@@ -244882,6 +244880,7 @@
 0.0.0.0 file.sharedd-project-document.workers.dev
 0.0.0.0 file.srfreightbd.com
 0.0.0.0 file.timanar.ru
+0.0.0.0 file.uhsea.com
 0.0.0.0 file.ulitron.ru
 0.0.0.0 file.zeahezea.sa.com
 0.0.0.0 file.ziyu.net
@@ -342168,6 +342167,7 @@
 0.0.0.0 lum22.vercel.app
 0.0.0.0 lum4.com
 0.0.0.0 luma.dedspac.ru
+0.0.0.0 lumacrea.com
 0.0.0.0 lumakkitchenware.com
 0.0.0.0 lumanfountiose.com
 0.0.0.0 lumaqest.vercel.app
@@ -369101,7 +369101,6 @@
 0.0.0.0 missglamworld.com
 0.0.0.0 missgypsywhitemoon.com.au
 0.0.0.0 misshaus.org
-0.0.0.0 missileperformance.hu
 0.0.0.0 missingmacros.net
 0.0.0.0 missinooer.tk
 0.0.0.0 missiodeinetwork.org
@@ -378657,6 +378656,7 @@
 0.0.0.0 myauspost.receiving.collect-package.biomed.com.bd
 0.0.0.0 myauteix.web.app
 0.0.0.0 myawesomebank.com
+0.0.0.0 myayurvedashoppe.com
 0.0.0.0 myb0aonline.com
 0.0.0.0 mybaby-aln.pages.dev
 0.0.0.0 mybagspavn.com
@@ -394063,7 +394063,6 @@
 0.0.0.0 nutrikalia.com
 0.0.0.0 nutrilshop.net.tr.ht
 0.0.0.0 nutrired.org
-0.0.0.0 nutrisc.com.br
 0.0.0.0 nutrisilviaramos.com.br
 0.0.0.0 nutrisincera.com
 0.0.0.0 nutrisixti.store
@@ -421085,7 +421084,6 @@
 0.0.0.0 polimetal.com.ar
 0.0.0.0 polinaiduganta.com
 0.0.0.0 polindar.space
-0.0.0.0 polinex.org
 0.0.0.0 polinezia.tora.ru
 0.0.0.0 polio.dedspac.ru
 0.0.0.0 poliptiming.com
@@ -444631,6 +444629,7 @@
 0.0.0.0 rcdtjtournarkb7895.ml
 0.0.0.0 rcenter.co.uk
 0.0.0.0 rception2.wixsite.com
+0.0.0.0 rcf.co.mz
 0.0.0.0 rcfb6s.cranfordlodge.com
 0.0.0.0 rcfb6s.wwwdreriv.com
 0.0.0.0 rcflightline-1316850103.cos.na-siliconvalley.myqcloud.com
@@ -466770,6 +466769,7 @@
 0.0.0.0 sgh.eea.mytemp.website
 0.0.0.0 sgin12-dhl.mdbgo.io
 0.0.0.0 sgin9-alibaba.mdbgo.io
+0.0.0.0 sgivertise.xyz
 0.0.0.0 sgjzvxxu5g5kd3p.moolin.ru
 0.0.0.0 sgkb-service.secppmerchge.my
 0.0.0.0 sgluco.shop
@@ -470747,7 +470747,6 @@
 0.0.0.0 souththeol.store
 0.0.0.0 southwest.dogvilla.ru
 0.0.0.0 southwestairlines.tt.omtrdc.net
-0.0.0.0 southwindsfineart.com
 0.0.0.0 soutiensupport2025.site
 0.0.0.0 souvik28232105.github.io
 0.0.0.0 souwzb.sbs
@@ -477576,6 +477575,7 @@
 0.0.0.0 taiwan.news-pravda.com
 0.0.0.0 taiyangchengwangshangkaihuqunaliya.verifytoken.com
 0.0.0.0 taizfbuhgowpawhafyuq23nb2v9kq0rmg.oast.fun
+0.0.0.0 taizi.fdstat.vip
 0.0.0.0 taj.dedspac.ru
 0.0.0.0 tajikistan.noyaidetipio.qpon
 0.0.0.0 tajnder.pl
@@ -484217,6 +484217,7 @@
 0.0.0.0 trsoriiostarrt.webflow.io
 0.0.0.0 trstart-trezur.webflow.io
 0.0.0.0 trstwcard.icu
+0.0.0.0 trtmyanmar.com
 0.0.0.0 trtrezohardwarwait.webflow.io
 0.0.0.0 trtsisskj.registid.com
 0.0.0.0 trturksars.click
@@ -494736,7 +494737,6 @@
 0.0.0.0 wegtgt.weebly.com
 0.0.0.0 wegw4t3.blogspot.com
 0.0.0.0 wegyhqw.wixsite.com
-0.0.0.0 wehrbedarf.de
 0.0.0.0 wei.amaniwa.ru
 0.0.0.0 wei.loz.mybluehost.me
 0.0.0.0 wei.pilot45.com
@@ -508942,6 +508942,7 @@
 0.0.0.0 www.lamerextra.store
 0.0.0.0 www.lamisrod.adyditdamisatiob.com
 0.0.0.0 www.lamnganvuong.store
+0.0.0.0 www.lamperll.com
 0.0.0.0 www.lamphuhung.store
 0.0.0.0 www.lampyswiatlo.pl
 0.0.0.0 www.lanaita.com
