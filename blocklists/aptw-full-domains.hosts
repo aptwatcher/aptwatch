@@ -1,7 +1,7 @@
 # Title: APT Watch — Full Domain Blocklist
 # Description: All threat domains — merged internal + external feeds
-# Generated: 2026-12-02 06:05:55
-# Entries: 526024
+# Generated: 2026-12-02 06:34:25
+# Entries: 526026
 # Homepage: https://aptwatch.org
 # Sources: APT Watch + StevenBlack (base) + URLhaus + Phishing.Database + CoinBlockerLists
 #
@@ -55049,6 +55049,7 @@
 0.0.0.0 adcrops.net
 0.0.0.0 adcropswnet.ru
 0.0.0.0 adcs.rqmob.com
+0.0.0.0 adctanzania.co.tz
 0.0.0.0 adctsgakcjkjwchn-dot-millinium.ey.r.appspot.com
 0.0.0.0 adcuratorstechtrail.vercel.app
 0.0.0.0 adcv.jp
@@ -174086,6 +174087,7 @@
 0.0.0.0 chhhhwwvxx.duckdns.org
 0.0.0.0 chhhv.lh.nabiad.com.bd
 0.0.0.0 chhmqomtwvnhnuae-dot-millinium.ey.r.appspot.com
+0.0.0.0 chhp.ekkere.icu
 0.0.0.0 chhpambankk.com
 0.0.0.0 chhyjoninnn.duckdns.org
 0.0.0.0 chi.bishoten.ru
@@ -195570,7 +195572,6 @@
 0.0.0.0 d.ulitron.ru
 0.0.0.0 d.us.criteo.com
 0.0.0.0 d.vip3656qwe.cc
-0.0.0.0 d.wanyouxi7.com
 0.0.0.0 d.watanet.work
 0.0.0.0 d.whathcapp.com
 0.0.0.0 d.xiaomi321.eu.org
@@ -224128,7 +224129,6 @@
 0.0.0.0 en.service-paypal.net
 0.0.0.0 en.smartappweb.org
 0.0.0.0 en.super-cleaning.be
-0.0.0.0 en.taichuan.com
 0.0.0.0 en.timerto.ru
 0.0.0.0 en.timoutupdate.in
 0.0.0.0 en.ucbi-groups.com
@@ -259308,6 +259308,7 @@
 0.0.0.0 gestordepartes.com
 0.0.0.0 gestoriacampalans.com
 0.0.0.0 gestoriaenparaguay.com.py
+0.0.0.0 gestroom.it
 0.0.0.0 gests.virosat.ru
 0.0.0.0 gesuarivac.store
 0.0.0.0 gesundheit-zu-hause.com
@@ -294835,7 +294836,6 @@
 0.0.0.0 imported-rhetorical-opera.glitch.me
 0.0.0.0 imported-sepia-blarney.glitch.me
 0.0.0.0 importerfahemmohamed.000webhostapp.com
-0.0.0.0 importexportsgenius.com
 0.0.0.0 importmetamask.io
 0.0.0.0 importsvalidator.live
 0.0.0.0 importvalidator.org
@@ -344184,7 +344184,6 @@
 0.0.0.0 m.jinlonghaoyang.com
 0.0.0.0 m.jiomnbv.xyz
 0.0.0.0 m.jk96053.com
-0.0.0.0 m.jkoa.co.kr
 0.0.0.0 m.jljiefeng.com
 0.0.0.0 m.joyeng.net
 0.0.0.0 m.js-lean.com
@@ -421352,6 +421351,7 @@
 0.0.0.0 polyporus.xyz
 0.0.0.0 polyprasie.store
 0.0.0.0 polypropylen.sk
+0.0.0.0 polyproto.org
 0.0.0.0 polys.dedspac.ru
 0.0.0.0 polysense.online
 0.0.0.0 polytanfr.securedthirdwaysearch.com
@@ -470747,6 +470747,7 @@
 0.0.0.0 souththeol.store
 0.0.0.0 southwest.dogvilla.ru
 0.0.0.0 southwestairlines.tt.omtrdc.net
+0.0.0.0 southwindsfineart.com
 0.0.0.0 soutiensupport2025.site
 0.0.0.0 souvik28232105.github.io
 0.0.0.0 souwzb.sbs
@@ -506339,6 +506340,7 @@
 0.0.0.0 www.gervan.shop
 0.0.0.0 www.ges.wesrki2bil.info
 0.0.0.0 www.gesedol.top
+0.0.0.0 www.gestroom.it
 0.0.0.0 www.gesuarivac.store
 0.0.0.0 www.get-avast.com
 0.0.0.0 www.get-derila.com
