@@ -1,0 +1,64 @@
+author: APTWatch Curator
+source: https://www.elastic.co/security-labs/threat-command/malicious-browser-extension-kremlin-banking-malware
+source_name: "Elastic Security Labs - KREMLIN banking malware and malicious browser extension (REF9334)"
+
+apt_groups:
+  - REF9334
+  - KREMLIN
+
+description: >
+  Elastic Security Labs report (14 September 2026) on REF9334, a Brazilian financially motivated
+  operation active since May 2025. KREMLIN is the name the malware author gave the toolkit;
+  Elastic states that nothing about the operation is Russian. Seven campaigns over 15 months
+  impersonate twelve Brazilian banks. Chain: JavaScript loader, Node.js runtime, PowerShell, RunPE
+  module hidden in JPEG files on the Internet Archive, then a C++ installer (also sideloaded as
+  SentinelAgentCore.dll by the signed SentinelMemoryScanner.exe, T1574.001) that force-installs a
+  malicious Chrome and Edge extension by rewriting Secure Preferences and regenerating Chromium
+  integrity HMACs. The extension steals credentials and session tokens, logs keystrokes and
+  intercepts requests on banking sites. Since May 2026 the configuration is resolved from Ethereum
+  smart contracts used as a dead drop (T1102.001), latest contract
+  0xCD7360A83E5cdbBbbbcEB0e78748babA6740d07b, administered by wallet
+  0x5C32A09873be70a92fd8bB5A9fED7967dE06BdE6. Secondary payloads: PULSAR, REMCOS RAT, DonutLoader.
+  Infrastructure by campaign: codecaudiog.site, codecvideowin.online, 185.221.23.133 (June 2025);
+  acrobat-updater.com, 144.172.112.239, 45.90.13.210 (August 2025); lojinhadoluiz.online
+  (September 2025); donalurdesconfeitos.site, marialurdes.site, harialurdes.site, cremeb.com,
+  37.16.74.100, 37.16.74.34 (December 2025 to April 2026); granderevolucao.store, volmira.site,
+  zaviro.online, connection.upgradeonline.site, connection.timesmaluku.com, 178.92.162.38 (May
+  2026 onward); seguranca.versionnova.site (parallel branch, possibly separate actors using a
+  modified toolkit); three checkeligibitily.workers.dev subdomains used as C2 resolvers. The
+  e-mail address is the Internet Archive uploader account (Radduxx) hosting the payloads.
+  Deliberately NOT listed: archive.org payload URLs (legitimate host) and
+  www.creamp1eonlyfans.net, the sandbox canary domain that Elastic registered itself as a kill
+  switch. Indicators were taken from the body and campaign table of the report; its closing
+  indicator table could not be retrieved and may hold more. Companion report: SentinelLABS, 30
+  November 2026.
+
+ipv4:
+  - 185.221.23.133
+  - 144.172.112.239
+  - 45.90.13.210
+  - 37.16.74.100
+  - 37.16.74.34
+  - 178.92.162.38
+
+domains:
+  - codecaudiog.site
+  - codecvideowin.online
+  - acrobat-updater.com
+  - lojinhadoluiz.online
+  - donalurdesconfeitos.site
+  - marialurdes.site
+  - harialurdes.site
+  - cremeb.com
+  - granderevolucao.store
+  - volmira.site
+  - zaviro.online
+  - connection.upgradeonline.site
+  - connection.timesmaluku.com
+  - seguranca.versionnova.site
+  - graph.checkeligibitily.workers.dev
+  - version.checkeligibitily.workers.dev
+  - orange-sun-195a.checkeligibitily.workers.dev
+
+emails:
+  - facebook-br@protonmail.com

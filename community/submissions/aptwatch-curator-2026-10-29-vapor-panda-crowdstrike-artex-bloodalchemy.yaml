@@ -1,0 +1,39 @@
+author: APTWatch Curator
+source: https://www.crowdstrike.com/en-us/blog/vapor-panda-uses-artex-to-scale-global-campaign/
+source_name: "CrowdStrike - VAPOR PANDA uses AI-driven ARTEX to scale a global espionage campaign"
+
+apt_groups:
+  - VAPOR PANDA
+  - ARTEX
+
+description: >
+  CrowdStrike Counter Adversary Operations report (29 October 2026). Starting 17 October 2026 the
+  China-nexus adversary VAPOR PANDA used a single ARTEX controller, driven mainly by the DeepSeek
+  LLM, against more than 200 organizations in at least 14 countries over 11 days: foreign
+  ministries in Latin America, Europe, Asia and the Middle East, an interior ministry, US
+  pharmaceutical, semiconductor, defense, nuclear and financial organizations, and
+  telecommunications providers in the US, Belgium and the Philippines. Post-exploitation confirmed
+  at nine organizations. CrowdStrike states this campaign is separate from the Storm-0940
+  activity. At two ministries the adversary deployed the BLOODALCHEMY backdoor through DLL side-
+  loading (T1574.001): a legitimate GameHook binary renamed svchost.exe loads graphics-hook-
+  filter64.dll, which decrypts graphics-hook_config.bin. The domains and addresses below are the
+  BLOODALCHEMY command and control infrastructure (each address is the resolution of the domain
+  listed with it by CrowdStrike). Other TTPs (prose, MITRE ATT&CK): T1190 unsigned SAML assertions
+  and XXE, T1552.005 cloud instance metadata, T1505.003 JSP and PHP web shells, T1110.003 password
+  spraying, T1555 LAPS passwords, T1518.001 inventory of hosts without an EDR sensor, T1572
+  tunneling through Chisel and SoftEther, T1090.003 Tor and SOCKS proxies. Hunting markers:
+  command lines containing artx or artex, artx-prefixed cloud roles, the C:/ProgramData/artx5v
+  directory. File hashes (no hash table in this schema, flag for EDR): SHA-256
+  49fe70419fd19b81ca8d730a6ef7c1ec71b681d60b390761070d42686c7d2068 (renamed GameHook),
+  3fb5a9fb3e2cb1d6208966bd4e55d10282d19c7250d827efa560463d60a12ee4 (loader DLL),
+  364251838edfcf5ef1107fa692da3c5bd9a540482449f645992830134bf807ab (payload).
+
+ipv4:
+  - 45.153.126.223
+  - 89.46.234.50
+  - 192.121.47.20
+
+domains:
+  - nginxmysql.com
+  - sqlserver-sqlite.com
+  - www.ddduuuppp.com

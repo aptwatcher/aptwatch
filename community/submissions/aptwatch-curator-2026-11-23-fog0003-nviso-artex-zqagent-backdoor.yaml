@@ -1,0 +1,33 @@
+author: APTWatch Curator
+source: https://blog.nviso.eu/2026/11/23/artex-fog0003-zqagent-backdoor/
+source_name: "NVISO Labs - ARTEX leads to persistent ZQAgent backdoor"
+
+apt_groups:
+  - FOG0003
+  - ARTEX
+
+description: >
+  NVISO Labs report (23 November 2026). During an incident response engagement in Belgium, NVISO
+  observed the ARTEX agentic framework deploying ZQAgent, a new Linux backdoor giving its operator
+  a long-lasting foothold (arbitrary command execution, filesystem operations, TCP/UDP tunneling,
+  managed shells). Similar public samples were reported from Taiwan, and Team Cymru network
+  intelligence suggests deployments in Asia against government and human-rights organizations. All
+  known samples use 37.122.150.15 and bloonspace.com for command and control; NVISO currently
+  associates this infrastructure with the cluster FOG0003 (tentative, single source). TTPs (prose,
+  MITRE ATT&CK): initial drop under /tmp/zqa/systemd-timesyncd, migration to an anonymous memory
+  file shown as /memfd:a (deleted), process masquerading as /usr/bin/dbus-daemon (T1036),
+  persistence through a systemd service described as Device event journal daemon (T1543.002) and
+  an @reboot cron job (T1053.003), timestomping, loginctl enable-linger for non-root users,
+  encrypted configuration and ChaCha20 network layers (T1071.001, T1573). File hashes (no hash
+  table in this schema, flag for EDR): SHA-256
+  c5d1358ece7dff7834507a29f59fdc35a1a2afa3045ae8d754fb497f6f999296,
+  0319739869e1aadb2d598152a0290215c057c8364257f3a84a42164cf863019f,
+  a49f43d0ae373cb35df2cb7a5542bc58234764dad15a628d28a5c67fc6834357. NVISO publishes three YARA
+  rules in the report. Companion reports: Google Threat Intelligence Group (ARTEX and Friends),
+  CrowdStrike (VAPOR PANDA).
+
+ipv4:
+  - 37.122.150.15
+
+domains:
+  - bloonspace.com
