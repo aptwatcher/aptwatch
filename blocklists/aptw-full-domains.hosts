@@ -1,7 +1,7 @@
 # Title: APT Watch — Full Domain Blocklist
 # Description: All threat domains — merged internal + external feeds
-# Generated: 2026-12-03 06:06:15
-# Entries: 526006
+# Generated: 2026-12-03 06:33:46
+# Entries: 526007
 # Homepage: https://aptwatch.org
 # Sources: APT Watch + StevenBlack (base) + URLhaus + Phishing.Database + CoinBlockerLists
 #
@@ -116074,6 +116074,7 @@
 0.0.0.0 aunt.matsuro.ru
 0.0.0.0 auntgewgaw.com
 0.0.0.0 aunthoney346.m-pages.com
+0.0.0.0 auntieschaikhana.co.uk
 0.0.0.0 auntjeansconz.org
 0.0.0.0 auntlive.serv00.net
 0.0.0.0 aunts.dedspac.ru
@@ -153008,6 +153009,7 @@
 0.0.0.0 boose.dedspac.ru
 0.0.0.0 boosiun3.com
 0.0.0.0 boosoegrplofo.cf
+0.0.0.0 boost-19.com
 0.0.0.0 boost-pro.net
 0.0.0.0 boost-reaction.click
 0.0.0.0 boost.dedspac.ru
@@ -201832,7 +201834,6 @@
 0.0.0.0 delices.com.ve
 0.0.0.0 delicesegypte291021.be
 0.0.0.0 deliceservices.com
-0.0.0.0 deliciassobencomenda.com.br
 0.0.0.0 delicious-bubble-piccolo.glitch.me
 0.0.0.0 delicious-decorous-army.glitch.me
 0.0.0.0 delicious-screen-802912.framer.app
@@ -210222,6 +210223,7 @@
 0.0.0.0 dl.4ooi.net
 0.0.0.0 dl.apppash.com
 0.0.0.0 dl.atradingroup.com
+0.0.0.0 dl.bloodfoga.xyz
 0.0.0.0 dl.dir.freefiremobile.com.sg2.putrivpn.biz.id
 0.0.0.0 dl.dir.freefiremobile.com.sg5.putrivpn.biz.id
 0.0.0.0 dl.dzqzd.com
@@ -340075,7 +340077,6 @@
 0.0.0.0 londamiachels.tk
 0.0.0.0 london-delight.ga
 0.0.0.0 london-healthcare.com
-0.0.0.0 londonairportstransfer.co.uk
 0.0.0.0 londoncamerahireservices.co.uk
 0.0.0.0 londondanceschool.com
 0.0.0.0 londonfreweb.website.cv
@@ -381746,7 +381747,6 @@
 0.0.0.0 nagiefoteczki.cleverapps.io
 0.0.0.0 nagite.ml
 0.0.0.0 nagivfcoixdxdaavyonvxpcfuh-dot-gleowayel400503.uc.r.appspot.com
-0.0.0.0 nagl.com.pg
 0.0.0.0 nagndikbexzrjior-dot-millinium.ey.r.appspot.com
 0.0.0.0 nagore.me
 0.0.0.0 nagoya-central.com
@@ -475004,6 +475004,7 @@
 0.0.0.0 streamline-local-manage-uid36729041.vercel.app
 0.0.0.0 streamlined-byte.vercel.app
 0.0.0.0 streamlined-exit.vercel.app
+0.0.0.0 streammobs.com
 0.0.0.0 streamnf.com
 0.0.0.0 streamseek.net
 0.0.0.0 streamsys-eprex.click
@@ -475657,6 +475658,7 @@
 0.0.0.0 sumup-login.com
 0.0.0.0 sumutprov-evk.pages.dev
 0.0.0.0 sun-sun.org
+0.0.0.0 sun.ekkere.icu
 0.0.0.0 sun.heato.ru
 0.0.0.0 sunat-oficial-pe.com
 0.0.0.0 sunauthenticate.azurewebsites.net
@@ -485531,7 +485533,6 @@
 0.0.0.0 twrbx.xyz
 0.0.0.0 twskype.com
 0.0.0.0 twttr.com
-0.0.0.0 twu-hwt.org
 0.0.0.0 twx.ulitron.ru
 0.0.0.0 twxhwpuzyc.myfunnelish.com
 0.0.0.0 twyn.com
