@@ -1,7 +1,7 @@
 # Title: APT Watch — Full Domain Blocklist
 # Description: All threat domains — merged internal + external feeds
-# Generated: 2026-12-02 18:34:07
-# Entries: 526033
+# Generated: 2026-12-03 00:34:05
+# Entries: 526013
 # Homepage: https://aptwatch.org
 # Sources: APT Watch + StevenBlack (base) + URLhaus + Phishing.Database + CoinBlockerLists
 #
@@ -115981,7 +115981,6 @@
 0.0.0.0 aunt.matsuro.ru
 0.0.0.0 auntgewgaw.com
 0.0.0.0 aunthoney346.m-pages.com
-0.0.0.0 auntieschaikhana.co.uk
 0.0.0.0 auntjeansconz.org
 0.0.0.0 auntlive.serv00.net
 0.0.0.0 aunts.dedspac.ru
@@ -153280,7 +153279,6 @@
 0.0.0.0 boseitfnucxrcgcd-dot-millinium.ey.r.appspot.com
 0.0.0.0 boser.matsuro.ru
 0.0.0.0 boser.ulitron.ru
-0.0.0.0 bosfiles.net
 0.0.0.0 bosh.ulitron.ru
 0.0.0.0 boshas.virosat.ru
 0.0.0.0 boshes.dedspac.ru
@@ -168970,7 +168968,6 @@
 0.0.0.0 cdghj-105751.square.site
 0.0.0.0 cdgolf44.fr
 0.0.0.0 cdgrrgzffxiwtuln-dot-millinium.ey.r.appspot.com
-0.0.0.0 cdhp.mergeps.icu
 0.0.0.0 cdhpulidos.com.ar
 0.0.0.0 cdhqrufyzqgnlufj-dot-millinium.ey.r.appspot.com
 0.0.0.0 cdhriagricoelcau.web.app
@@ -169343,7 +169340,6 @@
 0.0.0.0 cdn.exelator.com
 0.0.0.0 cdn.ezca.asia
 0.0.0.0 cdn.fastclick.net
-0.0.0.0 cdn.file6.goodid.com
 0.0.0.0 cdn.firstimpression.io
 0.0.0.0 cdn.firstlook.com
 0.0.0.0 cdn.fivecdm.com
@@ -181553,7 +181549,6 @@
 0.0.0.0 codersamet.github.io
 0.0.0.0 codersat.github.io
 0.0.0.0 codervansh11.github.io
-0.0.0.0 codes-veri.beer
 0.0.0.0 codes.vadilops.ru
 0.0.0.0 codesigns.matsuro.ru
 0.0.0.0 codesoft.io
@@ -188273,6 +188268,7 @@
 0.0.0.0 copperindia.org
 0.0.0.0 copperjohn.com
 0.0.0.0 copperkitchenmd.com
+0.0.0.0 copperlark.cyou
 0.0.0.0 copperquoin.digital
 0.0.0.0 copperstills.net
 0.0.0.0 coppinbbfsaellog.godaddysites.com
@@ -194332,6 +194328,7 @@
 0.0.0.0 cutebaitsforum.cc
 0.0.0.0 cutecams.space
 0.0.0.0 cutechin.com
+0.0.0.0 cutecraft.shop
 0.0.0.0 cutedolls.top
 0.0.0.0 cutegirls.cc
 0.0.0.0 cutely.virosat.ru
@@ -213159,7 +213156,6 @@
 0.0.0.0 download.filmfanatic.com
 0.0.0.0 download.freeshare.link
 0.0.0.0 download.fyxm.net
-0.0.0.0 download.go-xlr.com
 0.0.0.0 download.grandcloud.cn
 0.0.0.0 download.haozip.com
 0.0.0.0 download.heato.ru
@@ -244876,7 +244872,6 @@
 0.0.0.0 file.admicro.vn
 0.0.0.0 file.adminaccessreview.com
 0.0.0.0 file.autoads.asia
-0.0.0.0 file.blackint3.com
 0.0.0.0 file.bortogat.ru
 0.0.0.0 file.december-q3.workers.dev
 0.0.0.0 file.dontjudge.workers.dev
@@ -244888,7 +244883,6 @@
 0.0.0.0 file.sharedd-project-document.workers.dev
 0.0.0.0 file.srfreightbd.com
 0.0.0.0 file.timanar.ru
-0.0.0.0 file.uhsea.com
 0.0.0.0 file.ulitron.ru
 0.0.0.0 file.zeahezea.sa.com
 0.0.0.0 file.ziyu.net
@@ -245033,6 +245027,7 @@
 0.0.0.0 files.bannersnack.com
 0.0.0.0 files.bibliota.ru
 0.0.0.0 files.brothersoft.com
+0.0.0.0 files.cdh8u.xyz
 0.0.0.0 files.cdn.thinkific.com
 0.0.0.0 files.dsnetwb.com
 0.0.0.0 files.emailmeform.com
@@ -256229,7 +256224,6 @@
 0.0.0.0 garde-d-enfants-ooreka.fr
 0.0.0.0 garde.dedspac.ru
 0.0.0.0 garde.page.link
-0.0.0.0 garden-82.com
 0.0.0.0 garden-base.ru
 0.0.0.0 garden-chapel.org
 0.0.0.0 garden-market.lovable.app
@@ -259316,7 +259310,6 @@
 0.0.0.0 gestordepartes.com
 0.0.0.0 gestoriacampalans.com
 0.0.0.0 gestoriaenparaguay.com.py
-0.0.0.0 gestroom.it
 0.0.0.0 gests.virosat.ru
 0.0.0.0 gesuarivac.store
 0.0.0.0 gesundheit-zu-hause.com
@@ -265907,7 +265900,6 @@
 0.0.0.0 gox.ulitron.ru
 0.0.0.0 goxboom.com
 0.0.0.0 goxdluyvfenfkkzvoesiiadjri-dot-gleowayel400503.uc.r.appspot.com
-0.0.0.0 goxlr.store
 0.0.0.0 goxrczcnklgjmpyc-dot-millinium.ey.r.appspot.com
 0.0.0.0 goxscarpa.shop
 0.0.0.0 goxtrade.com
@@ -284061,7 +284053,6 @@
 0.0.0.0 holle.7ucpt7fq.workers.dev
 0.0.0.0 holliemsouthern.com
 0.0.0.0 hollimonroberta42.wixsite.com
-0.0.0.0 hollingsworthkelley.com
 0.0.0.0 hollister-pl.pl
 0.0.0.0 hollo.ulitron.ru
 0.0.0.0 hollow-bird-khaan.glitch.me
@@ -322717,8 +322708,6 @@
 0.0.0.0 kpkysnlfod.duckdns.org
 0.0.0.0 kplhsapp.com
 0.0.0.0 kpli.likesyou.org
-0.0.0.0 kplks.hypstok.info
-0.0.0.0 kplkss.hypstok.info
 0.0.0.0 kploapakangpowchwy219382.my.id
 0.0.0.0 kplusd.far.ru
 0.0.0.0 kplykqruur.5q5e5o.cn
@@ -326888,7 +326877,6 @@
 0.0.0.0 laju.a1-kupon.my.id
 0.0.0.0 lak.ulitron.ru
 0.0.0.0 lakaki1995.temp.swtest.ru
-0.0.0.0 lake-90.com
 0.0.0.0 lake-adjoining-eggnog.glitch.me
 0.0.0.0 lake-district-breaks.com
 0.0.0.0 lake-omega.vercel.app
@@ -328842,6 +328830,7 @@
 0.0.0.0 ld-lcloudhelp.info
 0.0.0.0 ld-mail.help
 0.0.0.0 ld-mail.top
+0.0.0.0 ld-me.sbs
 0.0.0.0 ld-support-app.info
 0.0.0.0 ld.pe-loventa.click
 0.0.0.0 ld.ulitron.ru
@@ -369296,7 +369285,6 @@
 0.0.0.0 mitomask-loginy.webflow.io
 0.0.0.0 mitomaskchromxtuinsoin.webflow.io
 0.0.0.0 mitomsklunize.gitbook.io
-0.0.0.0 mitosta62ds.com
 0.0.0.0 mitoticfix.htmlpasta.com
 0.0.0.0 mitoticlabs.ga
 0.0.0.0 mitou-parts.com
@@ -389842,7 +389830,6 @@
 0.0.0.0 nimbopio.com
 0.0.0.0 nimbopio.thyasd.com
 0.0.0.0 nimbovalimatria.com
-0.0.0.0 nimbusanchor2.com
 0.0.0.0 nimbuschoicek.store
 0.0.0.0 nimbusnimbus.top
 0.0.0.0 nimbusroot.org
@@ -452465,6 +452452,7 @@
 0.0.0.0 rift.dedspac.ru
 0.0.0.0 rift.ulitron.ru
 0.0.0.0 riftbars.com
+0.0.0.0 riftbornesoftware.com
 0.0.0.0 riftescapes.com
 0.0.0.0 riftoticm.com
 0.0.0.0 riftshaft.ga
@@ -464754,10 +464742,7 @@
 0.0.0.0 seansikowo.pl
 0.0.0.0 seansunn1.wixsite.com
 0.0.0.0 seapower-italia.it
-0.0.0.0 sear-baustoffe.de
 0.0.0.0 sear-metall.de
-0.0.0.0 sear-recycling.de
-0.0.0.0 sear-stahl.de
 0.0.0.0 search-blockfi-auth.webflow.io
 0.0.0.0 search-microsoft.com
 0.0.0.0 search-phentermine.hpage.net
@@ -466778,7 +466763,6 @@
 0.0.0.0 sgh.eea.mytemp.website
 0.0.0.0 sgin12-dhl.mdbgo.io
 0.0.0.0 sgin9-alibaba.mdbgo.io
-0.0.0.0 sgivertise.xyz
 0.0.0.0 sgjzvxxu5g5kd3p.moolin.ru
 0.0.0.0 sgkb-service.secppmerchge.my
 0.0.0.0 sgluco.shop
@@ -466844,6 +466828,7 @@
 0.0.0.0 shade.ulitron.ru
 0.0.0.0 shadenest-s8mjamroot.thoujoki.ru.com
 0.0.0.0 shadeon-he1osmokex.chailafu.ru
+0.0.0.0 shaderzone.org
 0.0.0.0 shadestyles.com
 0.0.0.0 shadnan.github.io
 0.0.0.0 shadomegal.store
@@ -473611,7 +473596,6 @@
 0.0.0.0 static.target2sell.com
 0.0.0.0 static.tebrand.asia
 0.0.0.0 static.tebrand.vn
-0.0.0.0 static.topxgun.com
 0.0.0.0 static.track.omguk.com
 0.0.0.0 static.trackedweb.net
 0.0.0.0 static.tracking202.com
@@ -478524,7 +478508,6 @@
 0.0.0.0 tazeemtex.com
 0.0.0.0 tazohor.com
 0.0.0.0 tb.de17a.com
-0.0.0.0 tb.mm298.top
 0.0.0.0 tbc.yox.mybluehost.me
 0.0.0.0 tbcargo.com.br
 0.0.0.0 tbcg.marcin.cfd
@@ -481954,6 +481937,7 @@
 0.0.0.0 tpg-wswhatsapp.cc
 0.0.0.0 tpmedia.online
 0.0.0.0 tpo-yu.xyz
+0.0.0.0 tpp.om-stock.com
 0.0.0.0 tpr.moolin.ru
 0.0.0.0 tps-wlb-uswest.dvgtm.akadns.net
 0.0.0.0 tps.doubleverify.com
@@ -493792,7 +493776,6 @@
 0.0.0.0 watchnowclick.com
 0.0.0.0 watchpro.fr
 0.0.0.0 watchvideo.pl
-0.0.0.0 watchwithme.io
 0.0.0.0 water-bed.8p.org.uk
 0.0.0.0 water-opaque-expert.glitch.me
 0.0.0.0 water.dedspac.ru
@@ -506347,7 +506330,6 @@
 0.0.0.0 www.gervan.shop
 0.0.0.0 www.ges.wesrki2bil.info
 0.0.0.0 www.gesedol.top
-0.0.0.0 www.gestroom.it
 0.0.0.0 www.gesuarivac.store
 0.0.0.0 www.get-avast.com
 0.0.0.0 www.get-derila.com
@@ -507181,7 +507163,6 @@
 0.0.0.0 www.holade.space
 0.0.0.0 www.holavexa.com
 0.0.0.0 www.holika.com
-0.0.0.0 www.hollingsworthkelley.com
 0.0.0.0 www.hollister-pl.pl
 0.0.0.0 www.hollyquarrydepot.shop
 0.0.0.0 www.holme-loginpoctza.framer.website
@@ -508951,7 +508932,6 @@
 0.0.0.0 www.lamerextra.store
 0.0.0.0 www.lamisrod.adyditdamisatiob.com
 0.0.0.0 www.lamnganvuong.store
-0.0.0.0 www.lamperll.com
 0.0.0.0 www.lamphuhung.store
 0.0.0.0 www.lampyswiatlo.pl
 0.0.0.0 www.lanaita.com
