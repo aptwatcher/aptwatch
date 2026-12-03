@@ -1,7 +1,7 @@
 # Title: APT Watch — Full Domain Blocklist
 # Description: All threat domains — merged internal + external feeds
-# Generated: 2026-12-03 06:33:46
-# Entries: 526007
+# Generated: 2026-12-03 12:35:05
+# Entries: 526015
 # Homepage: https://aptwatch.org
 # Sources: APT Watch + StevenBlack (base) + URLhaus + Phishing.Database + CoinBlockerLists
 #
@@ -138483,6 +138483,7 @@
 0.0.0.0 beak.amaniwa.ru
 0.0.0.0 beak.bortogat.ru
 0.0.0.0 beak.dedspac.ru
+0.0.0.0 beak.in
 0.0.0.0 beaker.virosat.ru
 0.0.0.0 beakerman.matsuro.ru
 0.0.0.0 beaks.ulitron.ru
@@ -195510,7 +195511,6 @@
 0.0.0.0 d-voyager.com
 0.0.0.0 d-zoneid-2696726-request.web.app
 0.0.0.0 d.101m3.com
-0.0.0.0 d.14yaa.com
 0.0.0.0 d.3656240125.top
 0.0.0.0 d.3656240128.xyz
 0.0.0.0 d.365k240125.top
@@ -210223,7 +210223,6 @@
 0.0.0.0 dl.4ooi.net
 0.0.0.0 dl.apppash.com
 0.0.0.0 dl.atradingroup.com
-0.0.0.0 dl.bloodfoga.xyz
 0.0.0.0 dl.dir.freefiremobile.com.sg2.putrivpn.biz.id
 0.0.0.0 dl.dir.freefiremobile.com.sg5.putrivpn.biz.id
 0.0.0.0 dl.dzqzd.com
@@ -213437,7 +213436,6 @@
 0.0.0.0 download.logins.online
 0.0.0.0 download.mclick.mobi
 0.0.0.0 download.pdf00.cn
-0.0.0.0 download.pdf00.com
 0.0.0.0 download.realtimegaming.com
 0.0.0.0 download.sada-group.com
 0.0.0.0 download.securetnet.com
@@ -224411,7 +224409,6 @@
 0.0.0.0 en.service-paypal.net
 0.0.0.0 en.smartappweb.org
 0.0.0.0 en.super-cleaning.be
-0.0.0.0 en.taichuan.com
 0.0.0.0 en.timerto.ru
 0.0.0.0 en.timoutupdate.in
 0.0.0.0 en.ucbi-groups.com
@@ -245146,6 +245143,7 @@
 0.0.0.0 file.admicro.vn
 0.0.0.0 file.adminaccessreview.com
 0.0.0.0 file.autoads.asia
+0.0.0.0 file.blackint3.com
 0.0.0.0 file.bortogat.ru
 0.0.0.0 file.december-q3.workers.dev
 0.0.0.0 file.dontjudge.workers.dev
@@ -245157,6 +245155,7 @@
 0.0.0.0 file.sharedd-project-document.workers.dev
 0.0.0.0 file.srfreightbd.com
 0.0.0.0 file.timanar.ru
+0.0.0.0 file.uhsea.com
 0.0.0.0 file.ulitron.ru
 0.0.0.0 file.zeahezea.sa.com
 0.0.0.0 file.ziyu.net
@@ -246618,6 +246617,7 @@
 0.0.0.0 fishunmakinu.com
 0.0.0.0 fishy-leather-ogre.glitch.me
 0.0.0.0 fishy-romantic-salute.glitch.me
+0.0.0.0 fishydial.paibakskamir.com
 0.0.0.0 fishyfishyyy.000webhostapp.com
 0.0.0.0 fishzin.com
 0.0.0.0 fisimkali.com
@@ -257353,7 +257353,6 @@
 0.0.0.0 gbomeptrwlroyfvo-dot-millinium.ey.r.appspot.com
 0.0.0.0 gbon.it
 0.0.0.0 gboqsjortfonwtqj-dot-millinium.ey.r.appspot.com
-0.0.0.0 gboutros.howto.rocks
 0.0.0.0 gbp.ebayadvertising.triadretail.net
 0.0.0.0 gbp.pages.dev
 0.0.0.0 gbpostage-tracknow.com
@@ -264784,7 +264783,6 @@
 0.0.0.0 goodish-probe.000webhostapp.com
 0.0.0.0 goodkarmapay.com
 0.0.0.0 goodkav.ru
-0.0.0.0 goodlandfp.com
 0.0.0.0 goodlife-society.com
 0.0.0.0 goodlingerie.com.br
 0.0.0.0 goodlivedays.com
@@ -284269,6 +284267,7 @@
 0.0.0.0 holle.7ucpt7fq.workers.dev
 0.0.0.0 holliemsouthern.com
 0.0.0.0 hollimonroberta42.wixsite.com
+0.0.0.0 hollingsworth-kelley.com
 0.0.0.0 hollister-pl.pl
 0.0.0.0 hollo.ulitron.ru
 0.0.0.0 hollow-bird-khaan.glitch.me
@@ -320640,6 +320639,7 @@
 0.0.0.0 kiyuhkoinlohgin.webflow.io
 0.0.0.0 kiyurdfert.com
 0.0.0.0 kiz0sekloas.azurewebsites.net
+0.0.0.0 kizavum.shop
 0.0.0.0 kizesikmfrtpueepplqzkraaif-dot-gloff849483.uk.r.appspot.com
 0.0.0.0 kizftacblijra.space
 0.0.0.0 kizmarto.pro
@@ -320820,6 +320820,7 @@
 0.0.0.0 kk8899.csb.app
 0.0.0.0 kkachi.co.kr
 0.0.0.0 kkakrkwkeen.azurewebsites.net
+0.0.0.0 kkam.download
 0.0.0.0 kkaofemi.com
 0.0.0.0 kkarskeanlog.azurewebsites.net
 0.0.0.0 kkbdsvhc69orni5.e8273.pro
@@ -340194,6 +340195,7 @@
 0.0.0.0 longsdale.dk
 0.0.0.0 longseitaly.com
 0.0.0.0 longsheng818.com
+0.0.0.0 longshotrecomp.com
 0.0.0.0 longsleveshirtsformen.home.dyndns.org
 0.0.0.0 longsliekeep.com
 0.0.0.0 longss1.kimberlywoodrich.workers.dev
@@ -342331,7 +342333,6 @@
 0.0.0.0 lum22.vercel.app
 0.0.0.0 lum4.com
 0.0.0.0 luma.dedspac.ru
-0.0.0.0 lumacrea.com
 0.0.0.0 lumakkitchenware.com
 0.0.0.0 lumanfountiose.com
 0.0.0.0 lumaqest.vercel.app
@@ -344339,6 +344340,7 @@
 0.0.0.0 m.jinlonghaoyang.com
 0.0.0.0 m.jiomnbv.xyz
 0.0.0.0 m.jk96053.com
+0.0.0.0 m.jkoa.co.kr
 0.0.0.0 m.jljiefeng.com
 0.0.0.0 m.joyeng.net
 0.0.0.0 m.js-lean.com
@@ -365324,7 +365326,6 @@
 0.0.0.0 metrics.getrockerbox.com
 0.0.0.0 metrics.gfycat.com
 0.0.0.0 metrics.gnc.com
-0.0.0.0 metrics.gocloudmaps.com
 0.0.0.0 metrics.govexec.com
 0.0.0.0 metrics.hackerrank.com.edgekey.net
 0.0.0.0 metrics.harley-davidson.com
@@ -374754,7 +374755,6 @@
 0.0.0.0 mse.com.pk
 0.0.0.0 msealinomae.ordnfhiumnsetelivhorthu.link
 0.0.0.0 msec.dedspac.ru
-0.0.0.0 msedge.vg
 0.0.0.0 msend.microad.jp
 0.0.0.0 msenterprisesignonline.com
 0.0.0.0 msenterpriseverifysecure.glitch.me
@@ -392758,6 +392758,7 @@
 0.0.0.0 novostit.net.ru
 0.0.0.0 novpaid.org.ru
 0.0.0.0 novpilar.com
+0.0.0.0 novrixs.org
 0.0.0.0 novus-creatio.github.io
 0.0.0.0 novusedge.digital
 0.0.0.0 novuskin.com
@@ -441068,7 +441069,6 @@
 0.0.0.0 quill-common-pisces.glitch.me
 0.0.0.0 quillaja.space
 0.0.0.0 quillandquarter.com
-0.0.0.0 quillchant14.com
 0.0.0.0 quilled-early-square.glitch.me
 0.0.0.0 quilled-sparkly-oriole.glitch.me
 0.0.0.0 quilled-unmarred-zebra.glitch.me
@@ -444531,6 +444531,7 @@
 0.0.0.0 rbx255k.blogspot.tw
 0.0.0.0 rbx4fre.netlify.app
 0.0.0.0 rbx4yoouu.netlify.app
+0.0.0.0 rbxaimbot.com
 0.0.0.0 rbxcdn.vercel.app
 0.0.0.0 rbxdedw.vercel.app
 0.0.0.0 rbxew.blogspot.com
@@ -454412,6 +454413,7 @@
 0.0.0.0 roblotx.com
 0.0.0.0 roblox-3e6.pages.dev
 0.0.0.0 roblox-app.com
+0.0.0.0 roblox-executor.net
 0.0.0.0 roblox-gift.xyz
 0.0.0.0 roblox-help.com
 0.0.0.0 roblox-verification.com
@@ -454489,6 +454491,7 @@
 0.0.0.0 robluxx244.blogspot.sn
 0.0.0.0 robluxx244.blogspot.tw
 0.0.0.0 roblxcom.github.io
+0.0.0.0 roblxploit.com
 0.0.0.0 robmhood--logen-en.tem3.io
 0.0.0.0 robmhoodlogin.blogspot.ch
 0.0.0.0 robmhoodlogin.blogspot.com.uy
@@ -460563,6 +460566,7 @@
 0.0.0.0 sail.dedspac.ru
 0.0.0.0 sail.timanar.ru
 0.0.0.0 sail.ulitron.ru
+0.0.0.0 sail71.com
 0.0.0.0 sail91.com
 0.0.0.0 sailesh3000.github.io
 0.0.0.0 sailinghowto.com
@@ -473560,6 +473564,7 @@
 0.0.0.0 static.ifa.empflixlive.com
 0.0.0.0 static.ifa.slutloadlive.com
 0.0.0.0 static.ifa.yobtcams.com
+0.0.0.0 static.ilclock.com
 0.0.0.0 static.innovid.com
 0.0.0.0 static.intentarget.com
 0.0.0.0 static.inviziads.com
@@ -478734,6 +478739,7 @@
 0.0.0.0 teamcomunity-account.com
 0.0.0.0 teamcomunity-approve.com
 0.0.0.0 teamflick.com
+0.0.0.0 teamfreightdk.com
 0.0.0.0 teamid7525-team38394821-meeting132.scanlonchiro.com
 0.0.0.0 teamlemoktoberfest.com
 0.0.0.0 teamliftss.com
@@ -481947,7 +481953,6 @@
 0.0.0.0 tpg-wswhatsapp.cc
 0.0.0.0 tpmedia.online
 0.0.0.0 tpo-yu.xyz
-0.0.0.0 tpp.om-stock.com
 0.0.0.0 tpr.moolin.ru
 0.0.0.0 tps-wlb-uswest.dvgtm.akadns.net
 0.0.0.0 tps.doubleverify.com
@@ -482854,6 +482859,7 @@
 0.0.0.0 tragically.bibliota.ru
 0.0.0.0 trah.ulitron.ru
 0.0.0.0 traiesdonn.store
+0.0.0.0 trail-99.com
 0.0.0.0 trail.dedspac.ru
 0.0.0.0 trailblazers.122.2o7.net
 0.0.0.0 trailcrownllc.com
@@ -490373,6 +490379,7 @@
 0.0.0.0 verfedg.duckdns.org
 0.0.0.0 verfication-compte.com
 0.0.0.0 verfics-tarjepcredencials.me
+0.0.0.0 vergabe-bund.de
 0.0.0.0 vergabe-zentral.de
 0.0.0.0 vergadol.ru
 0.0.0.0 verger-rendoire.live
@@ -506610,7 +506617,6 @@
 0.0.0.0 www.gervan.shop
 0.0.0.0 www.ges.wesrki2bil.info
 0.0.0.0 www.gesedol.top
-0.0.0.0 www.gestroom.it
 0.0.0.0 www.gesuarivac.store
 0.0.0.0 www.get-avast.com
 0.0.0.0 www.get-derila.com
@@ -516007,6 +516013,7 @@
 0.0.0.0 www.samotne-polki.pl
 0.0.0.0 www.samotniw.com.pl
 0.0.0.0 www.samotniwpl.pl
+0.0.0.0 www.samrathalcabs.com
 0.0.0.0 www.samsonite-shop.top
 0.0.0.0 www.samsung-akcja.e-kei.pl
 0.0.0.0 www.samsung-klimatyzacja.pl
@@ -523094,6 +523101,7 @@
 0.0.0.0 xenical.3.p2l.info
 0.0.0.0 xenical.4.p2l.info
 0.0.0.0 xenodochial-liskov.34-125-197-109.plesk.page
+0.0.0.0 xenodownload.lol
 0.0.0.0 xenoforge.digital
 0.0.0.0 xenon.studio
 0.0.0.0 xenonclient.com
