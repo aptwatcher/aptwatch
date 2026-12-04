@@ -1,7 +1,7 @@
 # Title: APT Watch — APT Combined Blocklist
 # Description: All validated APT IPs + malicious domains
-# Last modified: 2026-12-04 00:36:24
-# Entries: 13959
+# Last modified: 2026-12-04 06:05:41
+# Entries: 13960
 # Homepage: https://aptwatch.org
 # License: TLP:AMBER — do not share publicly
 #
@@ -13873,6 +13873,7 @@
 0.0.0.0 agents.md
 0.0.0.0 api-app.uppercrafteroom.com
 0.0.0.0 api-ext.bixbitemarketing.com
+0.0.0.0 api-v2.kukrascoltd.com
 0.0.0.0 api.ioteromixes.com
 0.0.0.0 api.loretesimorix.com
 0.0.0.0 api.oobaehugruro.com

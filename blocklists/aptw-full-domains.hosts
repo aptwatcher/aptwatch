@@ -1,7 +1,7 @@
 # Title: APT Watch — Full Domain Blocklist
 # Description: All threat domains — merged internal + external feeds
-# Generated: 2026-12-04 00:36:25
-# Entries: 526035
+# Generated: 2026-12-04 06:05:43
+# Entries: 526032
 # Homepage: https://aptwatch.org
 # Sources: APT Watch + StevenBlack (base) + URLhaus + Phishing.Database + CoinBlockerLists
 #
@@ -48731,7 +48731,6 @@
 0.0.0.0 accesssynch.ukit.me
 0.0.0.0 accesstcunet.com
 0.0.0.0 accessteam.iceiy.com
-0.0.0.0 accesstelematics.com
 0.0.0.0 accessthecurrentlyattweb.square.site
 0.0.0.0 accesstrials.store
 0.0.0.0 accessunfidet.servequake.com
@@ -138487,7 +138486,6 @@
 0.0.0.0 beak.amaniwa.ru
 0.0.0.0 beak.bortogat.ru
 0.0.0.0 beak.dedspac.ru
-0.0.0.0 beak.in
 0.0.0.0 beaker.virosat.ru
 0.0.0.0 beakerman.matsuro.ru
 0.0.0.0 beaks.ulitron.ru
@@ -213504,6 +213502,7 @@
 0.0.0.0 downloads.pcsecurityshield.com
 0.0.0.0 downloads.studionolights.workers.dev
 0.0.0.0 downloads.tinylinks.click
+0.0.0.0 downloads.unoplayy.com
 0.0.0.0 downloadtlg130.com
 0.0.0.0 downloadtuesday.com
 0.0.0.0 downloaduj.pl
@@ -325400,7 +325399,6 @@
 0.0.0.0 kupatur.000webhostapp.com
 0.0.0.0 kupello.top
 0.0.0.0 kupgrade.com
-0.0.0.0 kuphela.com.mx
 0.0.0.0 kupie-oddam.pl
 0.0.0.0 kupikomputer.ru
 0.0.0.0 kupnuc.by
@@ -342348,6 +342346,7 @@
 0.0.0.0 lum22.vercel.app
 0.0.0.0 lum4.com
 0.0.0.0 luma.dedspac.ru
+0.0.0.0 lumacrea.com
 0.0.0.0 lumakkitchenware.com
 0.0.0.0 lumanfountiose.com
 0.0.0.0 lumaqest.vercel.app
@@ -444706,7 +444705,6 @@
 0.0.0.0 rcdtjtournarkb7895.ml
 0.0.0.0 rcenter.co.uk
 0.0.0.0 rception2.wixsite.com
-0.0.0.0 rcf.co.mz
 0.0.0.0 rcfb6s.cranfordlodge.com
 0.0.0.0 rcfb6s.wwwdreriv.com
 0.0.0.0 rcflightline-1316850103.cos.na-siliconvalley.myqcloud.com
@@ -460585,7 +460583,6 @@
 0.0.0.0 sail.timanar.ru
 0.0.0.0 sail.ulitron.ru
 0.0.0.0 sail71.com
-0.0.0.0 sail91.com
 0.0.0.0 sailesh3000.github.io
 0.0.0.0 sailinghowto.com
 0.0.0.0 saillite.com
@@ -476630,6 +476627,7 @@
 0.0.0.0 swiftfusion.tech
 0.0.0.0 swiftnodeaccessrefix.pages.dev
 0.0.0.0 swiftnoderessolves.pages.dev
+0.0.0.0 swiftonyx16.com
 0.0.0.0 swiftpathav.vercel.app
 0.0.0.0 swiftpay0.github.io
 0.0.0.0 swiftrendmere.cyou
@@ -485551,7 +485549,6 @@
 0.0.0.0 twrbx.xyz
 0.0.0.0 twskype.com
 0.0.0.0 twttr.com
-0.0.0.0 twu-hwt.org
 0.0.0.0 twx.ulitron.ru
 0.0.0.0 twxhwpuzyc.myfunnelish.com
 0.0.0.0 twyn.com
@@ -486858,6 +486855,7 @@
 0.0.0.0 unogasolineras.com
 0.0.0.0 unona.dedspac.ru
 0.0.0.0 unonoticias.net
+0.0.0.0 unoparty.online
 0.0.0.0 unorn.dedspac.ru
 0.0.0.0 unornamentally.amaniwa.ru
 0.0.0.0 unorthodoxically.amaniwa.ru
@@ -496292,7 +496290,6 @@
 0.0.0.0 win3656.cc
 0.0.0.0 winadiscount.com
 0.0.0.0 winaproduct.com
-0.0.0.0 winbitbrowser.com
 0.0.0.0 wince.dedspac.ru
 0.0.0.0 wincert.us.intellitxt.com
 0.0.0.0 wincleaner.com
