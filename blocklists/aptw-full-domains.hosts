@@ -1,7 +1,7 @@
 # Title: APT Watch — Full Domain Blocklist
 # Description: All threat domains — merged internal + external feeds
-# Generated: 2026-12-04 06:05:43
-# Entries: 526032
+# Generated: 2026-12-04 06:33:59
+# Entries: 526033
 # Homepage: https://aptwatch.org
 # Sources: APT Watch + StevenBlack (base) + URLhaus + Phishing.Database + CoinBlockerLists
 #
@@ -48731,6 +48731,7 @@
 0.0.0.0 accesssynch.ukit.me
 0.0.0.0 accesstcunet.com
 0.0.0.0 accessteam.iceiy.com
+0.0.0.0 accesstelematics.com
 0.0.0.0 accessthecurrentlyattweb.square.site
 0.0.0.0 accesstrials.store
 0.0.0.0 accessunfidet.servequake.com
@@ -259561,6 +259562,7 @@
 0.0.0.0 gestordepartes.com
 0.0.0.0 gestoriacampalans.com
 0.0.0.0 gestoriaenparaguay.com.py
+0.0.0.0 gestroom.it
 0.0.0.0 gests.virosat.ru
 0.0.0.0 gesuarivac.store
 0.0.0.0 gesundheit-zu-hause.com
@@ -486855,7 +486857,6 @@
 0.0.0.0 unogasolineras.com
 0.0.0.0 unona.dedspac.ru
 0.0.0.0 unonoticias.net
-0.0.0.0 unoparty.online
 0.0.0.0 unorn.dedspac.ru
 0.0.0.0 unornamentally.amaniwa.ru
 0.0.0.0 unorthodoxically.amaniwa.ru
