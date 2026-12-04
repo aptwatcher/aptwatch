@@ -1,7 +1,7 @@
 # Title: APT Watch — Full Domain Blocklist
 # Description: All threat domains — merged internal + external feeds
-# Generated: 2026-12-04 12:35:27
-# Entries: 526035
+# Generated: 2026-12-04 18:34:43
+# Entries: 526036
 # Homepage: https://aptwatch.org
 # Sources: APT Watch + StevenBlack (base) + URLhaus + Phishing.Database + CoinBlockerLists
 #
@@ -48731,7 +48731,6 @@
 0.0.0.0 accesssynch.ukit.me
 0.0.0.0 accesstcunet.com
 0.0.0.0 accessteam.iceiy.com
-0.0.0.0 accesstelematics.com
 0.0.0.0 accessthecurrentlyattweb.square.site
 0.0.0.0 accesstrials.store
 0.0.0.0 accessunfidet.servequake.com
@@ -138488,6 +138487,7 @@
 0.0.0.0 beak.amaniwa.ru
 0.0.0.0 beak.bortogat.ru
 0.0.0.0 beak.dedspac.ru
+0.0.0.0 beak.in
 0.0.0.0 beaker.virosat.ru
 0.0.0.0 beakerman.matsuro.ru
 0.0.0.0 beaks.ulitron.ru
@@ -195522,7 +195522,6 @@
 0.0.0.0 d-voyager.com
 0.0.0.0 d-zoneid-2696726-request.web.app
 0.0.0.0 d.101m3.com
-0.0.0.0 d.14yaa.com
 0.0.0.0 d.3656240125.top
 0.0.0.0 d.3656240128.xyz
 0.0.0.0 d.365k240125.top
@@ -214329,7 +214328,6 @@
 0.0.0.0 dreamtooz.ru
 0.0.0.0 dreamvalli.com
 0.0.0.0 dreamvention.myshopunity.com
-0.0.0.0 dreamwatchevent.com
 0.0.0.0 dreamweavesolutions.com
 0.0.0.0 dreamx.duckdns.org
 0.0.0.0 dreamxmaterials.com
@@ -276117,6 +276115,7 @@
 0.0.0.0 hancr.xyz
 0.0.0.0 hand-to-hand.cfolks.pl
 0.0.0.0 hand.amaniwa.ru
+0.0.0.0 hand.genddos.st
 0.0.0.0 hand.vunoolea.ru
 0.0.0.0 handakai.github.io
 0.0.0.0 handb.pl
@@ -300798,6 +300797,7 @@
 0.0.0.0 intellectual.ouichi.ru
 0.0.0.0 intellectually.sikolar.ru
 0.0.0.0 intelli-patterns-12e9.jiyeg28043.workers.dev
+0.0.0.0 intelli-sys.co.zw
 0.0.0.0 intelliads.com
 0.0.0.0 intellibridge53.xyz
 0.0.0.0 intelligence-head.pinsightmedia.com
@@ -302850,6 +302850,7 @@
 0.0.0.0 ios01101001.z7ai.com
 0.0.0.0 ios2026.top
 0.0.0.0 ios22.kchen-nl.workers.dev
+0.0.0.0 ios88.my
 0.0.0.0 iosads24.adcolony.com
 0.0.0.0 iosalpha.onfluencer.net
 0.0.0.0 iosappie.com.svxza.cn
@@ -398268,7 +398269,6 @@
 0.0.0.0 oily.boletuso.ru
 0.0.0.0 oily.dedspac.ru
 0.0.0.0 oilymedication.cn
-0.0.0.0 oim.doganltd.com.tr
 0.0.0.0 oim.qjk.mybluehost.me
 0.0.0.0 oimg.nbcuni.com
 0.0.0.0 oimos.com.mx
@@ -404515,7 +404515,6 @@
 0.0.0.0 ornis.timanar.ru
 0.0.0.0 ornis.ulitron.ru
 0.0.0.0 ornithischian-price.000webhostapp.com
-0.0.0.0 ornm.top
 0.0.0.0 orns2658.com
 0.0.0.0 ornus.xyz
 0.0.0.0 ornxzpfjrthetlzi-dot-millinium.ey.r.appspot.com
@@ -441083,7 +441082,6 @@
 0.0.0.0 quikkwebrepbook.tw
 0.0.0.0 quikye.pages.dev
 0.0.0.0 quildstore.shop
-0.0.0.0 quill-95.com
 0.0.0.0 quill-common-pisces.glitch.me
 0.0.0.0 quillaja.space
 0.0.0.0 quillandquarter.com
@@ -443947,7 +443945,6 @@
 0.0.0.0 rassoujaumeufa-3435.vercel.app
 0.0.0.0 rastani.ru
 0.0.0.0 rastebazaar.ir
-0.0.0.0 raster15.com
 0.0.0.0 rastoron.ru
 0.0.0.0 rastrasagricolas.cl
 0.0.0.0 rastreamento-de-compras-localizacaomlrastreio.online
@@ -464353,6 +464350,7 @@
 0.0.0.0 scoparius.xyz
 0.0.0.0 scope-consent-purger.vercel.app
 0.0.0.0 scope.dedspac.ru
+0.0.0.0 scope68.com
 0.0.0.0 scopelight.com
 0.0.0.0 scopenewauth-govportal.se-sto-1.linodeobjects.com
 0.0.0.0 scopolia.space
@@ -472999,7 +472997,6 @@
 0.0.0.0 star.inh.workers.dev
 0.0.0.0 star.pulseonclick.com
 0.0.0.0 star.ulitron.ru
-0.0.0.0 star.zcnet.net
 0.0.0.0 starat-en-trezorr.pages.dev
 0.0.0.0 starbarylwdager.webflow.io
 0.0.0.0 starbuckssurvey.life
@@ -473675,6 +473672,7 @@
 0.0.0.0 static.yieldmo.com
 0.0.0.0 static.yomedia.vn
 0.0.0.0 static.youappi.com
+0.0.0.0 static.youdm.cn
 0.0.0.0 static.youmi.net
 0.0.0.0 static.younetmedia.com
 0.0.0.0 static.zanox.com
@@ -475024,6 +475022,7 @@
 0.0.0.0 streamline-local-manage-uid36729041.vercel.app
 0.0.0.0 streamlined-byte.vercel.app
 0.0.0.0 streamlined-exit.vercel.app
+0.0.0.0 streammobs.com
 0.0.0.0 streamnf.com
 0.0.0.0 streamseek.net
 0.0.0.0 streamsys-eprex.click
@@ -476626,6 +476625,7 @@
 0.0.0.0 swiftdryblowdryers.org
 0.0.0.0 swiftedgefinvexor-system.com
 0.0.0.0 swiftfieldxc.vercel.app
+0.0.0.0 swiftfusion.tech
 0.0.0.0 swiftnodeaccessrefix.pages.dev
 0.0.0.0 swiftnoderessolves.pages.dev
 0.0.0.0 swiftonyx16.com
@@ -490149,7 +490149,6 @@
 0.0.0.0 vdocs.sasktel.mmspos.com
 0.0.0.0 vdopia.com
 0.0.0.0 vdrgvrtgrstgvr.weebly.com
-0.0.0.0 vdsina.vg
 0.0.0.0 vdterms.samsungcloudsolution.com
 0.0.0.0 ve1.claker.top
 0.0.0.0 ve1.techgeetam.com
@@ -496291,6 +496290,7 @@
 0.0.0.0 win3656.cc
 0.0.0.0 winadiscount.com
 0.0.0.0 winaproduct.com
+0.0.0.0 winbitbrowser.com
 0.0.0.0 wince.dedspac.ru
 0.0.0.0 wincert.us.intellitxt.com
 0.0.0.0 wincleaner.com
@@ -506693,7 +506693,6 @@
 0.0.0.0 www.ggbets.pl
 0.0.0.0 www.ggbetss.com
 0.0.0.0 www.ggdark.net
-0.0.0.0 www.gglchrome.com.cn
 0.0.0.0 www.ggljjk.cc
 0.0.0.0 www.ggrituals.shop
 0.0.0.0 www.ghberyan.shop
@@ -510919,6 +510918,7 @@
 0.0.0.0 www.navebig.top
 0.0.0.0 www.naviroxaloveronjx.com
 0.0.0.0 www.naxeniluxitizufipiletu.info
+0.0.0.0 www.nb1d5v.com
 0.0.0.0 www.nbilft.sbs
 0.0.0.0 www.nbrtrack.com
 0.0.0.0 www.nbtap.com
@@ -524113,6 +524113,7 @@
 0.0.0.0 yehofadeppoi.vercel.app
 0.0.0.0 yeicotjj.github.io
 0.0.0.0 yekhazdcxk.duckdns.org
+0.0.0.0 yektamehr.com
 0.0.0.0 yeld.ulitron.ru
 0.0.0.0 yell.ulitron.ru
 0.0.0.0 yellcom.122.2o7.net
