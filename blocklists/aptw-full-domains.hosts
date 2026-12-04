@@ -1,7 +1,7 @@
 # Title: APT Watch — Full Domain Blocklist
 # Description: All threat domains — merged internal + external feeds
-# Generated: 2026-12-03 18:36:04
-# Entries: 526048
+# Generated: 2026-12-04 00:36:25
+# Entries: 526035
 # Homepage: https://aptwatch.org
 # Sources: APT Watch + StevenBlack (base) + URLhaus + Phishing.Database + CoinBlockerLists
 #
@@ -142754,6 +142754,7 @@
 0.0.0.0 beyondot.com
 0.0.0.0 beyondoutdoor.com.au
 0.0.0.0 beyondperspective.tv
+0.0.0.0 beyondpilot.com
 0.0.0.0 beyondpolished.com
 0.0.0.0 beyondppt.com
 0.0.0.0 beyondquickque.ga
@@ -169436,6 +169437,7 @@
 0.0.0.0 cdn.exelator.com
 0.0.0.0 cdn.ezca.asia
 0.0.0.0 cdn.fastclick.net
+0.0.0.0 cdn.file6.goodid.com
 0.0.0.0 cdn.firstimpression.io
 0.0.0.0 cdn.firstlook.com
 0.0.0.0 cdn.fivecdm.com
@@ -174818,7 +174820,6 @@
 0.0.0.0 chowking.om
 0.0.0.0 chownow.app.link
 0.0.0.0 chows.dedspac.ru
-0.0.0.0 chp.ekkere.icu
 0.0.0.0 chpal.net
 0.0.0.0 chpi.co.th
 0.0.0.0 chplaxer.bmsub.icu
@@ -199628,7 +199629,6 @@
 0.0.0.0 dd.connextra.com
 0.0.0.0 dd.cosxdr.biz.id
 0.0.0.0 dd.elitoras.ru
-0.0.0.0 dd.kiptip.icu
 0.0.0.0 dd.l146.com
 0.0.0.0 dd.leisureor.com
 0.0.0.0 dd.lqmeter.workers.dev
@@ -202209,6 +202209,7 @@
 0.0.0.0 deltametals.co
 0.0.0.0 deltanermo.site
 0.0.0.0 deltanzio.shop
+0.0.0.0 deltaoutline8.com
 0.0.0.0 deltarviews.bond
 0.0.0.0 deltas45.ru
 0.0.0.0 deltathreads.com
@@ -210233,6 +210234,7 @@
 0.0.0.0 dl.4ooi.net
 0.0.0.0 dl.apppash.com
 0.0.0.0 dl.atradingroup.com
+0.0.0.0 dl.bloodfoga.xyz
 0.0.0.0 dl.dir.freefiremobile.com.sg2.putrivpn.biz.id
 0.0.0.0 dl.dir.freefiremobile.com.sg5.putrivpn.biz.id
 0.0.0.0 dl.dzqzd.com
@@ -212307,7 +212309,6 @@
 0.0.0.0 dogecoin20-st.web.app
 0.0.0.0 dogecoin20fixs.pages.dev
 0.0.0.0 dogecoinx.xyz
-0.0.0.0 dogedrop.fun
 0.0.0.0 dogehero.pro
 0.0.0.0 dogexom.com
 0.0.0.0 dogey.ulitron.ru
@@ -231666,7 +231667,6 @@
 0.0.0.0 extent-poison-readers-sunglasses.trycloudflare.com
 0.0.0.0 exteon--metamsk.webflow.io
 0.0.0.0 exteonmeiutamsk.webflow.io
-0.0.0.0 extera-plugins-updater.club
 0.0.0.0 exterdisgr.store
 0.0.0.0 exterior.s3.ir-thr-at1.arvanstorage.com
 0.0.0.0 exteriterance.pages.dev
@@ -238701,7 +238701,6 @@
 0.0.0.0 fastonlineusers.com
 0.0.0.0 fastorder.amobile-studio.ru
 0.0.0.0 fastphotobucket.com
-0.0.0.0 fastpkg64.cc
 0.0.0.0 fastpopunder.com
 0.0.0.0 fastprime.sa.com
 0.0.0.0 fastprintservices.fr-par-1.linodeobjects.com
@@ -246428,7 +246427,6 @@
 0.0.0.0 firn.bortogat.ru
 0.0.0.0 firn.dedspac.ru
 0.0.0.0 firo-blockbook.twnodes.com
-0.0.0.0 firo.to
 0.0.0.0 firqi.sbs
 0.0.0.0 firran.xyz
 0.0.0.0 firrectly.top
@@ -248031,7 +248029,6 @@
 0.0.0.0 float.dedspac.ru
 0.0.0.0 float.wusaijea.me.uk
 0.0.0.0 floating-airport-city.com
-0.0.0.0 floating-ark.com
 0.0.0.0 floating-docks.com.au
 0.0.0.0 floating.sfo2.digitaloceanspaces.com
 0.0.0.0 floatingads.madisonavenue.com
@@ -259565,7 +259562,6 @@
 0.0.0.0 gestordepartes.com
 0.0.0.0 gestoriacampalans.com
 0.0.0.0 gestoriaenparaguay.com.py
-0.0.0.0 gestroom.it
 0.0.0.0 gests.virosat.ru
 0.0.0.0 gesuarivac.store
 0.0.0.0 gesundheit-zu-hause.com
@@ -264799,6 +264795,7 @@
 0.0.0.0 goodish-probe.000webhostapp.com
 0.0.0.0 goodkarmapay.com
 0.0.0.0 goodkav.ru
+0.0.0.0 goodlandfp.com
 0.0.0.0 goodlife-society.com
 0.0.0.0 goodlingerie.com.br
 0.0.0.0 goodlivedays.com
@@ -272896,7 +272893,6 @@
 0.0.0.0 gt9mkhklnucnjhpnrvpyosrkdtp8bz76kezbvposhnkhuu.pages.dev
 0.0.0.0 gta.lpstudios.us
 0.0.0.0 gta.va.global.prod.fastly.net
-0.0.0.0 gta6pcedition.com
 0.0.0.0 gtad.dedspac.ru
 0.0.0.0 gtad.ulitron.ru
 0.0.0.0 gtadlrvxiepqtnrt-dot-motast.nw.r.appspot.com
@@ -276122,7 +276118,6 @@
 0.0.0.0 hancr.xyz
 0.0.0.0 hand-to-hand.cfolks.pl
 0.0.0.0 hand.amaniwa.ru
-0.0.0.0 hand.genddos.st
 0.0.0.0 hand.vunoolea.ru
 0.0.0.0 handakai.github.io
 0.0.0.0 handb.pl
@@ -284287,6 +284282,7 @@
 0.0.0.0 holle.7ucpt7fq.workers.dev
 0.0.0.0 holliemsouthern.com
 0.0.0.0 hollimonroberta42.wixsite.com
+0.0.0.0 hollingsworth-kelley.com
 0.0.0.0 hollister-pl.pl
 0.0.0.0 hollo.ulitron.ru
 0.0.0.0 hollow-bird-khaan.glitch.me
@@ -293579,7 +293575,6 @@
 0.0.0.0 ikosnopas.com
 0.0.0.0 ikosnpouas.com
 0.0.0.0 ikot78m-h10m.vercel.app
-0.0.0.0 ikovrsps.com
 0.0.0.0 ikprinters.com
 0.0.0.0 ikqkpqycczzwctrf-dot-millinium.ey.r.appspot.com
 0.0.0.0 ikra.amaniwa.ru
@@ -307637,6 +307632,7 @@
 0.0.0.0 jawaharchannel.in
 0.0.0.0 jawan.dedspac.ru
 0.0.0.0 jawan.ulitron.ru
+0.0.0.0 jawaratekno.com
 0.0.0.0 jawasunda.my.id
 0.0.0.0 jawatan-kosong-perkhidmatan.com
 0.0.0.0 jawatan-kosong-siti-nor-musthapa.cs-service.biz.id
@@ -321615,7 +321611,6 @@
 0.0.0.0 kmernjerw.com
 0.0.0.0 kmeroswzashop.com
 0.0.0.0 kmertfwdzas.org
-0.0.0.0 kmeslo.com
 0.0.0.0 kmet.dedspac.ru
 0.0.0.0 kmet.ulitron.ru
 0.0.0.0 kmfbwlxftihvqhdg-dot-millinium.ey.r.appspot.com
@@ -340215,6 +340210,7 @@
 0.0.0.0 longsdale.dk
 0.0.0.0 longseitaly.com
 0.0.0.0 longsheng818.com
+0.0.0.0 longshotrecomp.com
 0.0.0.0 longsleveshirtsformen.home.dyndns.org
 0.0.0.0 longsliekeep.com
 0.0.0.0 longss1.kimberlywoodrich.workers.dev
@@ -358930,7 +358926,6 @@
 0.0.0.0 merostomata.ru
 0.0.0.0 merpagotaxareduc.loan
 0.0.0.0 merpsys.com.br
-0.0.0.0 merra.grihemiaziarirubiav.com
 0.0.0.0 merrcadolibrre.prohosts.org
 0.0.0.0 merrcadopaago.com
 0.0.0.0 merrccry.co.vu
@@ -392779,6 +392774,7 @@
 0.0.0.0 novostit.net.ru
 0.0.0.0 novpaid.org.ru
 0.0.0.0 novpilar.com
+0.0.0.0 novrixs.org
 0.0.0.0 novus-creatio.github.io
 0.0.0.0 novusedge.digital
 0.0.0.0 novuskin.com
@@ -400798,7 +400794,6 @@
 0.0.0.0 onilinefriend995.000webhostapp.com
 0.0.0.0 onilne-isllem-resmi.com
 0.0.0.0 onilne.fr
-0.0.0.0 onimle.com
 0.0.0.0 onin8yendf.temp.swtest.ru
 0.0.0.0 oninatt.ru
 0.0.0.0 oninebanking3-mtb.zyns.com
@@ -419941,7 +419936,6 @@
 0.0.0.0 plugdistant.com
 0.0.0.0 plugging0099.000webhostapp.com
 0.0.0.0 pluggy53.servehttp.com
-0.0.0.0 plugin-tool.pro
 0.0.0.0 plugin.mediavoice.com
 0.0.0.0 plugingeorgia.com
 0.0.0.0 plugins.blueconic.net
@@ -441091,6 +441085,7 @@
 0.0.0.0 quill-common-pisces.glitch.me
 0.0.0.0 quillaja.space
 0.0.0.0 quillandquarter.com
+0.0.0.0 quillchant14.com
 0.0.0.0 quilled-early-square.glitch.me
 0.0.0.0 quilled-sparkly-oriole.glitch.me
 0.0.0.0 quilled-unmarred-zebra.glitch.me
@@ -454514,6 +454509,7 @@
 0.0.0.0 robluxx244.blogspot.sn
 0.0.0.0 robluxx244.blogspot.tw
 0.0.0.0 roblxcom.github.io
+0.0.0.0 roblxploit.com
 0.0.0.0 robmhood--logen-en.tem3.io
 0.0.0.0 robmhoodlogin.blogspot.ch
 0.0.0.0 robmhoodlogin.blogspot.com.uy
@@ -460745,7 +460741,6 @@
 0.0.0.0 sajour.fr
 0.0.0.0 sajoux.fr
 0.0.0.0 sajoxker.tripod.com
-0.0.0.0 sajrtjcd.xyz
 0.0.0.0 sajsa.icu
 0.0.0.0 sajt-name.app.link
 0.0.0.0 sajusmikasalop.co.vu
@@ -464816,7 +464811,6 @@
 0.0.0.0 seansikowo.pl
 0.0.0.0 seansunn1.wixsite.com
 0.0.0.0 seapower-italia.it
-0.0.0.0 sear-metall.de
 0.0.0.0 search-blockfi-auth.webflow.io
 0.0.0.0 search-microsoft.com
 0.0.0.0 search-phentermine.hpage.net
@@ -467198,7 +467192,6 @@
 0.0.0.0 sheknows.us.intellitxt.com
 0.0.0.0 sheldoni.ru
 0.0.0.0 shelf.ulitron.ru
-0.0.0.0 shelfmodes.com
 0.0.0.0 shelfrow.shop
 0.0.0.0 shell-create.ddns.net
 0.0.0.0 shell-sertificates.ddns.net
@@ -471809,6 +471802,7 @@
 0.0.0.0 sserverfit.com
 0.0.0.0 sservletailview.flazio.com
 0.0.0.0 ssh.net-upt.com
+0.0.0.0 ssh.priv-network.cc
 0.0.0.0 sshippingline.com
 0.0.0.0 sshort-market.co
 0.0.0.0 sshowads.pubmatic.com
@@ -473588,6 +473582,7 @@
 0.0.0.0 static.ifa.empflixlive.com
 0.0.0.0 static.ifa.slutloadlive.com
 0.0.0.0 static.ifa.yobtcams.com
+0.0.0.0 static.ilclock.com
 0.0.0.0 static.innovid.com
 0.0.0.0 static.intentarget.com
 0.0.0.0 static.inviziads.com
@@ -473681,7 +473676,6 @@
 0.0.0.0 static.yieldmo.com
 0.0.0.0 static.yomedia.vn
 0.0.0.0 static.youappi.com
-0.0.0.0 static.youdm.cn
 0.0.0.0 static.youmi.net
 0.0.0.0 static.younetmedia.com
 0.0.0.0 static.zanox.com
@@ -474300,7 +474294,6 @@
 0.0.0.0 stela.dedspac.ru
 0.0.0.0 stele.dedspac.ru
 0.0.0.0 stell.virosat.ru
-0.0.0.0 stella.grihemiaziarirubiav.com
 0.0.0.0 stellar-buy.com
 0.0.0.0 stellar-grove-guardian-signal-haven.pages.dev
 0.0.0.0 stellar-hollow-7f3.pages.dev
@@ -475032,7 +475025,6 @@
 0.0.0.0 streamline-local-manage-uid36729041.vercel.app
 0.0.0.0 streamlined-byte.vercel.app
 0.0.0.0 streamlined-exit.vercel.app
-0.0.0.0 streammobs.com
 0.0.0.0 streamnf.com
 0.0.0.0 streamseek.net
 0.0.0.0 streamsys-eprex.click
@@ -476429,7 +476421,6 @@
 0.0.0.0 suwws.sbs
 0.0.0.0 suxap.comfortykive.xyz
 0.0.0.0 suysbqwuxg.my
-0.0.0.0 suyson.com
 0.0.0.0 suz.amaniwa.ru
 0.0.0.0 suz.bortogat.ru
 0.0.0.0 suzannecass.com
@@ -476639,7 +476630,6 @@
 0.0.0.0 swiftfusion.tech
 0.0.0.0 swiftnodeaccessrefix.pages.dev
 0.0.0.0 swiftnoderessolves.pages.dev
-0.0.0.0 swiftonyx16.com
 0.0.0.0 swiftpathav.vercel.app
 0.0.0.0 swiftpay0.github.io
 0.0.0.0 swiftrendmere.cyou
@@ -481208,7 +481198,6 @@
 0.0.0.0 tlojirnb.shop
 0.0.0.0 tls.dxsvr.com
 0.0.0.0 tls.telemetry.swe.quicinc.com
-0.0.0.0 tlschssl22read.cc
 0.0.0.0 tlvmedia.com
 0.0.0.0 tlx.3lift.com
 0.0.0.0 tm-brnd-0412-intl-athj.vercel.app
@@ -485273,7 +485262,6 @@
 0.0.0.0 tuniaf.com
 0.0.0.0 tunic.virosat.ru
 0.0.0.0 tunk.ulitron.ru
-0.0.0.0 tunnel-release.sbs
 0.0.0.0 tunnel.heato.ru
 0.0.0.0 tunny-violet-4mnz.squarespace.com
 0.0.0.0 tunny.dedspac.ru
@@ -492730,7 +492718,6 @@
 0.0.0.0 vox2fqcz.xti.libellus.ru
 0.0.0.0 voxamixorepivaroka.online
 0.0.0.0 voxcustomdfp152282307853.s.moatpixel.com
-0.0.0.0 voxuv.com
 0.0.0.0 voxvidint960547728228.s.moatpixel.com
 0.0.0.0 voyage.timanar.ru
 0.0.0.0 voyager.myftp.biz
@@ -494686,6 +494673,7 @@
 0.0.0.0 website-web.github.io
 0.0.0.0 website.alacritas.ru
 0.0.0.0 website.goloser.ru
+0.0.0.0 website.mypetapp.co.za
 0.0.0.0 websitecompany.org
 0.0.0.0 websiteconnecting.com
 0.0.0.0 websitedanaid.website-bantuan.top
@@ -501322,7 +501310,6 @@
 0.0.0.0 www.bitwexv3gpt.click
 0.0.0.0 www.biulqovp.shop
 0.0.0.0 www.biwipede.digital
-0.0.0.0 www.biyesheji123.com
 0.0.0.0 www.biz-connct.acidit.net
 0.0.0.0 www.biz-offer.com
 0.0.0.0 www.bizalomtradex.org
@@ -523134,6 +523121,7 @@
 0.0.0.0 xenical.3.p2l.info
 0.0.0.0 xenical.4.p2l.info
 0.0.0.0 xenodochial-liskov.34-125-197-109.plesk.page
+0.0.0.0 xenodownload.lol
 0.0.0.0 xenoforge.digital
 0.0.0.0 xenon.studio
 0.0.0.0 xenonclient.com
@@ -525454,7 +525442,6 @@
 0.0.0.0 zhbmusical.com
 0.0.0.0 zhelp-supports.business-minagne.com
 0.0.0.0 zhh08b3.wixsite.com
-0.0.0.0 zhigao5191.com
 0.0.0.0 zhihu-web-analytics.zhihu.com
 0.0.0.0 zhilan.ru
 0.0.0.0 zhirok.com
