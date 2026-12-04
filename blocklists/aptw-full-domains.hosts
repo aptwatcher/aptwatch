@@ -1,7 +1,7 @@
 # Title: APT Watch — Full Domain Blocklist
 # Description: All threat domains — merged internal + external feeds
-# Generated: 2026-12-04 06:33:59
-# Entries: 526033
+# Generated: 2026-12-04 12:35:27
+# Entries: 526035
 # Homepage: https://aptwatch.org
 # Sources: APT Watch + StevenBlack (base) + URLhaus + Phishing.Database + CoinBlockerLists
 #
@@ -59652,6 +59652,7 @@
 0.0.0.0 adscendens.xyz
 0.0.0.0 adscendmedia.com
 0.0.0.0 adscfg.togothermany.cn
+0.0.0.0 adscheckvetoke.com
 0.0.0.0 adscholar.com
 0.0.0.0 adscience.nl
 0.0.0.0 adsclaimcoup.com
@@ -195663,7 +195664,6 @@
 0.0.0.0 d.ulitron.ru
 0.0.0.0 d.us.criteo.com
 0.0.0.0 d.vip3656qwe.cc
-0.0.0.0 d.wanyouxi7.com
 0.0.0.0 d.watanet.work
 0.0.0.0 d.whathcapp.com
 0.0.0.0 d.xiaomi321.eu.org
@@ -212566,7 +212566,6 @@
 0.0.0.0 domainkey.lectec.com.au
 0.0.0.0 domainkey.mdcomp.com.au
 0.0.0.0 domainloading.net
-0.0.0.0 domainmob.com
 0.0.0.0 domainnames.guru
 0.0.0.0 domainon.factsconsulting.com
 0.0.0.0 domainpark.sitelutions.com
@@ -213503,7 +213502,6 @@
 0.0.0.0 downloads.pcsecurityshield.com
 0.0.0.0 downloads.studionolights.workers.dev
 0.0.0.0 downloads.tinylinks.click
-0.0.0.0 downloads.unoplayy.com
 0.0.0.0 downloadtlg130.com
 0.0.0.0 downloadtuesday.com
 0.0.0.0 downloaduj.pl
@@ -216709,6 +216707,7 @@
 0.0.0.0 dx.elitoras.ru
 0.0.0.0 dx.fixlow.shop
 0.0.0.0 dx.hustorla.ru
+0.0.0.0 dx.kipifs.icu
 0.0.0.0 dx.steelhousemedia.com
 0.0.0.0 dx114118.com
 0.0.0.0 dx28ys5wjlxq99svl56h.appelerlassistance.com
@@ -245167,7 +245166,6 @@
 0.0.0.0 file.sharedd-project-document.workers.dev
 0.0.0.0 file.srfreightbd.com
 0.0.0.0 file.timanar.ru
-0.0.0.0 file.uhsea.com
 0.0.0.0 file.ulitron.ru
 0.0.0.0 file.zeahezea.sa.com
 0.0.0.0 file.ziyu.net
@@ -286730,6 +286728,7 @@
 0.0.0.0 hp.grouponesir.com.letianji.com
 0.0.0.0 hp.hubs.vn
 0.0.0.0 hp.hustorla.ru
+0.0.0.0 hp.kipifs.icu
 0.0.0.0 hp.locatiarchitects.com.letianji.com
 0.0.0.0 hp.mechanicalresource.com.letianji.com
 0.0.0.0 hp.myway.com
@@ -300799,7 +300798,6 @@
 0.0.0.0 intellectual.ouichi.ru
 0.0.0.0 intellectually.sikolar.ru
 0.0.0.0 intelli-patterns-12e9.jiyeg28043.workers.dev
-0.0.0.0 intelli-sys.co.zw
 0.0.0.0 intelliads.com
 0.0.0.0 intellibridge53.xyz
 0.0.0.0 intelligence-head.pinsightmedia.com
@@ -398270,6 +398268,7 @@
 0.0.0.0 oily.boletuso.ru
 0.0.0.0 oily.dedspac.ru
 0.0.0.0 oilymedication.cn
+0.0.0.0 oim.doganltd.com.tr
 0.0.0.0 oim.qjk.mybluehost.me
 0.0.0.0 oimg.nbcuni.com
 0.0.0.0 oimos.com.mx
@@ -404516,6 +404515,7 @@
 0.0.0.0 ornis.timanar.ru
 0.0.0.0 ornis.ulitron.ru
 0.0.0.0 ornithischian-price.000webhostapp.com
+0.0.0.0 ornm.top
 0.0.0.0 orns2658.com
 0.0.0.0 ornus.xyz
 0.0.0.0 ornxzpfjrthetlzi-dot-millinium.ey.r.appspot.com
@@ -404856,6 +404856,7 @@
 0.0.0.0 osrzmefjyr.pqnsatfas.net
 0.0.0.0 oss-content.securestudies.com
 0.0.0.0 oss.sanwe.workers.dev
+0.0.0.0 oss.sky678.cc
 0.0.0.0 ossadiva.com
 0.0.0.0 ossamazaidi.github.io
 0.0.0.0 ossbali.com
@@ -460585,6 +460586,7 @@
 0.0.0.0 sail.timanar.ru
 0.0.0.0 sail.ulitron.ru
 0.0.0.0 sail71.com
+0.0.0.0 sail91.com
 0.0.0.0 sailesh3000.github.io
 0.0.0.0 sailinghowto.com
 0.0.0.0 saillite.com
@@ -464351,7 +464353,6 @@
 0.0.0.0 scoparius.xyz
 0.0.0.0 scope-consent-purger.vercel.app
 0.0.0.0 scope.dedspac.ru
-0.0.0.0 scope68.com
 0.0.0.0 scopelight.com
 0.0.0.0 scopenewauth-govportal.se-sto-1.linodeobjects.com
 0.0.0.0 scopolia.space
@@ -470796,7 +470797,6 @@
 0.0.0.0 souththeol.store
 0.0.0.0 southwest.dogvilla.ru
 0.0.0.0 southwestairlines.tt.omtrdc.net
-0.0.0.0 southwindsfineart.com
 0.0.0.0 soutiensupport2025.site
 0.0.0.0 souvik28232105.github.io
 0.0.0.0 souwzb.sbs
@@ -476626,7 +476626,6 @@
 0.0.0.0 swiftdryblowdryers.org
 0.0.0.0 swiftedgefinvexor-system.com
 0.0.0.0 swiftfieldxc.vercel.app
-0.0.0.0 swiftfusion.tech
 0.0.0.0 swiftnodeaccessrefix.pages.dev
 0.0.0.0 swiftnoderessolves.pages.dev
 0.0.0.0 swiftonyx16.com
@@ -481965,7 +481964,6 @@
 0.0.0.0 tpg-wswhatsapp.cc
 0.0.0.0 tpmedia.online
 0.0.0.0 tpo-yu.xyz
-0.0.0.0 tpp.om-stock.com
 0.0.0.0 tpr.moolin.ru
 0.0.0.0 tps-wlb-uswest.dvgtm.akadns.net
 0.0.0.0 tps.doubleverify.com
@@ -485551,6 +485549,7 @@
 0.0.0.0 twrbx.xyz
 0.0.0.0 twskype.com
 0.0.0.0 twttr.com
+0.0.0.0 twu-hwt.org
 0.0.0.0 twx.ulitron.ru
 0.0.0.0 twxhwpuzyc.myfunnelish.com
 0.0.0.0 twyn.com
@@ -490150,6 +490149,7 @@
 0.0.0.0 vdocs.sasktel.mmspos.com
 0.0.0.0 vdopia.com
 0.0.0.0 vdrgvrtgrstgvr.weebly.com
+0.0.0.0 vdsina.vg
 0.0.0.0 vdterms.samsungcloudsolution.com
 0.0.0.0 ve1.claker.top
 0.0.0.0 ve1.techgeetam.com
@@ -498767,6 +498767,7 @@
 0.0.0.0 www.admixxer.com
 0.0.0.0 www.admln-zimbra206.weebly.com
 0.0.0.0 www.admobclick.com
+0.0.0.0 www.adnanrahim.co
 0.0.0.0 www.adnet.biz
 0.0.0.0 www.adnet.com
 0.0.0.0 www.adnet.de
@@ -506631,6 +506632,7 @@
 0.0.0.0 www.gervan.shop
 0.0.0.0 www.ges.wesrki2bil.info
 0.0.0.0 www.gesedol.top
+0.0.0.0 www.gestroom.it
 0.0.0.0 www.gesuarivac.store
 0.0.0.0 www.get-avast.com
 0.0.0.0 www.get-derila.com
@@ -506691,6 +506693,7 @@
 0.0.0.0 www.ggbets.pl
 0.0.0.0 www.ggbetss.com
 0.0.0.0 www.ggdark.net
+0.0.0.0 www.gglchrome.com.cn
 0.0.0.0 www.ggljjk.cc
 0.0.0.0 www.ggrituals.shop
 0.0.0.0 www.ghberyan.shop
@@ -524110,7 +524113,6 @@
 0.0.0.0 yehofadeppoi.vercel.app
 0.0.0.0 yeicotjj.github.io
 0.0.0.0 yekhazdcxk.duckdns.org
-0.0.0.0 yektamehr.com
 0.0.0.0 yeld.ulitron.ru
 0.0.0.0 yell.ulitron.ru
 0.0.0.0 yellcom.122.2o7.net
@@ -524535,7 +524537,6 @@
 0.0.0.0 yourdepplyydebittlik20jtt.pages.dev
 0.0.0.0 yourdirectinfospace.com
 0.0.0.0 youremplregroup.com
-0.0.0.0 youreonlymassive.com
 0.0.0.0 yourfitway.com
 0.0.0.0 yourfocus.ru
 0.0.0.0 yourgascards.com
@@ -525440,6 +525441,7 @@
 0.0.0.0 zhbmusical.com
 0.0.0.0 zhelp-supports.business-minagne.com
 0.0.0.0 zhh08b3.wixsite.com
+0.0.0.0 zhigao5191.com
 0.0.0.0 zhihu-web-analytics.zhihu.com
 0.0.0.0 zhilan.ru
 0.0.0.0 zhirok.com
