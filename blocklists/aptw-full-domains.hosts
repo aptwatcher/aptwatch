@@ -1,7 +1,7 @@
 # Title: APT Watch — Full Domain Blocklist
 # Description: All threat domains — merged internal + external feeds
-# Generated: 2026-12-05 06:34:27
-# Entries: 526051
+# Generated: 2026-12-05 12:34:22
+# Entries: 526069
 # Homepage: https://aptwatch.org
 # Sources: APT Watch + StevenBlack (base) + URLhaus + Phishing.Database + CoinBlockerLists
 #
@@ -169165,6 +169165,7 @@
 0.0.0.0 cdn-bridge-docs-trzor.webflow.io
 0.0.0.0 cdn-bridges-trz-auth.webflow.io
 0.0.0.0 cdn-cbc-v3.conductrics.com
+0.0.0.0 cdn-cca1b8e4.autoant.net
 0.0.0.0 cdn-cf-hc-banners.hgonline.net
 0.0.0.0 cdn-cf.postitial.com
 0.0.0.0 cdn-channels-pixel.ex.co
@@ -169400,6 +169401,7 @@
 0.0.0.0 cdn.contentspread.net
 0.0.0.0 cdn.contineljs.com
 0.0.0.0 cdn.cookielaw.org
+0.0.0.0 cdn.coredelivr.com
 0.0.0.0 cdn.corporatereward.net
 0.0.0.0 cdn.cpmstar.com
 0.0.0.0 cdn.cpxinteractive.com
@@ -173544,6 +173546,7 @@
 0.0.0.0 cheatdiamond.my.id
 0.0.0.0 cheaters.matsuro.ru
 0.0.0.0 cheatingdome.us.intellitxt.com
+0.0.0.0 cheatscan.club
 0.0.0.0 cheatsheetketo.com
 0.0.0.0 cheatstandoff2.ru
 0.0.0.0 cheb-hassni-ft-zahouaniya.malagatour.es
@@ -214572,6 +214575,7 @@
 0.0.0.0 drishanichatterjee.in
 0.0.0.0 drisk.ulitron.ru
 0.0.0.0 drisk.virosat.ru
+0.0.0.0 drisneycdn.com
 0.0.0.0 drit-meta-worp-biz.pages.dev
 0.0.0.0 drit-meta.pages.dev
 0.0.0.0 driv6-cloverimaging.qkipikpp.es
@@ -231453,6 +231457,7 @@
 0.0.0.0 explorepro.org
 0.0.0.0 explorer.btgofficial.org
 0.0.0.0 explorer.production.qldvvmc.com.au
+0.0.0.0 explorer.vg
 0.0.0.0 explorersholidays.com
 0.0.0.0 explorertechnembe.cu.ma
 0.0.0.0 explorethenationnowbb.pages.dev
@@ -245169,7 +245174,6 @@
 0.0.0.0 file.sharedd-project-document.workers.dev
 0.0.0.0 file.srfreightbd.com
 0.0.0.0 file.timanar.ru
-0.0.0.0 file.uhsea.com
 0.0.0.0 file.ulitron.ru
 0.0.0.0 file.zeahezea.sa.com
 0.0.0.0 file.ziyu.net
@@ -246390,6 +246394,7 @@
 0.0.0.0 firmacaja.beget.tech
 0.0.0.0 firmadigitalliber.com
 0.0.0.0 firmamental-coil.000webhostapp.com
+0.0.0.0 firmamentclient.com
 0.0.0.0 firmanzpeculencia.com
 0.0.0.0 firmavalor.store
 0.0.0.0 firmavanca.com
@@ -260115,6 +260120,7 @@
 0.0.0.0 getsmartifi.com
 0.0.0.0 getsnow-grnabgid.forumz.info
 0.0.0.0 getsoffertoday.com
+0.0.0.0 getsolara.site
 0.0.0.0 getsoload.com
 0.0.0.0 getsolutionpoint.info
 0.0.0.0 getsoulful.us
@@ -276423,6 +276429,7 @@
 0.0.0.0 happylegssa.com
 0.0.0.0 happylizard.build067.wpsandbox.app
 0.0.0.0 happymoja.icu
+0.0.0.0 happynewyearhehe.com
 0.0.0.0 happyparcel.cyou
 0.0.0.0 happypocket.com.co
 0.0.0.0 happypur.com
@@ -342351,7 +342358,6 @@
 0.0.0.0 lum22.vercel.app
 0.0.0.0 lum4.com
 0.0.0.0 luma.dedspac.ru
-0.0.0.0 lumacrea.com
 0.0.0.0 lumakkitchenware.com
 0.0.0.0 lumanfountiose.com
 0.0.0.0 lumaqest.vercel.app
@@ -352171,7 +352177,6 @@
 0.0.0.0 maluenda.org
 0.0.0.0 malunkii.peyzazh-zmahannya.mom
 0.0.0.0 maluonlinedig.com
-0.0.0.0 malupieng.com.br
 0.0.0.0 malva.virosat.ru
 0.0.0.0 malvealbor.store
 0.0.0.0 malvim.net
@@ -373740,7 +373745,6 @@
 0.0.0.0 mothermoonfathersun.org
 0.0.0.0 motherofpearlproductions.com
 0.0.0.0 mothersoftware.in
-0.0.0.0 mothertouch.ac.zw
 0.0.0.0 mothertouchgroup.org
 0.0.0.0 mothopogamelodge.co.za
 0.0.0.0 mothrash.vercel.app
@@ -396052,6 +396056,8 @@
 0.0.0.0 odin-facebook.rubynor.com
 0.0.0.0 odin.boletuso.ru
 0.0.0.0 odin.dedspac.ru
+0.0.0.0 odinclient.com
+0.0.0.0 odinclient.net
 0.0.0.0 odinondrive.odiner.workers.dev
 0.0.0.0 odishafresh.com
 0.0.0.0 odishapharmacyboard.org
@@ -398274,7 +398280,6 @@
 0.0.0.0 oily.boletuso.ru
 0.0.0.0 oily.dedspac.ru
 0.0.0.0 oilymedication.cn
-0.0.0.0 oim.doganltd.com.tr
 0.0.0.0 oim.qjk.mybluehost.me
 0.0.0.0 oimg.nbcuni.com
 0.0.0.0 oimos.com.mx
@@ -404405,6 +404410,8 @@
 0.0.0.0 orin.dedspac.ru
 0.0.0.0 orin.ulitron.ru
 0.0.0.0 orinasmagr.store
+0.0.0.0 oringo-client.com
+0.0.0.0 oringoclient.online
 0.0.0.0 orinokoworks.com
 0.0.0.0 orion-trace.pages.dev
 0.0.0.0 orion-vault-6r1.pages.dev
@@ -414523,6 +414530,7 @@
 0.0.0.0 pentagono.g12.br
 0.0.0.0 pentahospital.pl
 0.0.0.0 pentelic-axes.000webhostapp.com
+0.0.0.0 pentest-pages.six-two.dev
 0.0.0.0 pentestinglab.com
 0.0.0.0 pentingyakinweb.com
 0.0.0.0 pentlyconger.com
@@ -439289,6 +439297,7 @@
 0.0.0.0 qelsfuqieghidvqp-dot-millinium.ey.r.appspot.com
 0.0.0.0 qelvadrik.net
 0.0.0.0 qelvarnok.org
+0.0.0.0 qelvhash.com
 0.0.0.0 qelvundario.shop
 0.0.0.0 qelwkawdh.ga
 0.0.0.0 qemwmbjvxwa0wjtjz5t.vision-bqtt.com
@@ -460265,7 +460274,6 @@
 0.0.0.0 safeurl-sharepoint-account-hvlaw.sohaibislamjoy.top
 0.0.0.0 safeurl.maxthon.cn
 0.0.0.0 safewalletconnect.net
-0.0.0.0 safewatertech.com
 0.0.0.0 safeway96e7e.weebly.com
 0.0.0.0 safewaysecurityscreens.com.au
 0.0.0.0 safewebgrowthnation.vercel.app
@@ -464359,7 +464367,6 @@
 0.0.0.0 scoparius.xyz
 0.0.0.0 scope-consent-purger.vercel.app
 0.0.0.0 scope.dedspac.ru
-0.0.0.0 scope68.com
 0.0.0.0 scopelight.com
 0.0.0.0 scopenewauth-govportal.se-sto-1.linodeobjects.com
 0.0.0.0 scopolia.space
@@ -468782,11 +468789,21 @@
 0.0.0.0 skyauction.122.2o7.net
 0.0.0.0 skybarrow-system.com
 0.0.0.0 skybarrowfundvia-app.com
+0.0.0.0 skyblock-addons.org
+0.0.0.0 skyblock-extras.org
+0.0.0.0 skyblockaddons.org
+0.0.0.0 skyblocker.me
+0.0.0.0 skyblocker.st
+0.0.0.0 skyblockextras.org
+0.0.0.0 skyblockprofileviewer.com
 0.0.0.0 skybydream.com
 0.0.0.0 skycithereforeit.com
 0.0.0.0 skye.amaniwa.ru
 0.0.0.0 skyera-hk.com
 0.0.0.0 skyfieldscroll.xyz
+0.0.0.0 skyhanni.dev
+0.0.0.0 skyhanni.me
+0.0.0.0 skyhanni.st
 0.0.0.0 skyhighcraft.com
 0.0.0.0 skyinformdata.com
 0.0.0.0 skyline-corporate.net
@@ -468802,6 +468819,7 @@
 0.0.0.0 skymailsurport.weebly.com
 0.0.0.0 skymiro.ru
 0.0.0.0 skynet.sportsbeech.com
+0.0.0.0 skyocean.lol
 0.0.0.0 skype-online0345.web.app
 0.0.0.0 skype.dw.land.to
 0.0.0.0 skype.elitoras.ru
@@ -473680,6 +473698,7 @@
 0.0.0.0 static.yieldmo.com
 0.0.0.0 static.yomedia.vn
 0.0.0.0 static.youappi.com
+0.0.0.0 static.youdm.cn
 0.0.0.0 static.youmi.net
 0.0.0.0 static.younetmedia.com
 0.0.0.0 static.zanox.com
@@ -475029,6 +475048,7 @@
 0.0.0.0 streamline-local-manage-uid36729041.vercel.app
 0.0.0.0 streamlined-byte.vercel.app
 0.0.0.0 streamlined-exit.vercel.app
+0.0.0.0 streammobs.com
 0.0.0.0 streamnf.com
 0.0.0.0 streamseek.net
 0.0.0.0 streamsys-eprex.click
@@ -477631,7 +477651,6 @@
 0.0.0.0 taiwan.news-pravda.com
 0.0.0.0 taiyangchengwangshangkaihuqunaliya.verifytoken.com
 0.0.0.0 taizfbuhgowpawhafyuq23nb2v9kq0rmg.oast.fun
-0.0.0.0 taizi.fdstat.vip
 0.0.0.0 taj.dedspac.ru
 0.0.0.0 tajikistan.noyaidetipio.qpon
 0.0.0.0 tajnder.pl
@@ -506645,7 +506664,6 @@
 0.0.0.0 www.gervan.shop
 0.0.0.0 www.ges.wesrki2bil.info
 0.0.0.0 www.gesedol.top
-0.0.0.0 www.gestroom.it
 0.0.0.0 www.gesuarivac.store
 0.0.0.0 www.get-avast.com
 0.0.0.0 www.get-derila.com
