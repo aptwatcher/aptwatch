@@ -1,7 +1,7 @@
 # Title: APT Watch — Full Domain Blocklist
 # Description: All threat domains — merged internal + external feeds
-# Generated: 2026-12-07 06:34:45
-# Entries: 527115
+# Generated: 2026-12-07 12:34:53
+# Entries: 527127
 # Homepage: https://aptwatch.org
 # Sources: APT Watch + StevenBlack (base) + URLhaus + Phishing.Database + CoinBlockerLists
 #
@@ -52442,6 +52442,7 @@
 0.0.0.0 acridoxena.online
 0.0.0.0 acridoxena.ru
 0.0.0.0 acridtwist.com
+0.0.0.0 acrilicoporto.pt
 0.0.0.0 acrimony.bluestacko.ru
 0.0.0.0 acrindoline.vadilops.ru
 0.0.0.0 acris.dedspac.ru
@@ -55137,6 +55138,7 @@
 0.0.0.0 adcrops.net
 0.0.0.0 adcropswnet.ru
 0.0.0.0 adcs.rqmob.com
+0.0.0.0 adctanzania.co.tz
 0.0.0.0 adctsgakcjkjwchn-dot-millinium.ey.r.appspot.com
 0.0.0.0 adcuratorstechtrail.vercel.app
 0.0.0.0 adcv.jp
@@ -71719,7 +71721,6 @@
 0.0.0.0 alined.dedspac.ru
 0.0.0.0 alined.matsuro.ru
 0.0.0.0 alined.virosat.ru
-0.0.0.0 alineeleuterio.com.br
 0.0.0.0 aliner.dedspac.ru
 0.0.0.0 alines.vadilops.ru
 0.0.0.0 alinesvrce.weebly.com
@@ -115635,6 +115636,7 @@
 0.0.0.0 audiblesobs.com
 0.0.0.0 audicat.net
 0.0.0.0 audicomsrl.com
+0.0.0.0 audicontadores.com
 0.0.0.0 audid-api.taobao.com
 0.0.0.0 audience-crouch.dvrlists.com
 0.0.0.0 audience-local-ads-main-418507293.vercel.app
@@ -125103,7 +125105,6 @@
 0.0.0.0 babas.ulitron.ru
 0.0.0.0 babasio.com
 0.0.0.0 babaskan.ru
-0.0.0.0 babaszepsegverseny.hu
 0.0.0.0 babawa3213.liveblog365.com
 0.0.0.0 babawebdesign.com
 0.0.0.0 babawest12.weeblysite.com
@@ -138526,7 +138527,6 @@
 0.0.0.0 beak.amaniwa.ru
 0.0.0.0 beak.bortogat.ru
 0.0.0.0 beak.dedspac.ru
-0.0.0.0 beak.in
 0.0.0.0 beaker.virosat.ru
 0.0.0.0 beakerman.matsuro.ru
 0.0.0.0 beaks.ulitron.ru
@@ -169641,7 +169641,6 @@
 0.0.0.0 cdn.exelator.com
 0.0.0.0 cdn.ezca.asia
 0.0.0.0 cdn.fastclick.net
-0.0.0.0 cdn.file6.goodid.com
 0.0.0.0 cdn.firstimpression.io
 0.0.0.0 cdn.firstlook.com
 0.0.0.0 cdn.fivecdm.com
@@ -171244,6 +171243,7 @@
 0.0.0.0 cf-us-popular.dash.pv-cdn.net
 0.0.0.0 cf-v2ray-node.pages.dev
 0.0.0.0 cf-vl-alicloud-best-domains.thebestfeige.workers.dev
+0.0.0.0 cf-webapi.cfd
 0.0.0.0 cf-worker-pages-proxy.1352562939.workers.dev
 0.0.0.0 cf-worker-vless.victorlens.com
 0.0.0.0 cf-workers-free-node.2178687569.workers.dev
@@ -185255,6 +185255,7 @@
 0.0.0.0 communication-act.ddns.net
 0.0.0.0 communication-diary-thwart.vercel.app
 0.0.0.0 communication-ergo-additional-their.vercel.app
+0.0.0.0 communication-hub.vg
 0.0.0.0 communication-journal-stop.vercel.app
 0.0.0.0 communication-register-check.vercel.app
 0.0.0.0 communicationcenrale-ba5b01.ingress-daribow.ewp.live
@@ -185328,6 +185329,7 @@
 0.0.0.0 community.fb-pages-87311170493185500542.qf4owyef2n-xoy4w7wpr6pw.p.runcloud.link
 0.0.0.0 community.fb-pages-99558416152942940161.qf4owyef2n-xoy4w7wpr6pw.p.runcloud.link
 0.0.0.0 community.films43.me
+0.0.0.0 community.firm.in
 0.0.0.0 community.manage-app-uuid32899926009389349564.q8pwzeiv8n-ewx3lwn7l4zq.p.runcloud.link
 0.0.0.0 community.manage-app-uuid72329026450911547548.q8pwzeiv8n-ewx3lwn7l4zq.p.runcloud.link
 0.0.0.0 community.microsoftbusinessapps.com
@@ -193858,6 +193860,7 @@
 0.0.0.0 curite.dod-upload.dodortar.ru
 0.0.0.0 curium.virosat.ru
 0.0.0.0 curiumo.ru
+0.0.0.0 curiumreborn.phantomstealer.st
 0.0.0.0 curl.amaniwa.ru
 0.0.0.0 curl.boletuso.ru
 0.0.0.0 curl.dedspac.ru
@@ -195756,7 +195759,6 @@
 0.0.0.0 d-voyager.com
 0.0.0.0 d-zoneid-2696726-request.web.app
 0.0.0.0 d.101m3.com
-0.0.0.0 d.14yaa.com
 0.0.0.0 d.3656240125.top
 0.0.0.0 d.3656240128.xyz
 0.0.0.0 d.365k240125.top
@@ -202445,7 +202447,6 @@
 0.0.0.0 deltametals.co
 0.0.0.0 deltanermo.site
 0.0.0.0 deltanzio.shop
-0.0.0.0 deltaoutline8.com
 0.0.0.0 deltarviews.bond
 0.0.0.0 deltas45.ru
 0.0.0.0 deltathreads.com
@@ -208624,6 +208625,7 @@
 0.0.0.0 dinamicamelyra-platform.com
 0.0.0.0 dinamicas.sucursalpersonalonline.com
 0.0.0.0 dinamiccrt.shop
+0.0.0.0 dinamikakargo.com
 0.0.0.0 dinamiqueconnects.myddns.me
 0.0.0.0 dinamyc.owaa-360.workers.dev
 0.0.0.0 dinanshu2006.github.io
@@ -213603,6 +213605,7 @@
 0.0.0.0 down.irntoken-zf.biz
 0.0.0.0 down.metamask-us.cc
 0.0.0.0 down.pcclear.com
+0.0.0.0 down.qqfarmer.com.cn
 0.0.0.0 down.rmsitexzweb.cc
 0.0.0.0 down.sqlnetcat.com
 0.0.0.0 down.t0kanpoaket.biz
@@ -214574,7 +214577,6 @@
 0.0.0.0 dreamtooz.ru
 0.0.0.0 dreamvalli.com
 0.0.0.0 dreamvention.myshopunity.com
-0.0.0.0 dreamwatchevent.com
 0.0.0.0 dreamweavesolutions.com
 0.0.0.0 dreamx.duckdns.org
 0.0.0.0 dreamxmaterials.com
@@ -218825,6 +218827,7 @@
 0.0.0.0 easycommerce.plus
 0.0.0.0 easyconnectionwallet.com
 0.0.0.0 easycontainer.co.th
+0.0.0.0 easycryptos.org
 0.0.0.0 easydappsfix.com
 0.0.0.0 easydec.iinkedin.li
 0.0.0.0 easydosensenken.de
@@ -218860,6 +218863,7 @@
 0.0.0.0 easyport.in
 0.0.0.0 easyprofithunters.com
 0.0.0.0 easyqapark.vu
+0.0.0.0 easyrentbyowner.com
 0.0.0.0 easyresearchsolutions.com
 0.0.0.0 easyrideug.com
 0.0.0.0 easys.duckdns.org
@@ -219803,6 +219807,7 @@
 0.0.0.0 ebubxsbsqh.duckdns.org
 0.0.0.0 ebuddynews.com
 0.0.0.0 ebullienceinabundance.com
+0.0.0.0 ebullientlife.in
 0.0.0.0 eburdwanmuktodhara.org.in
 0.0.0.0 eburkhardt.techvalleyabbottabad.pk
 0.0.0.0 eburnean-brogue.shop
@@ -283259,6 +283264,7 @@
 0.0.0.0 hitlounge.com
 0.0.0.0 hitly.pl
 0.0.0.0 hitmailreview2.web.app
+0.0.0.0 hitman-pro.ru
 0.0.0.0 hitman71hd-wixsite-com.filesusr.com
 0.0.0.0 hitmanpro.tech
 0.0.0.0 hitmodel.net
@@ -289114,7 +289120,6 @@
 0.0.0.0 humansync.net
 0.0.0.0 humanverify.net
 0.0.0.0 humanwarnings.com
-0.0.0.0 humasjatim.id
 0.0.0.0 humayunsaghir.github.io
 0.0.0.0 humbaur.hr
 0.0.0.0 humbertocarpio.com
@@ -294029,6 +294034,7 @@
 0.0.0.0 ilalp.top
 0.0.0.0 ilanaskitnevsky.com.br
 0.0.0.0 ilanchezhian-m.github.io
+0.0.0.0 ilangademolition.co.za
 0.0.0.0 ilanglraek.duckdns.org
 0.0.0.0 ilanrubinmusic.com
 0.0.0.0 ilanur.com
@@ -301295,7 +301301,6 @@
 0.0.0.0 intellectual.ouichi.ru
 0.0.0.0 intellectually.sikolar.ru
 0.0.0.0 intelli-patterns-12e9.jiyeg28043.workers.dev
-0.0.0.0 intelli-sys.co.zw
 0.0.0.0 intelliads.com
 0.0.0.0 intellibridge53.xyz
 0.0.0.0 intelligence-head.pinsightmedia.com
@@ -308131,6 +308136,7 @@
 0.0.0.0 jawaharchannel.in
 0.0.0.0 jawan.dedspac.ru
 0.0.0.0 jawan.ulitron.ru
+0.0.0.0 jawaratekno.com
 0.0.0.0 jawasunda.my.id
 0.0.0.0 jawatan-kosong-perkhidmatan.com
 0.0.0.0 jawatan-kosong-siti-nor-musthapa.cs-service.biz.id
@@ -343067,6 +343073,7 @@
 0.0.0.0 lumen-field.pages.dev
 0.0.0.0 lumen-haven-diz.pages.dev
 0.0.0.0 lumen-hollow.pages.dev
+0.0.0.0 lumen-ivory.com
 0.0.0.0 lumen-loop.pages.dev
 0.0.0.0 lumen25.com
 0.0.0.0 lumens.lk
@@ -352160,7 +352167,6 @@
 0.0.0.0 main.exoclick.com
 0.0.0.0 main.exosrv.com
 0.0.0.0 main.fbmmnsnnsm-6061949153.1oxjkps3ah-yjr3oxzrm31m.p.runcloud.link
-0.0.0.0 main.lahoreshoes.com
 0.0.0.0 main.lancefiber.net
 0.0.0.0 main.museumofwesternco.live
 0.0.0.0 main.paylessautoz.de
@@ -358013,7 +358019,6 @@
 0.0.0.0 medleyads.com
 0.0.0.0 medli090.000webhostapp.com
 0.0.0.0 medline-shape-pts-inspector.trycloudflare.com
-0.0.0.0 medlinelab.com
 0.0.0.0 medlinks.ca
 0.0.0.0 medmaskaxtensaion.webflow.io
 0.0.0.0 medmopharma.com
@@ -369836,6 +369841,7 @@
 0.0.0.0 mirror.aliique.fr
 0.0.0.0 mirror.dlv.promvopil.com
 0.0.0.0 mirror.heato.ru
+0.0.0.0 mirror.phantomstealer.st
 0.0.0.0 mirror.pointroll.com
 0.0.0.0 mirroran.ru
 0.0.0.0 mirrorblacks.gq
@@ -372715,7 +372721,6 @@
 0.0.0.0 mocktestlab.com
 0.0.0.0 mockup-instagram-dio.vercel.app
 0.0.0.0 mockup.metradigitalmedia.com
-0.0.0.0 mockupcorporation.com
 0.0.0.0 mockz.com
 0.0.0.0 mocleran.com
 0.0.0.0 mocloudmacs.ch46650.tmweb.ru
@@ -373700,7 +373705,6 @@
 0.0.0.0 monilia.ru
 0.0.0.0 monily.ru
 0.0.0.0 moninfosma.temp.swtest.ru
-0.0.0.0 moniquejhingon.com
 0.0.0.0 moniquerfrancis.com
 0.0.0.0 moniquestunning.sellfy.store
 0.0.0.0 monirshouvo.github.io
@@ -382559,6 +382563,7 @@
 0.0.0.0 nagiefoteczki.cleverapps.io
 0.0.0.0 nagite.ml
 0.0.0.0 nagivfcoixdxdaavyonvxpcfuh-dot-gleowayel400503.uc.r.appspot.com
+0.0.0.0 nagl.com.pg
 0.0.0.0 nagndikbexzrjior-dot-millinium.ey.r.appspot.com
 0.0.0.0 nagore.me
 0.0.0.0 nagoya-central.com
@@ -402914,6 +402919,7 @@
 0.0.0.0 onyukvpbnbkarjnx-dot-millinium.ey.r.appspot.com
 0.0.0.0 onywatch.pro
 0.0.0.0 onyx-attractive-oak.glitch.me
+0.0.0.0 onyx-medical.com
 0.0.0.0 onyx-motley-postbox.glitch.me
 0.0.0.0 onyx-stores.com
 0.0.0.0 onyx.ulitron.ru
@@ -405187,6 +405193,7 @@
 0.0.0.0 orient-water.com
 0.0.0.0 orientationpour-tous.fr
 0.0.0.0 orientedargument.com
+0.0.0.0 orientedworld.com
 0.0.0.0 orientgrammarschools.edu.pk
 0.0.0.0 orieressons.co.ke
 0.0.0.0 oriethfiel.com
@@ -409424,7 +409431,6 @@
 0.0.0.0 paidacct.000webhostapp.com
 0.0.0.0 paidbigjgbnzxygl-dot-millinium.ey.r.appspot.com
 0.0.0.0 paideng.sbs
-0.0.0.0 paidinsunshine.com
 0.0.0.0 paidleboncoinnfr.000webhostapp.com
 0.0.0.0 paidonbillstoday.com
 0.0.0.0 paidpromotionin.blogspot.com.es
@@ -420569,6 +420575,7 @@
 0.0.0.0 plenavalorenca.com
 0.0.0.0 plenavia.cl
 0.0.0.0 plenet.in
+0.0.0.0 plenia.pt
 0.0.0.0 plenicompa.store
 0.0.0.0 plenipotent-screens.000webhostapp.com
 0.0.0.0 plenonior.red
@@ -423582,6 +423589,7 @@
 0.0.0.0 pos.drivrr.com
 0.0.0.0 pos.healthrxbd.com
 0.0.0.0 pos.miebp.com
+0.0.0.0 pos.nittosupport.ca
 0.0.0.0 pos.vfixit.com.au
 0.0.0.0 pos2.usahawan.cc
 0.0.0.0 posadalalucia.com.ar
@@ -426319,7 +426327,6 @@
 0.0.0.0 precinctfinder.com
 0.0.0.0 precioespeciales.com
 0.0.0.0 preciosaalimentos.com.br
-0.0.0.0 preciosasjoyitas.com.mx
 0.0.0.0 precious-person-875680.framer.app
 0.0.0.0 precious-toffee-b5074f.netlify.app
 0.0.0.0 precious-ziraat1-7b9148.netlify.app
@@ -428327,6 +428334,7 @@
 0.0.0.0 problems-repair.business-minagne.com
 0.0.0.0 problemspage.ujzo9mpalm-ewx3ldz9k6zq.p.temp-site.link
 0.0.0.0 problmsapphelps00.duckdns.org
+0.0.0.0 probnx.com
 0.0.0.0 probolan50.pl
 0.0.0.0 probreastplus.pl
 0.0.0.0 probusinesshub.com
@@ -444719,6 +444727,7 @@
 0.0.0.0 raq.programtts.top
 0.0.0.0 raqamtasdiqlash.com
 0.0.0.0 raqi-gamer.github.io
+0.0.0.0 raqmnh.com
 0.0.0.0 raqnor.com
 0.0.0.0 raquelbarros.com.br
 0.0.0.0 raquelnash.autos
@@ -450691,6 +450700,7 @@
 0.0.0.0 res.media.net
 0.0.0.0 res.mmstat.com
 0.0.0.0 res.pricenex.com
+0.0.0.0 res.stackra.io
 0.0.0.0 res.ulitron.ru
 0.0.0.0 res1.applovin.com
 0.0.0.0 res1wwwd-o-tamazond-o-tit.vcatalyst.xyz
@@ -461492,6 +461502,7 @@
 0.0.0.0 sail.timanar.ru
 0.0.0.0 sail.ulitron.ru
 0.0.0.0 sail71.com
+0.0.0.0 sail91.com
 0.0.0.0 sailesh3000.github.io
 0.0.0.0 sailinghowto.com
 0.0.0.0 saillite.com
@@ -468215,6 +468226,7 @@
 0.0.0.0 shipgratis.eu
 0.0.0.0 shipment234.vercel.app
 0.0.0.0 shipment324.vercel.app
+0.0.0.0 shipminttracking.net
 0.0.0.0 shiporama.com
 0.0.0.0 shipping-arch-support-sura.vercel.app
 0.0.0.0 shipping-local-ads-manage-idd153248.vercel.app
@@ -468257,6 +468269,7 @@
 0.0.0.0 shiviislive.github.io
 0.0.0.0 shivmundhe7.github.io
 0.0.0.0 shivshreetravelworld.com
+0.0.0.0 shivsoftwaresolutions.com
 0.0.0.0 shivuu2803.github.io
 0.0.0.0 shizhong.pilot45.com
 0.0.0.0 shjyzxzx.com
@@ -475986,6 +475999,7 @@
 0.0.0.0 streamline-local-manage-uid36729041.vercel.app
 0.0.0.0 streamlined-byte.vercel.app
 0.0.0.0 streamlined-exit.vercel.app
+0.0.0.0 streammobs.com
 0.0.0.0 streamnf.com
 0.0.0.0 streamseek.net
 0.0.0.0 streamsys-eprex.click
@@ -476388,6 +476402,7 @@
 0.0.0.0 sudahosting.com
 0.0.0.0 sudais73.github.io
 0.0.0.0 sudan.news-pravda.com
+0.0.0.0 sudariocontabilidade.com.br
 0.0.0.0 sudarshanabpatil.github.io
 0.0.0.0 sudd.ulitron.ru
 0.0.0.0 suddenplot.com
@@ -477428,7 +477443,6 @@
 0.0.0.0 svetly-kapitek.pro
 0.0.0.0 svetlykapitek-cz.com
 0.0.0.0 svi-wswhatsapp.cc
-0.0.0.0 svirtual.sanviatorperu.edu.pe
 0.0.0.0 svit-zer.com
 0.0.0.0 svitzamenstvo.com
 0.0.0.0 svlwqvkcagq.moolin.ru
@@ -478386,6 +478400,7 @@
 0.0.0.0 tab.dedspac.ru
 0.0.0.0 tab.dellrescue.com
 0.0.0.0 tab.myreserp.com
+0.0.0.0 tabak.hr
 0.0.0.0 tabby.dedspac.ru
 0.0.0.0 tabby.virosat.ru
 0.0.0.0 tabbyapi.com
@@ -481113,7 +481128,6 @@
 0.0.0.0 therozgaar.in
 0.0.0.0 therwwd-teratghtdt-btaeittrearjecdhetalitnoudnttr-nrea-eachhee.lon1.cdn.digitaloceanspaces.com
 0.0.0.0 thesafarigarden.com
-0.0.0.0 thesalons.in
 0.0.0.0 thesciencequest.info
 0.0.0.0 thescoopbakersfield.com
 0.0.0.0 thesearchagency.net
@@ -482174,7 +482188,6 @@
 0.0.0.0 tm-llaceo01.top
 0.0.0.0 tm-logo-zt3.vercel.app
 0.0.0.0 tm-vertexclub.com
-0.0.0.0 tm-women.ca
 0.0.0.0 tm.br.de
 0.0.0.0 tm.r-ad.ne.jp
 0.0.0.0 tm.ssl.exelator.com
@@ -482577,6 +482590,7 @@
 0.0.0.0 toolhaven-online.shop
 0.0.0.0 tools.3g.qq.com
 0.0.0.0 tools.ad-net.co.uk
+0.0.0.0 tools.bombay.st
 0.0.0.0 tools.clicktx.jp
 0.0.0.0 tools.dedspac.ru
 0.0.0.0 tools.gikotena.net
@@ -482935,6 +482949,7 @@
 0.0.0.0 tpg-wswhatsapp.cc
 0.0.0.0 tpmedia.online
 0.0.0.0 tpo-yu.xyz
+0.0.0.0 tpp.om-stock.com
 0.0.0.0 tpr.moolin.ru
 0.0.0.0 tps-wlb-uswest.dvgtm.akadns.net
 0.0.0.0 tps.doubleverify.com
@@ -485232,7 +485247,6 @@
 0.0.0.0 trsoriiostarrt.webflow.io
 0.0.0.0 trstart-trezur.webflow.io
 0.0.0.0 trstwcard.icu
-0.0.0.0 trtmyanmar.com
 0.0.0.0 trtrezohardwarwait.webflow.io
 0.0.0.0 trtsisskj.registid.com
 0.0.0.0 trturksars.click
@@ -497558,6 +497572,7 @@
 0.0.0.0 withy.dedspac.ru
 0.0.0.0 wittchens.pl
 0.0.0.0 wittchens.shop
+0.0.0.0 wittenhorst.eu
 0.0.0.0 witty-hill-089ca5010.2.azurestaticapps.net
 0.0.0.0 witty-sheet-370322.framer.app
 0.0.0.0 wittypopcorn.com
@@ -505540,7 +505555,6 @@
 0.0.0.0 www.drestzk.skin
 0.0.0.0 www.drevikan.shop
 0.0.0.0 www.drevoria.digital
-0.0.0.0 www.drgenov.com
 0.0.0.0 www.drhn50.chirq.pl
 0.0.0.0 www.driftledger.digital
 0.0.0.0 www.driftpost.sbs
@@ -510223,6 +510237,7 @@
 0.0.0.0 www.labersa.com
 0.0.0.0 www.labirynt.xyz
 0.0.0.0 www.labmedica.pl
+0.0.0.0 www.laborpartyjo.com
 0.0.0.0 www.lacasadialicedesenzano.it
 0.0.0.0 www.lacmp.net
 0.0.0.0 www.lacocinany.com
@@ -517356,7 +517371,6 @@
 0.0.0.0 www.seivkgbc.shop
 0.0.0.0 www.sekretmilosci.pl
 0.0.0.0 www.seks-telefon.com
-0.0.0.0 www.selcukpeker.com
 0.0.0.0 www.selduravio.shop
 0.0.0.0 www.seleumatta.casa
 0.0.0.0 www.selfpwn.org
@@ -524047,7 +524061,6 @@
 0.0.0.0 xads.codon.vn
 0.0.0.0 xads.joboko.com
 0.0.0.0 xads.zedo.com
-0.0.0.0 xaerosminimap.com
 0.0.0.0 xakep.fun
 0.0.0.0 xakep.site
 0.0.0.0 xakep.website
@@ -525188,7 +525201,6 @@
 0.0.0.0 yehofadeppoi.vercel.app
 0.0.0.0 yeicotjj.github.io
 0.0.0.0 yekhazdcxk.duckdns.org
-0.0.0.0 yektamehr.com
 0.0.0.0 yeld.ulitron.ru
 0.0.0.0 yell.ulitron.ru
 0.0.0.0 yellcom.122.2o7.net
