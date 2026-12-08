@@ -1,7 +1,7 @@
 # Title: APT Watch — APT Malicious Domains
 # Description: Domains from APT threat intelligence reports
-# Last modified: 2026-12-08 02:58:45
-# Entries: 103
+# Last modified: 2026-12-08 06:06:25
+# Entries: 104
 # Homepage: https://aptwatch.org
 # License: TLP:AMBER — do not share publicly
 #
@@ -67,6 +67,7 @@
 0.0.0.0 nickbush24.com
 0.0.0.0 ow-api.behzad.eu.org
 0.0.0.0 parish.menberetsebaotholytrinityeotc.org
+0.0.0.0 parserapiprocess.com
 0.0.0.0 php-panel.letsgoautomotive.com
 0.0.0.0 pic-st.championboerboel.com
 0.0.0.0 pics.huidetrading.com
