@@ -1,7 +1,7 @@
 # Title: APT Watch — Full Domain Blocklist
 # Description: All threat domains — merged internal + external feeds
-# Generated: 2026-12-08 06:34:50
-# Entries: 527103
+# Generated: 2026-12-08 12:34:55
+# Entries: 527111
 # Homepage: https://aptwatch.org
 # Sources: APT Watch + StevenBlack (base) + URLhaus + Phishing.Database + CoinBlockerLists
 #
@@ -16851,6 +16851,7 @@
 0.0.0.0 2gj4ng.sklepbrugi.pl
 0.0.0.0 2gkyvtsxfwvu.qwo231sdx.club
 0.0.0.0 2glgg1.fiso1.hopeministriesint.org
+0.0.0.0 2glossy.com
 0.0.0.0 2gnl.pages.dev
 0.0.0.0 2go-eg.com
 0.0.0.0 2gobud4amirjhydaats9eb7z86.liusanjie.cc
@@ -86674,6 +86675,7 @@
 0.0.0.0 anyeleventura.github.io
 0.0.0.0 anyesha-biswas.github.io
 0.0.0.0 anyhealthtips.com
+0.0.0.0 anyhoo.testeaza.eu
 0.0.0.0 anyillustrations.com
 0.0.0.0 anyimage.top
 0.0.0.0 anylist.c.appier.net
@@ -88834,6 +88836,7 @@
 0.0.0.0 apexenterprisesweb.com
 0.0.0.0 apexes.matsuro.ru
 0.0.0.0 apexes.virosat.ru
+0.0.0.0 apexfilehosting.xyz
 0.0.0.0 apexfinvest.com
 0.0.0.0 apexinteriorvision.com
 0.0.0.0 apexinthepubgdec.info
@@ -138527,7 +138530,6 @@
 0.0.0.0 beak.amaniwa.ru
 0.0.0.0 beak.bortogat.ru
 0.0.0.0 beak.dedspac.ru
-0.0.0.0 beak.in
 0.0.0.0 beaker.virosat.ru
 0.0.0.0 beakerman.matsuro.ru
 0.0.0.0 beaks.ulitron.ru
@@ -148280,6 +148282,7 @@
 0.0.0.0 blintepeeste.org
 0.0.0.0 blintwack.vercel.app
 0.0.0.0 blintz.dedspac.ru
+0.0.0.0 blinuxshell.ir
 0.0.0.0 blioouu8-108413.square.site
 0.0.0.0 blip.amaniwa.ru
 0.0.0.0 blip.boletuso.ru
@@ -168990,6 +168993,7 @@
 0.0.0.0 cclaquila.it
 0.0.0.0 ccleaner.fr
 0.0.0.0 ccleaner.gholam.ru
+0.0.0.0 ccleaner.gl
 0.0.0.0 cclnjcyzkhpwtyxbfsnolkpnpd.polished-shore-301017.uk.r.appspot.com
 0.0.0.0 cclose.com
 0.0.0.0 ccltdtt.com
@@ -170858,7 +170862,6 @@
 0.0.0.0 ceramic.sikolar.ru
 0.0.0.0 ceramicacano.es
 0.0.0.0 ceramicasalinas.com
-0.0.0.0 ceramicasaosebastiao.com.br
 0.0.0.0 ceramide.bortogat.ru
 0.0.0.0 ceramide.timanar.ru
 0.0.0.0 ceramikaczary.pl
@@ -210502,6 +210505,7 @@
 0.0.0.0 dl.securefiledrives.com
 0.0.0.0 dl.sj.ijinshan.com
 0.0.0.0 dl.skyled.it
+0.0.0.0 dl.systemflowtech.net
 0.0.0.0 dl.t39uvk5.top
 0.0.0.0 dl.tevipshoo.shop
 0.0.0.0 dl1d2m8ri9v3j.cloudfront.net
@@ -217040,6 +217044,7 @@
 0.0.0.0 dxw3.xyz
 0.0.0.0 dxwebsetup.com
 0.0.0.0 dxwnd.com
+0.0.0.0 dxx.fixlow.shop
 0.0.0.0 dxx.kipifs.icu
 0.0.0.0 dxxysvbm.wcnv20.cn
 0.0.0.0 dxz-52p.pages.dev
@@ -242319,7 +242324,6 @@
 0.0.0.0 fd1c90.lovessparkle.com
 0.0.0.0 fd1de304.adorn-insight.co.uk
 0.0.0.0 fd1fdd8c.sieujnx.cloud
-0.0.0.0 fd2.eu
 0.0.0.0 fd2.eye.to
 0.0.0.0 fd2222pi.beget.tech
 0.0.0.0 fd23a-n34cb-21.com
@@ -245523,6 +245527,7 @@
 0.0.0.0 file.sharedd-project-document.workers.dev
 0.0.0.0 file.srfreightbd.com
 0.0.0.0 file.timanar.ru
+0.0.0.0 file.uhsea.com
 0.0.0.0 file.ulitron.ru
 0.0.0.0 file.zeahezea.sa.com
 0.0.0.0 file.ziyu.net
@@ -248780,7 +248785,6 @@
 0.0.0.0 fluxorfinance.store
 0.0.0.0 fluxpower.soimper.com.br
 0.0.0.0 fluxtechsolutions.com
-0.0.0.0 fluxtrion.info
 0.0.0.0 fluxtrixup.pics
 0.0.0.0 fluxweb3trust.qpon
 0.0.0.0 fluxxxtele.pages.dev
@@ -262072,6 +262076,7 @@
 0.0.0.0 git.scat.su
 0.0.0.0 git.younetmedia.com
 0.0.0.0 gitanocollection.com
+0.0.0.0 gitapp.best
 0.0.0.0 gitdevto.github.io
 0.0.0.0 gite-lafage.com
 0.0.0.0 gite.dedspac.ru
@@ -275153,6 +275158,7 @@
 0.0.0.0 hades.getsocial.im
 0.0.0.0 hades.ulitron.ru
 0.0.0.0 hades.virosat.ru
+0.0.0.0 hadescheats.cc
 0.0.0.0 hadeyetna.qa.nadsoft.co
 0.0.0.0 hadfryekhzwinilabghit.blogspot.com
 0.0.0.0 hadhim.co
@@ -283250,7 +283256,6 @@
 0.0.0.0 hitlounge.com
 0.0.0.0 hitly.pl
 0.0.0.0 hitmailreview2.web.app
-0.0.0.0 hitman-pro.ru
 0.0.0.0 hitman71hd-wixsite-com.filesusr.com
 0.0.0.0 hitmanpro.tech
 0.0.0.0 hitmodel.net
@@ -288001,6 +288006,7 @@
 0.0.0.0 htcsupport.webhop.me
 0.0.0.0 htd.com.np
 0.0.0.0 htd5.vip
+0.0.0.0 htdentshop.com
 0.0.0.0 htdf-id.xyz
 0.0.0.0 htdjhdetjethbsdhrhgaehrehsge-h288.vercel.app
 0.0.0.0 htdocs-bn2.pages.dev
@@ -293228,6 +293234,7 @@
 0.0.0.0 ifs.bg
 0.0.0.0 ifs.dedspac.ru
 0.0.0.0 ifsc.spazeit.com
+0.0.0.0 ifsgroup.co.zw
 0.0.0.0 ifsjab.pages.dev
 0.0.0.0 ifst2.de
 0.0.0.0 ift7698-hash.github.io
@@ -296723,7 +296730,6 @@
 0.0.0.0 indbiz.com.au
 0.0.0.0 inddoor.ca
 0.0.0.0 inde.boletuso.ru
-0.0.0.0 indeanapolice.cc
 0.0.0.0 indechabit.store
 0.0.0.0 indecisive-bitter-reason.glitch.me
 0.0.0.0 indecisive-flax-turn.glitch.me
@@ -377300,6 +377306,7 @@
 0.0.0.0 multifloopink.pages.dev
 0.0.0.0 multigraftswin.com
 0.0.0.0 multihelpss.pages.dev
+0.0.0.0 multihub.ink
 0.0.0.0 multikino-pl.over-blog.com
 0.0.0.0 multilatinomarketing.com
 0.0.0.0 multilife.work
@@ -399097,6 +399104,7 @@
 0.0.0.0 oily.boletuso.ru
 0.0.0.0 oily.dedspac.ru
 0.0.0.0 oilymedication.cn
+0.0.0.0 oim.doganltd.com.tr
 0.0.0.0 oim.qjk.mybluehost.me
 0.0.0.0 oimg.nbcuni.com
 0.0.0.0 oimos.com.mx
@@ -423751,6 +423759,7 @@
 0.0.0.0 post-47554981.pytsoluciones.com
 0.0.0.0 post-48023377.pytsoluciones.com
 0.0.0.0 post-48494210.pytsoluciones.com
+0.0.0.0 post-49.com
 0.0.0.0 post-49117611.pytsoluciones.com
 0.0.0.0 post-49668266.pytsoluciones.com
 0.0.0.0 post-49931141.pytsoluciones.com
@@ -445445,8 +445454,10 @@
 0.0.0.0 rbxfree.com
 0.0.0.0 rbxfun.netlify.app
 0.0.0.0 rbxgft1m.pages.dev
+0.0.0.0 rbxhub.app
 0.0.0.0 rbxmd1.netlify.app
 0.0.0.0 rbxmodapk.com
+0.0.0.0 rbxmulti.pro
 0.0.0.0 rbxmultiple.to
 0.0.0.0 rbxtools.kg
 0.0.0.0 rbxus25.blogspot.am
@@ -456414,6 +456425,7 @@
 0.0.0.0 rosette.wavaigroup.com
 0.0.0.0 roseum.space
 0.0.0.0 rosewindic.store
+0.0.0.0 roshadedownload.icu
 0.0.0.0 roshan-karande.github.io
 0.0.0.0 roshan-keshri.github.io
 0.0.0.0 roshani-ship.github.io
@@ -458808,7 +458820,6 @@
 0.0.0.0 runelite.cc
 0.0.0.0 runelite.ch
 0.0.0.0 runelitepluginhub.net
-0.0.0.0 runeliteplus.net
 0.0.0.0 runescape-doublexps.com
 0.0.0.0 runescape-game.me
 0.0.0.0 runescape-members.com
@@ -469691,7 +469702,6 @@
 0.0.0.0 skyblock-extras.org
 0.0.0.0 skyblockaddons.org
 0.0.0.0 skyblocker.me
-0.0.0.0 skyblocker.st
 0.0.0.0 skyblockextras.org
 0.0.0.0 skyblockprofileviewer.com
 0.0.0.0 skybydream.com
@@ -477580,6 +477590,7 @@
 0.0.0.0 swiftdryblowdryers.org
 0.0.0.0 swiftedgefinvexor-system.com
 0.0.0.0 swiftfieldxc.vercel.app
+0.0.0.0 swiftfusion.tech
 0.0.0.0 swiftnodeaccessrefix.pages.dev
 0.0.0.0 swiftnoderessolves.pages.dev
 0.0.0.0 swiftonyx16.com
@@ -493245,7 +493256,6 @@
 0.0.0.0 visa.dedspac.ru
 0.0.0.0 visa.s2641.icu
 0.0.0.0 visagboatl.store
-0.0.0.0 visam.info
 0.0.0.0 visana.fr
 0.0.0.0 visapay.onrender.com
 0.0.0.0 viscum.space
@@ -507692,7 +507702,6 @@
 0.0.0.0 www.gervan.shop
 0.0.0.0 www.ges.wesrki2bil.info
 0.0.0.0 www.gesedol.top
-0.0.0.0 www.gestroom.it
 0.0.0.0 www.gesuarivac.store
 0.0.0.0 www.get-avast.com
 0.0.0.0 www.get-derila.com
@@ -526507,7 +526516,6 @@
 0.0.0.0 zhbmusical.com
 0.0.0.0 zhelp-supports.business-minagne.com
 0.0.0.0 zhh08b3.wixsite.com
-0.0.0.0 zhigao5191.com
 0.0.0.0 zhihu-web-analytics.zhihu.com
 0.0.0.0 zhilan.ru
 0.0.0.0 zhirok.com
