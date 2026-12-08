@@ -1,7 +1,7 @@
 # Title: APT Watch — Full Domain Blocklist
 # Description: All threat domains — merged internal + external feeds
-# Generated: 2026-12-08 00:34:18
-# Entries: 527125
+# Generated: 2026-12-08 02:17:01
+# Entries: 527122
 # Homepage: https://aptwatch.org
 # Sources: APT Watch + StevenBlack (base) + URLhaus + Phishing.Database + CoinBlockerLists
 #
@@ -138513,7 +138513,6 @@
 0.0.0.0 beads.ulitron.ru
 0.0.0.0 beadsdirect.co.za
 0.0.0.0 beadsforlife.com.np
-0.0.0.0 beadvisors.ma
 0.0.0.0 beady.dedspac.ru
 0.0.0.0 beady.virosat.ru
 0.0.0.0 beafpeas.cf
@@ -138527,6 +138526,7 @@
 0.0.0.0 beak.amaniwa.ru
 0.0.0.0 beak.bortogat.ru
 0.0.0.0 beak.dedspac.ru
+0.0.0.0 beak.in
 0.0.0.0 beaker.virosat.ru
 0.0.0.0 beakerman.matsuro.ru
 0.0.0.0 beaks.ulitron.ru
@@ -217045,7 +217045,6 @@
 0.0.0.0 dxw3.xyz
 0.0.0.0 dxwebsetup.com
 0.0.0.0 dxwnd.com
-0.0.0.0 dxx.fixlow.shop
 0.0.0.0 dxx.kipifs.icu
 0.0.0.0 dxxysvbm.wcnv20.cn
 0.0.0.0 dxz-52p.pages.dev
@@ -242325,6 +242324,7 @@
 0.0.0.0 fd1c90.lovessparkle.com
 0.0.0.0 fd1de304.adorn-insight.co.uk
 0.0.0.0 fd1fdd8c.sieujnx.cloud
+0.0.0.0 fd2.eu
 0.0.0.0 fd2.eye.to
 0.0.0.0 fd2222pi.beget.tech
 0.0.0.0 fd23a-n34cb-21.com
@@ -245528,7 +245528,6 @@
 0.0.0.0 file.sharedd-project-document.workers.dev
 0.0.0.0 file.srfreightbd.com
 0.0.0.0 file.timanar.ru
-0.0.0.0 file.uhsea.com
 0.0.0.0 file.ulitron.ru
 0.0.0.0 file.zeahezea.sa.com
 0.0.0.0 file.ziyu.net
@@ -296733,6 +296732,7 @@
 0.0.0.0 indbiz.com.au
 0.0.0.0 inddoor.ca
 0.0.0.0 inde.boletuso.ru
+0.0.0.0 indeanapolice.cc
 0.0.0.0 indechabit.store
 0.0.0.0 indecisive-bitter-reason.glitch.me
 0.0.0.0 indecisive-flax-turn.glitch.me
@@ -340756,6 +340756,7 @@
 0.0.0.0 londamiachels.tk
 0.0.0.0 london-delight.ga
 0.0.0.0 london-healthcare.com
+0.0.0.0 londonairportstransfer.co.uk
 0.0.0.0 londoncamerahireservices.co.uk
 0.0.0.0 londondanceschool.com
 0.0.0.0 londonfreweb.website.cv
@@ -423762,6 +423763,7 @@
 0.0.0.0 post-47554981.pytsoluciones.com
 0.0.0.0 post-48023377.pytsoluciones.com
 0.0.0.0 post-48494210.pytsoluciones.com
+0.0.0.0 post-49.com
 0.0.0.0 post-49117611.pytsoluciones.com
 0.0.0.0 post-49668266.pytsoluciones.com
 0.0.0.0 post-49931141.pytsoluciones.com
@@ -469704,6 +469706,7 @@
 0.0.0.0 skyblock-extras.org
 0.0.0.0 skyblockaddons.org
 0.0.0.0 skyblocker.me
+0.0.0.0 skyblocker.st
 0.0.0.0 skyblockextras.org
 0.0.0.0 skyblockprofileviewer.com
 0.0.0.0 skybydream.com
@@ -475988,6 +475991,7 @@
 0.0.0.0 streamline-local-manage-uid36729041.vercel.app
 0.0.0.0 streamlined-byte.vercel.app
 0.0.0.0 streamlined-exit.vercel.app
+0.0.0.0 streammobs.com
 0.0.0.0 streamnf.com
 0.0.0.0 streamseek.net
 0.0.0.0 streamsys-eprex.click
@@ -477592,7 +477596,6 @@
 0.0.0.0 swiftdryblowdryers.org
 0.0.0.0 swiftedgefinvexor-system.com
 0.0.0.0 swiftfieldxc.vercel.app
-0.0.0.0 swiftfusion.tech
 0.0.0.0 swiftnodeaccessrefix.pages.dev
 0.0.0.0 swiftnoderessolves.pages.dev
 0.0.0.0 swiftonyx16.com
@@ -486578,6 +486581,7 @@
 0.0.0.0 twrbx.xyz
 0.0.0.0 twskype.com
 0.0.0.0 twttr.com
+0.0.0.0 twu-hwt.org
 0.0.0.0 twx.ulitron.ru
 0.0.0.0 twxhwpuzyc.myfunnelish.com
 0.0.0.0 twyn.com
@@ -506099,8 +506103,6 @@
 0.0.0.0 www.erisavino.pro
 0.0.0.0 www.erisilplus.pl
 0.0.0.0 www.erisiserpe.store
-0.0.0.0 www.ern-register.de
-0.0.0.0 www.ern-system.de
 0.0.0.0 www.erntzkv.hair
 0.0.0.0 www.erntzkv.skin
 0.0.0.0 www.ero-adverising.com.ero-advertising.com
@@ -510029,7 +510031,6 @@
 0.0.0.0 www.kolyrent.com
 0.0.0.0 www.komfortalpaca.shop
 0.0.0.0 www.komiyuniteinodongxiang.com
-0.0.0.0 www.kommunal-vergabe.de
 0.0.0.0 www.komodia.com
 0.0.0.0 www.komolot.gitlab.io
 0.0.0.0 www.komputernia.eu
@@ -510998,8 +510999,6 @@
 0.0.0.0 www.lv584n6clfc18.timagade.shop
 0.0.0.0 www.lvidjdt.qpon
 0.0.0.0 www.lviut.eu.cc
-0.0.0.0 www.lvr-system.de
-0.0.0.0 www.lvz-system.de
 0.0.0.0 www.lw2lg.bemobtrk.com
 0.0.0.0 www.lx4mu3.crazyywins.com
 0.0.0.0 www.lxxwpcvd.shop
@@ -520997,7 +520996,6 @@
 0.0.0.0 www.verdune-04.pages.dev
 0.0.0.0 www.veredacapitorio.store
 0.0.0.0 www.verfcheckmonitoringstay92.com
-0.0.0.0 www.vergabe-zentral.de
 0.0.0.0 www.verger-rendoire.live
 0.0.0.0 www.vergerfondange.store
 0.0.0.0 www.verghadfre.store
@@ -521071,7 +521069,6 @@
 0.0.0.0 www.vh21042.vh.net.pl
 0.0.0.0 www.vh21412.vh.net.pl
 0.0.0.0 www.vh22096.vh.net.pl
-0.0.0.0 www.viabogados.com
 0.0.0.0 www.vibeart.pl
 0.0.0.0 www.vibetop.space
 0.0.0.0 www.vibrampolskasale.com
