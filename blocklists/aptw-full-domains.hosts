@@ -1,7 +1,7 @@
 # Title: APT Watch — Full Domain Blocklist
 # Description: All threat domains — merged internal + external feeds
-# Generated: 2026-12-08 02:17:01
-# Entries: 527122
+# Generated: 2026-12-08 02:45:10
+# Entries: 527102
 # Homepage: https://aptwatch.org
 # Sources: APT Watch + StevenBlack (base) + URLhaus + Phishing.Database + CoinBlockerLists
 #
@@ -52197,6 +52197,7 @@
 0.0.0.0 aco-6.top
 0.0.0.0 aco-8.top
 0.0.0.0 acobt.tech
+0.0.0.0 acocdn.com
 0.0.0.0 acock.dedspac.ru
 0.0.0.0 acock.ulitron.ru
 0.0.0.0 acode.pages.dev
@@ -52464,7 +52465,6 @@
 0.0.0.0 acrobat-cloud-storage.us-south.cf.appdomain.cloud
 0.0.0.0 acrobat-f9a9f.web.app
 0.0.0.0 acrobat-online-services.azurewebsites.net
-0.0.0.0 acrobat-updater.com
 0.0.0.0 acrobat.z13.web.core.windows.net
 0.0.0.0 acrobat00990-98888.000webhostapp.com
 0.0.0.0 acrobatportable.com
@@ -101880,6 +101880,7 @@
 0.0.0.0 aseavie-wpublics2025.is-a-musician.com
 0.0.0.0 aseavjkzpxvzrtza-dot-millinium.ey.r.appspot.com
 0.0.0.0 asec.barmillschambers.com
+0.0.0.0 asecdns.com
 0.0.0.0 asecg.shop
 0.0.0.0 asecuretalkweb.weebly.com
 0.0.0.0 asecurity-pay.servehttp.com
@@ -149236,7 +149237,6 @@
 0.0.0.0 bloomy.dedspac.ru
 0.0.0.0 bloomy.virosat.ru
 0.0.0.0 bloomykattupalli.github.io
-0.0.0.0 bloonspace.com
 0.0.0.0 bloops.matsuro.ru
 0.0.0.0 blop-meta.pages.dev
 0.0.0.0 bloqbngmfunkcbli-dot-millinium.ey.r.appspot.com
@@ -181807,10 +181807,8 @@
 0.0.0.0 codec.ulitron.ru
 0.0.0.0 codec.virosat.ru
 0.0.0.0 codecaptain139.github.io
-0.0.0.0 codecaudiog.site
 0.0.0.0 codecis.net
 0.0.0.0 codecraft7.github.io
-0.0.0.0 codecvideowin.online
 0.0.0.0 coded.dedspac.ru
 0.0.0.0 coded.ulitron.ru
 0.0.0.0 coded404-see.mdbgo.io
@@ -187091,8 +187089,6 @@
 0.0.0.0 connection-paypal-myaccountsettings221.pilia.online
 0.0.0.0 connection-safe.com
 0.0.0.0 connection.bio
-0.0.0.0 connection.timesmaluku.com
-0.0.0.0 connection.upgradeonline.site
 0.0.0.0 connectionbradesco.ddns.net
 0.0.0.0 connectionis.audison.eu
 0.0.0.0 connectionlead.com
@@ -191851,7 +191847,6 @@
 0.0.0.0 cremationresource.com
 0.0.0.0 creme.ulitron.ru
 0.0.0.0 creme.vadilops.ru
-0.0.0.0 cremeb.com
 0.0.0.0 crena.virosat.ru
 0.0.0.0 crencia.net
 0.0.0.0 crenic.virosat.ru
@@ -211426,6 +211421,7 @@
 0.0.0.0 dnspubg.mrbonus.com
 0.0.0.0 dnspy.org
 0.0.0.0 dnsqt.blogspot.lu
+0.0.0.0 dnsrecursive.eu
 0.0.0.0 dnsrj.blogspot.md
 0.0.0.0 dnsrj.blogspot.sn
 0.0.0.0 dnsroot12.moonfruit.com
@@ -213008,7 +213004,6 @@
 0.0.0.0 donaldway.com
 0.0.0.0 donaldwilcox.net
 0.0.0.0 donaliase.com
-0.0.0.0 donalurdesconfeitos.site
 0.0.0.0 donanddenise3.wixsite.com
 0.0.0.0 donandnoni4.wixsite.com
 0.0.0.0 donar.ulitron.ru
@@ -246638,7 +246633,6 @@
 0.0.0.0 fir.hitremixes.com
 0.0.0.0 fir.ulitron.ru
 0.0.0.0 firangifusion.nz
-0.0.0.0 firano.site
 0.0.0.0 firanyines.pl
 0.0.0.0 firasto.ru
 0.0.0.0 firateducation.com
@@ -267057,7 +267051,6 @@
 0.0.0.0 grande-luna.top
 0.0.0.0 grandentrydoorsadmin.com
 0.0.0.0 grandeporto.com.br
-0.0.0.0 granderevolucao.store
 0.0.0.0 grandeverybody.com
 0.0.0.0 grandeweddings.com
 0.0.0.0 grandfat.selfip.com
@@ -267151,7 +267144,6 @@
 0.0.0.0 grapeshot.co.uk
 0.0.0.0 graph.accountkit.com
 0.0.0.0 graph.bluecava.com
-0.0.0.0 graph.checkeligibitily.workers.dev
 0.0.0.0 graph.cooshaira.email
 0.0.0.0 graph.facebook.com.xray.aswgaming.xyz
 0.0.0.0 graph.gcloud.bluecava.com
@@ -276958,7 +276950,6 @@
 0.0.0.0 hari-kethan21.github.io
 0.0.0.0 hari.541tw.com
 0.0.0.0 hari74.github.io
-0.0.0.0 harialurdes.site
 0.0.0.0 haribabu574.github.io
 0.0.0.0 haribusy.com
 0.0.0.0 harichandana2000.github.io
@@ -340582,7 +340573,6 @@
 0.0.0.0 lojhgfdfdxxzasfthhfdt.000webhostapp.com
 0.0.0.0 lojhgfghh.mybluemix.net
 0.0.0.0 lojingeneral.atwebpages.com
-0.0.0.0 lojinhadoluiz.online
 0.0.0.0 lojkqy.vipsnapchatsexting.com
 0.0.0.0 lojn.azurewebsites.net
 0.0.0.0 lojokiu.com
@@ -354176,7 +354166,6 @@
 0.0.0.0 mariakkss.easy.co
 0.0.0.0 marialabeguerie.wixsite.com
 0.0.0.0 marialembrancinha.com
-0.0.0.0 marialurdes.site
 0.0.0.0 mariam0066.wixsite.com
 0.0.0.0 mariamanitourasseeau-f42afb.ingress-earth.ewp.live
 0.0.0.0 mariamartul.com
@@ -389774,7 +389763,6 @@
 0.0.0.0 ngimmigration.com
 0.0.0.0 ngintel.chat18.my.id
 0.0.0.0 nginxborder-server.naiadsystems.com
-0.0.0.0 nginxmysql.com
 0.0.0.0 ngirimyangbanyakbiarkaya.co.vu
 0.0.0.0 ngisl.net
 0.0.0.0 ngj8kg.rik-sletning.com
@@ -404639,7 +404627,6 @@
 0.0.0.0 orange-sms45.moonfruit.com
 0.0.0.0 orange-sosh0.yolasite.com
 0.0.0.0 orange-sso.com
-0.0.0.0 orange-sun-195a.checkeligibitily.workers.dev
 0.0.0.0 orange-sun-5184.on.fleek.co
 0.0.0.0 orange-topup.dev.transferto.com
 0.0.0.0 orange-turquoise-tea.glitch.me
@@ -423763,7 +423750,6 @@
 0.0.0.0 post-47554981.pytsoluciones.com
 0.0.0.0 post-48023377.pytsoluciones.com
 0.0.0.0 post-48494210.pytsoluciones.com
-0.0.0.0 post-49.com
 0.0.0.0 post-49117611.pytsoluciones.com
 0.0.0.0 post-49668266.pytsoluciones.com
 0.0.0.0 post-49931141.pytsoluciones.com
@@ -445066,7 +445052,6 @@
 0.0.0.0 rawthot.github.io
 0.0.0.0 rawxbof.ga
 0.0.0.0 raxaa.from-tx.com
-0.0.0.0 raxeni.site
 0.0.0.0 raxlimo.top
 0.0.0.0 raxulqkabobnamyxafznuggljc-dot-glmar9393293232323.uk.r.appspot.com
 0.0.0.0 raxwzcmueemsrxvqnstijzulzk-dot-gle39404049.rj.r.appspot.com
@@ -466688,7 +466673,6 @@
 0.0.0.0 segur.dedspac.ru
 0.0.0.0 segur.virosat.ru
 0.0.0.0 seguranca-cgd.com
-0.0.0.0 seguranca.versionnova.site
 0.0.0.0 segurity-msn-adviser.iceiy.com
 0.0.0.0 seguro-pay.com
 0.0.0.0 seguro-residencial.com
@@ -472557,7 +472541,6 @@
 0.0.0.0 sqdlnw.cn
 0.0.0.0 sql-updater-service.com
 0.0.0.0 sqlnetcat.com
-0.0.0.0 sqlserver-sqlite.com
 0.0.0.0 sqlservercentral.us.intellitxt.com
 0.0.0.0 sqmlrg.cn
 0.0.0.0 sqmoo.abscond3.com
@@ -479631,6 +479614,7 @@
 0.0.0.0 tdk.xjw.temporary.site
 0.0.0.0 tdlaprgkst.duckdns.org
 0.0.0.0 tdn.r42tag.com
+0.0.0.0 tdndns.com
 0.0.0.0 tdr52-8695lk-kxv81-pli-7vz24d-tdr52-18c3.pages.dev
 0.0.0.0 tdreg.icu
 0.0.0.0 tdreg.top
@@ -491643,7 +491627,6 @@
 0.0.0.0 versed-stingy-bucket.glitch.me
 0.0.0.0 version-coinbase-io.pages.dev
 0.0.0.0 version-diff-analyzer.vercel.app
-0.0.0.0 version.checkeligibitily.workers.dev
 0.0.0.0 versiontask.com
 0.0.0.0 versitas.com
 0.0.0.0 verslick.weebly.com
@@ -493666,7 +493649,6 @@
 0.0.0.0 volkswagens.fr
 0.0.0.0 vollume.com.br
 0.0.0.0 vollume.wixstudio.com
-0.0.0.0 volmira.site
 0.0.0.0 volnexo.net
 0.0.0.0 volnexo.pl
 0.0.0.0 volno-kreditoval.org
@@ -504506,7 +504488,6 @@
 0.0.0.0 www.dcv-h30v.vercel.app
 0.0.0.0 www.ddbdw.shop
 0.0.0.0 www.dddcc.com
-0.0.0.0 www.ddduuuppp.com
 0.0.0.0 www.ddzonec-za.com
 0.0.0.0 www.deal-aua.click
 0.0.0.0 www.deal-pl.shop
@@ -526212,7 +526193,6 @@
 0.0.0.0 zatznotfunny.us.intellitxt.com
 0.0.0.0 zauroczeni.pl
 0.0.0.0 zaverino.top
-0.0.0.0 zaviro.online
 0.0.0.0 zavod123.icu
 0.0.0.0 zavod220.icu
 0.0.0.0 zavod228.icu
