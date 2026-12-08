@@ -1,5 +1,5 @@
 {
-  "_comment": "Feed registry for rss_discovery.py. Updated 2026-10-20: FeedBurner hosts (feeds.feedburner.com) are DNS-unreachable from the hunt sandbox, so THN moved to its origin news-sitemap, ESET to its origin RSS, and Google TI/Mandiant to an html-index scrape of the GTIG topic page (its RSS endpoint renders a JS shell). Added 9 origin-served vendor/CERT feeds verified fetchable on 2026-10-20. Known-blocked (HTTP 403 to the sandbox UA): CISA all.xml, Trend Micro, Huntress, Silent Push, HarfangLab — covered by the WebSearch leg instead.",
+  "_comment": "Feed registry for rss_discovery.py. Updated 2026-10-20: FeedBurner hosts (feeds.feedburner.com) are DNS-unreachable from the hunt sandbox, so THN moved to its origin news-sitemap, ESET to its origin RSS, and Google TI/Mandiant to an html-index scrape of the GTIG topic page (its RSS endpoint renders a JS shell). Added 9 origin-served vendor/CERT feeds verified fetchable on 2026-10-20. Known-blocked (HTTP 403 to the sandbox UA): CISA all.xml, Trend Micro, Huntress, Silent Push, HarfangLab — covered by the WebSearch leg instead. Retired 2026-12-07: Lab52 (lab52.io/blog/feed/) — the origin closes the TLS handshake (unexpected EOF) for automated clients on every host name; no alternate feed URL exists, so it is covered by a site:lab52.io search instead.",
   "feeds": [
     { "name": "bleepingcomputer", "description": "BleepingComputer — all stories (RSS 2.0). Tested working.", "url": "https://www.bleepingcomputer.com/feed/", "kind": "rss" },
     { "name": "thehackernews", "description": "The Hacker News — Google News sitemap (origin). FeedBurner RSS is DNS-blocked from the sandbox (switched 2026-10-20).", "url": "https://thehackernews.com/news-sitemap.xml", "kind": "news-sitemap" },
@@ -15,7 +15,6 @@
     { "name": "talos", "description": "Cisco Talos blog — RSS. Added 2026-10-20.", "url": "https://blog.talosintelligence.com/rss/", "kind": "rss" },
     { "name": "crowdstrike", "description": "CrowdStrike blog — RSS. Added 2026-10-20.", "url": "https://www.crowdstrike.com/blog/feed/", "kind": "rss" },
     { "name": "socprime", "description": "SOC Prime blog — RSS (sister detection coverage of vendor primaries). Added 2026-10-20.", "url": "https://socprime.com/blog/feed/", "kind": "rss" },
-    { "name": "lab52", "description": "Lab52 (S2 Grupo) threat research (RSS). (from rss_monitor.py)", "url": "https://lab52.io/blog/feed/", "kind": "rss" },
     { "name": "securelist", "description": "Kaspersky Securelist research (RSS). (validate)", "url": "https://securelist.com/feed/", "kind": "rss" },
     { "name": "certua", "description": "CERT-UA advisories (RSS) — most relevant for Russian APTs. (from rss_monitor.py)", "url": "https://cert.gov.ua/api/articles/rss", "kind": "rss" },
     { "name": "ncsc_uk", "description": "NCSC-UK all news/advisories — RSS. Added 2026-10-20.", "url": "https://www.ncsc.gov.uk/api/1/services/v1/all-rss-feed.xml", "kind": "rss" },

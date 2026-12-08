@@ -165,6 +165,7 @@ IN_SCOPE_ACTORS = [
     "apt29", "midnight blizzard", "cozy bear", "nobelium", "the dukes",
     "winter vivern", "tag-70",
     "void blizzard", "laundry bear", "cl-sta-1114", "ta488",             # Void Blizzard/Laundry Bear (backfill 2026-08-18)
+    "owareaper", "zimreaper",                                            # Void Blizzard webmail implants (backfill 2026-12-07)
     "storm-2945", "captivecrunch", "cornflake", "chocoshell",            # Midnight Blizzard CaptiveCrunch sub-cluster
     "ice relic",                                                          # GTIG's new name for APT29 (backfill 2026-08-21)
     "unc6293", "unc7005", "unc5976",                                      # GTIG suspected-Russian auth-flow clusters (2026-08-21)
@@ -187,6 +188,7 @@ IN_SCOPE_ACTORS = [
     # --- Project-tracked adjacent campaign ---
     "fortibleed",
     "uac-0277", "lunexstealer", "lunaraxe",                          # CERT-UA ClickFix cluster (backfill 2026-10-05)
+    "lunex stealer", "lunexloader",                                  # spaced vendor spelling (backfill 2026-12-04, THN/ThreatDown miss)
     # --- 2026-10-20 widening: missing aliases of already-covered actors ---
     "bluedelta", "frozenlake", "iron twilight", "uac-0001", "uac-0028",   # APT28 (BlueDelta = Recorded Future)
     "headlace", "masepie", "oceanmap", "gooseegg", "hookedge", "macromaze",  # APT28 tooling
