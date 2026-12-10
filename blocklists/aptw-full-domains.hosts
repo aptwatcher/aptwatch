@@ -1,7 +1,7 @@
 # Title: APT Watch — Full Domain Blocklist
 # Description: All threat domains — merged internal + external feeds
-# Generated: 2026-12-10 18:35:19
-# Entries: 534213
+# Generated: 2026-12-10 22:39:13
+# Entries: 534217
 # Homepage: https://aptwatch.org
 # Sources: APT Watch + StevenBlack (base) + URLhaus + Phishing.Database + CoinBlockerLists
 #
@@ -69129,7 +69129,6 @@
 0.0.0.0 alarmingangryapplication.bancolombia1111.repl.co
 0.0.0.0 alarmingissue-contentdetails.firebaseapp.com
 0.0.0.0 alarmingissue-contentdetails.web.app
-0.0.0.0 alarmline.com.br
 0.0.0.0 alarmobninsk.ru
 0.0.0.0 alarmpiquillov.com
 0.0.0.0 alarms.virosat.ru
@@ -153364,6 +153363,7 @@
 0.0.0.0 bookazine-software-com.pages.dev
 0.0.0.0 bookbright.nl
 0.0.0.0 bookcentr.ru
+0.0.0.0 bookchins.com
 0.0.0.0 bookcom-54624596.showme.rs
 0.0.0.0 bookdoc.org
 0.0.0.0 booked-lodging.today
@@ -170358,6 +170358,7 @@
 0.0.0.0 cdn.exelator.com
 0.0.0.0 cdn.ezca.asia
 0.0.0.0 cdn.fastclick.net
+0.0.0.0 cdn.file6.goodid.com
 0.0.0.0 cdn.firstimpression.io
 0.0.0.0 cdn.firstlook.com
 0.0.0.0 cdn.fivecdm.com
@@ -214835,6 +214836,7 @@
 0.0.0.0 down.irntoken-zf.biz
 0.0.0.0 down.metamask-us.cc
 0.0.0.0 down.pcclear.com
+0.0.0.0 down.qqfarmer.com.cn
 0.0.0.0 down.rmsitexzweb.cc
 0.0.0.0 down.sqlnetcat.com
 0.0.0.0 down.t0kanpoaket.biz
@@ -215534,6 +215536,7 @@
 0.0.0.0 draff.virosat.ru
 0.0.0.0 drafkkl7890013-com.preview-domain.com
 0.0.0.0 draft-adjust-timeline.vercel.app
+0.0.0.0 draft-loop.com
 0.0.0.0 draft.timanar.ru
 0.0.0.0 draft.ulitron.ru
 0.0.0.0 draft.uwcrobertboschcollege.de
@@ -217138,6 +217141,7 @@
 0.0.0.0 duaff.suvkofvgfhvr.ru
 0.0.0.0 dual-lord-inns-intend.trycloudflare.com
 0.0.0.0 dual.bortogat.ru
+0.0.0.0 dual2watch.com
 0.0.0.0 dualcoin.cfd
 0.0.0.0 dualdaggers.ru
 0.0.0.0 dualdapps.pages.dev
@@ -258340,6 +258344,7 @@
 0.0.0.0 garde-d-enfants-ooreka.fr
 0.0.0.0 garde.dedspac.ru
 0.0.0.0 garde.page.link
+0.0.0.0 garden-82.com
 0.0.0.0 garden-base.ru
 0.0.0.0 garden-chapel.org
 0.0.0.0 gardena-sklep.pl
@@ -276977,7 +276982,6 @@
 0.0.0.0 haisanbienquynh.online
 0.0.0.0 haithang.vn
 0.0.0.0 haitirapfest.com
-0.0.0.0 haiwnagsapp.com
 0.0.0.0 haixelsupport665121.duckdns.org
 0.0.0.0 haiyangchernical.xyz
 0.0.0.0 haiyya.privrendom.com
@@ -342609,6 +342613,7 @@
 0.0.0.0 londamiachels.tk
 0.0.0.0 london-delight.ga
 0.0.0.0 london-healthcare.com
+0.0.0.0 londonairportstransfer.co.uk
 0.0.0.0 londoncamerahireservices.co.uk
 0.0.0.0 londondanceschool.com
 0.0.0.0 londonfreweb.website.cv
@@ -344899,6 +344904,7 @@
 0.0.0.0 lum22.vercel.app
 0.0.0.0 lum4.com
 0.0.0.0 luma.dedspac.ru
+0.0.0.0 lumacrea.com
 0.0.0.0 lumakkitchenware.com
 0.0.0.0 lumanfountiose.com
 0.0.0.0 lumaqest.vercel.app
@@ -347840,7 +347846,6 @@
 0.0.0.0 maccoraelectrics.com.au
 0.0.0.0 maccorb.com
 0.0.0.0 maccorporation.jp
-0.0.0.0 maccy.at
 0.0.0.0 macdailynews.us.intellitxt.com
 0.0.0.0 macdamaged.tech
 0.0.0.0 macdeenestates.com
@@ -354748,6 +354753,7 @@
 0.0.0.0 maluenda.org
 0.0.0.0 malunkii.peyzazh-zmahannya.mom
 0.0.0.0 maluonlinedig.com
+0.0.0.0 malupieng.com.br
 0.0.0.0 malva.virosat.ru
 0.0.0.0 malvealbor.store
 0.0.0.0 malvim.net
@@ -408622,7 +408628,6 @@
 0.0.0.0 outlike.byethost8.com
 0.0.0.0 outlikmicr.vastserve.com
 0.0.0.0 outline-auth-d7f99.web.app
-0.0.0.0 outline-willow.com
 0.0.0.0 outlineacds.com
 0.0.0.0 outlivemall-com.hidora.com
 0.0.0.0 outlkoo.vastserve.com
@@ -420465,7 +420470,6 @@
 0.0.0.0 picturesque-maroon-conkerberry.glitch.me
 0.0.0.0 picturesque-tartan-whippet.glitch.me
 0.0.0.0 picturetrus.duckdns.org
-0.0.0.0 pictureurl.com
 0.0.0.0 picturez.vercel.app
 0.0.0.0 picue.net
 0.0.0.0 picugolos.tk
@@ -444358,7 +444362,6 @@
 0.0.0.0 quickvolt.ro
 0.0.0.0 quickweightlossfit.com
 0.0.0.0 quiclamansures.com
-0.0.0.0 quiclkq.com
 0.0.0.0 quid.dedspac.ru
 0.0.0.0 quieroletras.com
 0.0.0.0 quierovendermivivienda.com
@@ -457891,6 +457894,7 @@
 0.0.0.0 roblotx.com
 0.0.0.0 roblox-3e6.pages.dev
 0.0.0.0 roblox-app.com
+0.0.0.0 roblox-executor.net
 0.0.0.0 roblox-gift.xyz
 0.0.0.0 roblox-help.com
 0.0.0.0 roblox-verification.com
@@ -470412,7 +470416,6 @@
 0.0.0.0 sgh.eea.mytemp.website
 0.0.0.0 sgin12-dhl.mdbgo.io
 0.0.0.0 sgin9-alibaba.mdbgo.io
-0.0.0.0 sgivertise.xyz
 0.0.0.0 sgjzvxxu5g5kd3p.moolin.ru
 0.0.0.0 sgkb-service.secppmerchge.my
 0.0.0.0 sgluco.shop
@@ -477334,6 +477337,7 @@
 0.0.0.0 static.ifa.empflixlive.com
 0.0.0.0 static.ifa.slutloadlive.com
 0.0.0.0 static.ifa.yobtcams.com
+0.0.0.0 static.ilclock.com
 0.0.0.0 static.innovid.com
 0.0.0.0 static.intentarget.com
 0.0.0.0 static.inviziads.com
@@ -480804,7 +480808,6 @@
 0.0.0.0 sysanalyticweb.com
 0.0.0.0 sysationalhair.com
 0.0.0.0 sysauthyt.verietascorp.company
-0.0.0.0 syscore.sbs
 0.0.0.0 sysip.net
 0.0.0.0 sysmon.sikolar.ru
 0.0.0.0 sysoieaosgwoeesa.xyz
@@ -485516,6 +485519,7 @@
 0.0.0.0 toolkit-donwload-app.rest
 0.0.0.0 tools.3g.qq.com
 0.0.0.0 tools.ad-net.co.uk
+0.0.0.0 tools.bombay.st
 0.0.0.0 tools.clicktx.jp
 0.0.0.0 tools.dedspac.ru
 0.0.0.0 tools.gikotena.net
@@ -497798,6 +497802,7 @@
 0.0.0.0 w55c.net
 0.0.0.0 w5hni7cpkmpj.id.wasmer.app
 0.0.0.0 w5n7rl.ezbuyfast.com
+0.0.0.0 w5q.eu
 0.0.0.0 w5tm9z4am4.onrocket.site
 0.0.0.0 w6.hitbox.com
 0.0.0.0 w61.1piecemanga.com
@@ -500800,7 +500805,6 @@
 0.0.0.0 win3656.cc
 0.0.0.0 winadiscount.com
 0.0.0.0 winaproduct.com
-0.0.0.0 winbitbrowser.com
 0.0.0.0 wince.dedspac.ru
 0.0.0.0 wincert.us.intellitxt.com
 0.0.0.0 wincleaner.com
