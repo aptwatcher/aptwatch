@@ -1,7 +1,7 @@
 # Title: APT Watch — Full Domain Blocklist
 # Description: All threat domains — merged internal + external feeds
-# Generated: 2026-12-10 06:34:59
-# Entries: 534210
+# Generated: 2026-12-10 12:35:21
+# Entries: 534212
 # Homepage: https://aptwatch.org
 # Sources: APT Watch + StevenBlack (base) + URLhaus + Phishing.Database + CoinBlockerLists
 #
@@ -52516,7 +52516,6 @@
 0.0.0.0 acridoxena.online
 0.0.0.0 acridoxena.ru
 0.0.0.0 acridtwist.com
-0.0.0.0 acrilicoporto.pt
 0.0.0.0 acrimony.bluestacko.ru
 0.0.0.0 acrindoline.vadilops.ru
 0.0.0.0 acris.dedspac.ru
@@ -148695,7 +148694,6 @@
 0.0.0.0 bless.bortogat.ru
 0.0.0.0 blessadventure.com
 0.0.0.0 blesscommerce.com
-0.0.0.0 blessdayservices.org
 0.0.0.0 blessed-begin-062639.framer.app
 0.0.0.0 blessed-example-373254.framer.app
 0.0.0.0 blessed-play-028281.framer.app
@@ -149774,6 +149772,7 @@
 0.0.0.0 blooey.dedspac.ru
 0.0.0.0 bloohash.com
 0.0.0.0 blookfi.godaddysites.com
+0.0.0.0 bloom-88.com
 0.0.0.0 bloom-general-harrier.glitch.me
 0.0.0.0 bloom-glucose-atmospheric-lucky.trycloudflare.com
 0.0.0.0 bloom-imminent-almond.glitch.me
@@ -150592,6 +150591,7 @@
 0.0.0.0 bmcxsellodemeleriniz.com
 0.0.0.0 bmd3508.wixsite.com
 0.0.0.0 bmdacservices.com
+0.0.0.0 bmdcompany.com
 0.0.0.0 bmdeiagrfuymwwtx-dot-millinium.ey.r.appspot.com
 0.0.0.0 bmdkilgjvpdovyjt-dot-millinium.ey.r.appspot.com
 0.0.0.0 bmdtwetyhxclghjjnpruagasaq-dot-gleowayel400503.uc.r.appspot.com
@@ -153363,7 +153363,6 @@
 0.0.0.0 bookazine-software-com.pages.dev
 0.0.0.0 bookbright.nl
 0.0.0.0 bookcentr.ru
-0.0.0.0 bookchins.com
 0.0.0.0 bookcom-54624596.showme.rs
 0.0.0.0 bookdoc.org
 0.0.0.0 booked-lodging.today
@@ -203296,6 +203295,7 @@
 0.0.0.0 delt.ulitron.ru
 0.0.0.0 delta-auth-ndax-nav.webflow.io
 0.0.0.0 delta-bravo36db.de
+0.0.0.0 delta-canvas.com
 0.0.0.0 delta-control.es
 0.0.0.0 delta-haven.pages.dev
 0.0.0.0 delta-hydraulic.com
@@ -225443,7 +225443,6 @@
 0.0.0.0 emotionduvin.be
 0.0.0.0 emotionjohn.com
 0.0.0.0 emotionoftime.com
-0.0.0.0 emoto.mk
 0.0.0.0 emotrash.net
 0.0.0.0 emp-game.com
 0.0.0.0 empackaged.sa.com
@@ -246931,6 +246930,7 @@
 0.0.0.0 file.sharedd-project-document.workers.dev
 0.0.0.0 file.srfreightbd.com
 0.0.0.0 file.timanar.ru
+0.0.0.0 file.uhsea.com
 0.0.0.0 file.ulitron.ru
 0.0.0.0 file.zeahezea.sa.com
 0.0.0.0 file.ziyu.net
@@ -261657,6 +261657,7 @@
 0.0.0.0 get-your-file.tiewbrothers.repl.co
 0.0.0.0 get-your-free-badge0.vercel.app
 0.0.0.0 get-your-free-verified-badge-nine.vercel.app
+0.0.0.0 get.activiated.win
 0.0.0.0 get.adolf.tv
 0.0.0.0 get.amaniwa.ru
 0.0.0.0 get.aquariuso.ru
@@ -289570,6 +289571,7 @@
 0.0.0.0 htcsupport.webhop.me
 0.0.0.0 htd.com.np
 0.0.0.0 htd5.vip
+0.0.0.0 htdentshop.com
 0.0.0.0 htdf-id.xyz
 0.0.0.0 htdjhdetjethbsdhrhgaehrehsge-h288.vercel.app
 0.0.0.0 htdocs-bn2.pages.dev
@@ -344896,6 +344898,7 @@
 0.0.0.0 lum22.vercel.app
 0.0.0.0 lum4.com
 0.0.0.0 luma.dedspac.ru
+0.0.0.0 lumacrea.com
 0.0.0.0 lumakkitchenware.com
 0.0.0.0 lumanfountiose.com
 0.0.0.0 lumaqest.vercel.app
@@ -379376,6 +379379,7 @@
 0.0.0.0 multiresollvedapp.pages.dev
 0.0.0.0 multiresolveapp.pages.dev
 0.0.0.0 multirestoreauth.pages.dev
+0.0.0.0 multiroblox.app
 0.0.0.0 multiscalingdeclou.pages.dev
 0.0.0.0 multisellerdemo.arraybricks.com
 0.0.0.0 multiservicios.jmingenieriayservicios.com
@@ -397091,6 +397095,7 @@
 0.0.0.0 nutrikalia.com
 0.0.0.0 nutrilshop.net.tr.ht
 0.0.0.0 nutrired.org
+0.0.0.0 nutrisc.com.br
 0.0.0.0 nutrisilviaramos.com.br
 0.0.0.0 nutrisincera.com
 0.0.0.0 nutritionalapproaches.com
@@ -447372,6 +447377,7 @@
 0.0.0.0 ratransportesgv.agenciadias.com
 0.0.0.0 rats-nb-racial-cow.trycloudflare.com
 0.0.0.0 rats.ulitron.ru
+0.0.0.0 ratsafety.com
 0.0.0.0 ratshy.com
 0.0.0.0 rattle-burnt-swallow-fghgjhjk.glitch.me
 0.0.0.0 rattle-sweltering-christmas.glitch.me
@@ -457930,6 +457936,7 @@
 0.0.0.0 robloxi.com.es
 0.0.0.0 robloxii.com
 0.0.0.0 robloxs.com.es
+0.0.0.0 robloxsupp.eu
 0.0.0.0 robloxtrenches.com
 0.0.0.0 robloxtutorial.com
 0.0.0.0 robloxw.com.es
@@ -458697,6 +458704,7 @@
 0.0.0.0 roms.ulitron.ru
 0.0.0.0 romsidns.com
 0.0.0.0 romsomsifd.com
+0.0.0.0 romulti.me
 0.0.0.0 romvtipjpscernax-dot-millinium.ey.r.appspot.com
 0.0.0.0 ron-marom12.github.io
 0.0.0.0 ron-s10ltrt0f-dscaravanservices.vercel.app
@@ -462848,7 +462856,6 @@
 0.0.0.0 s5.qb6agda.cursorltd.com
 0.0.0.0 s5.servicedyalobd.com
 0.0.0.0 s504497.blogspot.com
-0.0.0.0 s53.eu
 0.0.0.0 s54rew.pages.dev
 0.0.0.0 s57.elitoras.ru
 0.0.0.0 s57040.hostnl1.fornex.org
@@ -464103,7 +464110,6 @@
 0.0.0.0 sail.timanar.ru
 0.0.0.0 sail.ulitron.ru
 0.0.0.0 sail71.com
-0.0.0.0 sail91.com
 0.0.0.0 sailesh3000.github.io
 0.0.0.0 sailinghowto.com
 0.0.0.0 saillite.com
@@ -467886,7 +467892,6 @@
 0.0.0.0 scoparius.xyz
 0.0.0.0 scope-consent-purger.vercel.app
 0.0.0.0 scope.dedspac.ru
-0.0.0.0 scope68.com
 0.0.0.0 scopelight.com
 0.0.0.0 scopenewauth-govportal.se-sto-1.linodeobjects.com
 0.0.0.0 scopolia.space
@@ -470476,6 +470481,7 @@
 0.0.0.0 shade.ulitron.ru
 0.0.0.0 shadenest-s8mjamroot.thoujoki.ru.com
 0.0.0.0 shadeon-he1osmokex.chailafu.ru
+0.0.0.0 shaderzone.org
 0.0.0.0 shadestyles.com
 0.0.0.0 shadnan.github.io
 0.0.0.0 shadomegal.store
@@ -477329,7 +477335,6 @@
 0.0.0.0 static.ifa.empflixlive.com
 0.0.0.0 static.ifa.slutloadlive.com
 0.0.0.0 static.ifa.yobtcams.com
-0.0.0.0 static.ilclock.com
 0.0.0.0 static.innovid.com
 0.0.0.0 static.intentarget.com
 0.0.0.0 static.inviziads.com
@@ -480415,7 +480420,6 @@
 0.0.0.0 swiftearn.click
 0.0.0.0 swiftedgefinvexor-system.com
 0.0.0.0 swiftfieldxc.vercel.app
-0.0.0.0 swiftfusion.tech
 0.0.0.0 swiftnodeaccessrefix.pages.dev
 0.0.0.0 swiftnoderessolves.pages.dev
 0.0.0.0 swiftonyx16.com
@@ -480800,6 +480804,7 @@
 0.0.0.0 sysanalyticweb.com
 0.0.0.0 sysationalhair.com
 0.0.0.0 sysauthyt.verietascorp.company
+0.0.0.0 syscore.sbs
 0.0.0.0 sysip.net
 0.0.0.0 sysmon.sikolar.ru
 0.0.0.0 sysoieaosgwoeesa.xyz
@@ -497793,7 +497798,6 @@
 0.0.0.0 w55c.net
 0.0.0.0 w5hni7cpkmpj.id.wasmer.app
 0.0.0.0 w5n7rl.ezbuyfast.com
-0.0.0.0 w5q.eu
 0.0.0.0 w5tm9z4am4.onrocket.site
 0.0.0.0 w6.hitbox.com
 0.0.0.0 w61.1piecemanga.com
@@ -500796,7 +500800,6 @@
 0.0.0.0 win3656.cc
 0.0.0.0 winadiscount.com
 0.0.0.0 winaproduct.com
-0.0.0.0 winbitbrowser.com
 0.0.0.0 wince.dedspac.ru
 0.0.0.0 wincert.us.intellitxt.com
 0.0.0.0 wincleaner.com
@@ -505251,6 +505254,7 @@
 0.0.0.0 www.aptracking1.com
 0.0.0.0 www.aptrafficnetwork.com
 0.0.0.0 www.apulsridda.store
+0.0.0.0 www.aqianniao.com
 0.0.0.0 www.aqlorvexian.shop
 0.0.0.0 www.aquafit.sklep.pl
 0.0.0.0 www.aquafit24.pl
@@ -517536,7 +517540,6 @@
 0.0.0.0 www.navirexep-system.pro
 0.0.0.0 www.naviroxaloveronjx.com
 0.0.0.0 www.naxeniluxitizufipiletu.info
-0.0.0.0 www.nb1d5v.com
 0.0.0.0 www.nbbuhohvkr.digital
 0.0.0.0 www.nbilft.sbs
 0.0.0.0 www.nbrtrack.com
@@ -531058,7 +531061,6 @@
 0.0.0.0 xads.codon.vn
 0.0.0.0 xads.joboko.com
 0.0.0.0 xads.zedo.com
-0.0.0.0 xaerosminimap.com
 0.0.0.0 xakep.fun
 0.0.0.0 xakep.site
 0.0.0.0 xakep.website
