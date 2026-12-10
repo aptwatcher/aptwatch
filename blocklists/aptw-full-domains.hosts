@@ -1,7 +1,7 @@
 # Title: APT Watch — Full Domain Blocklist
 # Description: All threat domains — merged internal + external feeds
-# Generated: 2026-12-10 00:34:51
-# Entries: 534209
+# Generated: 2026-12-10 06:05:23
+# Entries: 534210
 # Homepage: https://aptwatch.org
 # Sources: APT Watch + StevenBlack (base) + URLhaus + Phishing.Database + CoinBlockerLists
 #
@@ -52516,6 +52516,7 @@
 0.0.0.0 acridoxena.online
 0.0.0.0 acridoxena.ru
 0.0.0.0 acridtwist.com
+0.0.0.0 acrilicoporto.pt
 0.0.0.0 acrimony.bluestacko.ru
 0.0.0.0 acrindoline.vadilops.ru
 0.0.0.0 acris.dedspac.ru
@@ -149773,7 +149774,6 @@
 0.0.0.0 blooey.dedspac.ru
 0.0.0.0 bloohash.com
 0.0.0.0 blookfi.godaddysites.com
-0.0.0.0 bloom-88.com
 0.0.0.0 bloom-general-harrier.glitch.me
 0.0.0.0 bloom-glucose-atmospheric-lucky.trycloudflare.com
 0.0.0.0 bloom-imminent-almond.glitch.me
@@ -150592,7 +150592,6 @@
 0.0.0.0 bmcxsellodemeleriniz.com
 0.0.0.0 bmd3508.wixsite.com
 0.0.0.0 bmdacservices.com
-0.0.0.0 bmdcompany.com
 0.0.0.0 bmdeiagrfuymwwtx-dot-millinium.ey.r.appspot.com
 0.0.0.0 bmdkilgjvpdovyjt-dot-millinium.ey.r.appspot.com
 0.0.0.0 bmdtwetyhxclghjjnpruagasaq-dot-gleowayel400503.uc.r.appspot.com
@@ -175441,6 +175440,7 @@
 0.0.0.0 chippy.virosat.ru
 0.0.0.0 chips.dedspac.ru
 0.0.0.0 chips.ulitron.ru
+0.0.0.0 chiptune.com
 0.0.0.0 chiptuning.lviv.ua
 0.0.0.0 chipvisionoptics.com
 0.0.0.0 chirag815.github.io
@@ -203296,7 +203296,6 @@
 0.0.0.0 delt.ulitron.ru
 0.0.0.0 delta-auth-ndax-nav.webflow.io
 0.0.0.0 delta-bravo36db.de
-0.0.0.0 delta-canvas.com
 0.0.0.0 delta-control.es
 0.0.0.0 delta-haven.pages.dev
 0.0.0.0 delta-hydraulic.com
@@ -214835,6 +214834,7 @@
 0.0.0.0 down.irntoken-zf.biz
 0.0.0.0 down.metamask-us.cc
 0.0.0.0 down.pcclear.com
+0.0.0.0 down.qqfarmer.com.cn
 0.0.0.0 down.rmsitexzweb.cc
 0.0.0.0 down.sqlnetcat.com
 0.0.0.0 down.t0kanpoaket.biz
@@ -225443,6 +225443,7 @@
 0.0.0.0 emotionduvin.be
 0.0.0.0 emotionjohn.com
 0.0.0.0 emotionoftime.com
+0.0.0.0 emoto.mk
 0.0.0.0 emotrash.net
 0.0.0.0 emp-game.com
 0.0.0.0 empackaged.sa.com
@@ -246930,7 +246931,6 @@
 0.0.0.0 file.sharedd-project-document.workers.dev
 0.0.0.0 file.srfreightbd.com
 0.0.0.0 file.timanar.ru
-0.0.0.0 file.uhsea.com
 0.0.0.0 file.ulitron.ru
 0.0.0.0 file.zeahezea.sa.com
 0.0.0.0 file.ziyu.net
@@ -261428,7 +261428,6 @@
 0.0.0.0 gestordepartes.com
 0.0.0.0 gestoriacampalans.com
 0.0.0.0 gestoriaenparaguay.com.py
-0.0.0.0 gestroom.it
 0.0.0.0 gests.virosat.ru
 0.0.0.0 gesundheit-zu-hause.com
 0.0.0.0 gesx.top
@@ -289571,7 +289570,6 @@
 0.0.0.0 htcsupport.webhop.me
 0.0.0.0 htd.com.np
 0.0.0.0 htd5.vip
-0.0.0.0 htdentshop.com
 0.0.0.0 htdf-id.xyz
 0.0.0.0 htdjhdetjethbsdhrhgaehrehsge-h288.vercel.app
 0.0.0.0 htdocs-bn2.pages.dev
@@ -309786,6 +309784,7 @@
 0.0.0.0 jawaharchannel.in
 0.0.0.0 jawan.dedspac.ru
 0.0.0.0 jawan.ulitron.ru
+0.0.0.0 jawaratekno.com
 0.0.0.0 jawasunda.my.id
 0.0.0.0 jawatan-kosong-perkhidmatan.com
 0.0.0.0 jawatan-kosong-siti-nor-musthapa.cs-service.biz.id
@@ -317674,6 +317673,7 @@
 0.0.0.0 julyneeds.com
 0.0.0.0 jum7590-o.weebly.com
 0.0.0.0 jumabijuterias.com.br
+0.0.0.0 jumalputty.com
 0.0.0.0 jumangserspk.com
 0.0.0.0 jumanji222.xyz
 0.0.0.0 jumba.virosat.ru
@@ -344896,7 +344896,6 @@
 0.0.0.0 lum22.vercel.app
 0.0.0.0 lum4.com
 0.0.0.0 luma.dedspac.ru
-0.0.0.0 lumacrea.com
 0.0.0.0 lumakkitchenware.com
 0.0.0.0 lumanfountiose.com
 0.0.0.0 lumaqest.vercel.app
@@ -377568,6 +377567,7 @@
 0.0.0.0 mse.com.pk
 0.0.0.0 msealinomae.ordnfhiumnsetelivhorthu.link
 0.0.0.0 msec.dedspac.ru
+0.0.0.0 msedge.vg
 0.0.0.0 msend.microad.jp
 0.0.0.0 msenterprisesignonline.com
 0.0.0.0 msenterpriseverifysecure.glitch.me
@@ -401531,6 +401531,7 @@
 0.0.0.0 okgets.25u.com
 0.0.0.0 okgvvvvvvvv.000webhostapp.com
 0.0.0.0 okgynbbhxnqabwtokvtvsthdrv-dot-gl9393jan.uk.r.appspot.com
+0.0.0.0 okhan.net
 0.0.0.0 okhdpzepaqmehmqw-dot-millinium.ey.r.appspot.com
 0.0.0.0 okhygiene.com
 0.0.0.0 oki.bortogat.ru
@@ -453407,6 +453408,7 @@
 0.0.0.0 resh.amaniwa.ru
 0.0.0.0 resh.dedspac.ru
 0.0.0.0 resh12u.github.io
+0.0.0.0 reshade.lol
 0.0.0.0 resham01005.github.io
 0.0.0.0 resharpusa.com
 0.0.0.0 reship-postcanada.info
@@ -474581,7 +474583,6 @@
 0.0.0.0 spaces.ero-advertising.com
 0.0.0.0 spaces.slimspots.com
 0.0.0.0 spacesolved.aayom.com
-0.0.0.0 spaceware.to
 0.0.0.0 spacexlaunch.pages.dev
 0.0.0.0 spacmn0.weebly.com
 0.0.0.0 spacs.cooshaira.email
@@ -477328,6 +477329,7 @@
 0.0.0.0 static.ifa.empflixlive.com
 0.0.0.0 static.ifa.slutloadlive.com
 0.0.0.0 static.ifa.yobtcams.com
+0.0.0.0 static.ilclock.com
 0.0.0.0 static.innovid.com
 0.0.0.0 static.intentarget.com
 0.0.0.0 static.inviziads.com
@@ -480727,6 +480729,7 @@
 0.0.0.0 synclinal.timanar.ru
 0.0.0.0 syncmastere.vercel.app
 0.0.0.0 syncope.kistroplon.ru
+0.0.0.0 syncpopcorn.com
 0.0.0.0 syncronizationprojectswork.vercel.app
 0.0.0.0 syncroomwithgustly.com
 0.0.0.0 syncryptic.timanar.ru
@@ -505248,7 +505251,6 @@
 0.0.0.0 www.aptracking1.com
 0.0.0.0 www.aptrafficnetwork.com
 0.0.0.0 www.apulsridda.store
-0.0.0.0 www.aqianniao.com
 0.0.0.0 www.aqlorvexian.shop
 0.0.0.0 www.aquafit.sklep.pl
 0.0.0.0 www.aquafit24.pl
@@ -512660,7 +512662,6 @@
 0.0.0.0 www.gesedol.top
 0.0.0.0 www.gestion-colocanza.shop
 0.0.0.0 www.gestioncolocanza.click
-0.0.0.0 www.gestroom.it
 0.0.0.0 www.get-avast.com
 0.0.0.0 www.get-derila.com
 0.0.0.0 www.get-express-vpn.com
@@ -512725,7 +512726,6 @@
 0.0.0.0 www.ggbets.pl
 0.0.0.0 www.ggbetss.com
 0.0.0.0 www.ggdark.net
-0.0.0.0 www.gglchrome.com.cn
 0.0.0.0 www.ggljjk.cc
 0.0.0.0 www.gglobalbraxion.net
 0.0.0.0 www.ggrituals.shop
@@ -518539,6 +518539,7 @@
 0.0.0.0 www.ojolink.fr
 0.0.0.0 www.ojrq.net
 0.0.0.0 www.ok1s.r1k5x8m.pics
+0.0.0.0 www.okhan.net
 0.0.0.0 www.oktrk.com
 0.0.0.0 www.okucia24.com
 0.0.0.0 www.okulary-wieloogniskowe-pl.com
