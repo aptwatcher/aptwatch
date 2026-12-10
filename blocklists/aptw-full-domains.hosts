@@ -1,7 +1,7 @@
 # Title: APT Watch — Full Domain Blocklist
 # Description: All threat domains — merged internal + external feeds
-# Generated: 2026-12-10 12:35:21
-# Entries: 534212
+# Generated: 2026-12-10 18:35:19
+# Entries: 534213
 # Homepage: https://aptwatch.org
 # Sources: APT Watch + StevenBlack (base) + URLhaus + Phishing.Database + CoinBlockerLists
 #
@@ -148694,6 +148694,7 @@
 0.0.0.0 bless.bortogat.ru
 0.0.0.0 blessadventure.com
 0.0.0.0 blesscommerce.com
+0.0.0.0 blessdayservices.org
 0.0.0.0 blessed-begin-062639.framer.app
 0.0.0.0 blessed-example-373254.framer.app
 0.0.0.0 blessed-play-028281.framer.app
@@ -170357,7 +170358,6 @@
 0.0.0.0 cdn.exelator.com
 0.0.0.0 cdn.ezca.asia
 0.0.0.0 cdn.fastclick.net
-0.0.0.0 cdn.file6.goodid.com
 0.0.0.0 cdn.firstimpression.io
 0.0.0.0 cdn.firstlook.com
 0.0.0.0 cdn.fivecdm.com
@@ -180133,6 +180133,7 @@
 0.0.0.0 cloud-offlce.rf.gd
 0.0.0.0 cloud-owa-cyncrons.abeuac.workers.dev
 0.0.0.0 cloud-protect-091.com
+0.0.0.0 cloud-quick.link
 0.0.0.0 cloud-reconncet-9f0e.czwl05dv.workers.dev
 0.0.0.0 cloud-rise-66b4.jeilkaicunrd.workers.dev
 0.0.0.0 cloud-robinhood-login.flazio.com
@@ -214834,7 +214835,6 @@
 0.0.0.0 down.irntoken-zf.biz
 0.0.0.0 down.metamask-us.cc
 0.0.0.0 down.pcclear.com
-0.0.0.0 down.qqfarmer.com.cn
 0.0.0.0 down.rmsitexzweb.cc
 0.0.0.0 down.sqlnetcat.com
 0.0.0.0 down.t0kanpoaket.biz
@@ -215534,7 +215534,6 @@
 0.0.0.0 draff.virosat.ru
 0.0.0.0 drafkkl7890013-com.preview-domain.com
 0.0.0.0 draft-adjust-timeline.vercel.app
-0.0.0.0 draft-loop.com
 0.0.0.0 draft.timanar.ru
 0.0.0.0 draft.ulitron.ru
 0.0.0.0 draft.uwcrobertboschcollege.de
@@ -221319,6 +221318,7 @@
 0.0.0.0 echorhonealpes.fr
 0.0.0.0 echosdecole.com
 0.0.0.0 echotaitung.net
+0.0.0.0 echovoicechat.com
 0.0.0.0 echozpixel.top
 0.0.0.0 echt.ulitron.ru
 0.0.0.0 echunesa.myiphost.com
@@ -243696,6 +243696,7 @@
 0.0.0.0 fd180.github.io
 0.0.0.0 fd1de304.adorn-insight.co.uk
 0.0.0.0 fd1fdd8c.sieujnx.cloud
+0.0.0.0 fd2.eu
 0.0.0.0 fd2.eye.to
 0.0.0.0 fd2222pi.beget.tech
 0.0.0.0 fd23a-n34cb-21.com
@@ -258339,7 +258340,6 @@
 0.0.0.0 garde-d-enfants-ooreka.fr
 0.0.0.0 garde.dedspac.ru
 0.0.0.0 garde.page.link
-0.0.0.0 garden-82.com
 0.0.0.0 garden-base.ru
 0.0.0.0 garden-chapel.org
 0.0.0.0 gardena-sklep.pl
@@ -266679,6 +266679,7 @@
 0.0.0.0 goodish-probe.000webhostapp.com
 0.0.0.0 goodkarmapay.com
 0.0.0.0 goodkav.ru
+0.0.0.0 goodlandfp.com
 0.0.0.0 goodlife-society.com
 0.0.0.0 goodlingerie.com.br
 0.0.0.0 goodlovee.com
@@ -287757,6 +287758,7 @@
 0.0.0.0 host.astwa.pl
 0.0.0.0 host.connectedsoundsites.com
 0.0.0.0 host.dedspac.ru
+0.0.0.0 host.heck.id.vn
 0.0.0.0 host.jungara.com.au
 0.0.0.0 host.omni4africa.com
 0.0.0.0 host.phdt.lk
@@ -342607,7 +342609,6 @@
 0.0.0.0 londamiachels.tk
 0.0.0.0 london-delight.ga
 0.0.0.0 london-healthcare.com
-0.0.0.0 londonairportstransfer.co.uk
 0.0.0.0 londoncamerahireservices.co.uk
 0.0.0.0 londondanceschool.com
 0.0.0.0 londonfreweb.website.cv
@@ -344898,7 +344899,6 @@
 0.0.0.0 lum22.vercel.app
 0.0.0.0 lum4.com
 0.0.0.0 luma.dedspac.ru
-0.0.0.0 lumacrea.com
 0.0.0.0 lumakkitchenware.com
 0.0.0.0 lumanfountiose.com
 0.0.0.0 lumaqest.vercel.app
@@ -347840,6 +347840,7 @@
 0.0.0.0 maccoraelectrics.com.au
 0.0.0.0 maccorb.com
 0.0.0.0 maccorporation.jp
+0.0.0.0 maccy.at
 0.0.0.0 macdailynews.us.intellitxt.com
 0.0.0.0 macdamaged.tech
 0.0.0.0 macdeenestates.com
@@ -354747,7 +354748,6 @@
 0.0.0.0 maluenda.org
 0.0.0.0 malunkii.peyzazh-zmahannya.mom
 0.0.0.0 maluonlinedig.com
-0.0.0.0 malupieng.com.br
 0.0.0.0 malva.virosat.ru
 0.0.0.0 malvealbor.store
 0.0.0.0 malvim.net
@@ -377570,7 +377570,6 @@
 0.0.0.0 mse.com.pk
 0.0.0.0 msealinomae.ordnfhiumnsetelivhorthu.link
 0.0.0.0 msec.dedspac.ru
-0.0.0.0 msedge.vg
 0.0.0.0 msend.microad.jp
 0.0.0.0 msenterprisesignonline.com
 0.0.0.0 msenterpriseverifysecure.glitch.me
@@ -379379,7 +379378,6 @@
 0.0.0.0 multiresollvedapp.pages.dev
 0.0.0.0 multiresolveapp.pages.dev
 0.0.0.0 multirestoreauth.pages.dev
-0.0.0.0 multiroblox.app
 0.0.0.0 multiscalingdeclou.pages.dev
 0.0.0.0 multisellerdemo.arraybricks.com
 0.0.0.0 multiservicios.jmingenieriayservicios.com
@@ -397095,7 +397093,6 @@
 0.0.0.0 nutrikalia.com
 0.0.0.0 nutrilshop.net.tr.ht
 0.0.0.0 nutrired.org
-0.0.0.0 nutrisc.com.br
 0.0.0.0 nutrisilviaramos.com.br
 0.0.0.0 nutrisincera.com
 0.0.0.0 nutritionalapproaches.com
@@ -444361,6 +444358,7 @@
 0.0.0.0 quickvolt.ro
 0.0.0.0 quickweightlossfit.com
 0.0.0.0 quiclamansures.com
+0.0.0.0 quiclkq.com
 0.0.0.0 quid.dedspac.ru
 0.0.0.0 quieroletras.com
 0.0.0.0 quierovendermivivienda.com
@@ -447377,7 +447375,6 @@
 0.0.0.0 ratransportesgv.agenciadias.com
 0.0.0.0 rats-nb-racial-cow.trycloudflare.com
 0.0.0.0 rats.ulitron.ru
-0.0.0.0 ratsafety.com
 0.0.0.0 ratshy.com
 0.0.0.0 rattle-burnt-swallow-fghgjhjk.glitch.me
 0.0.0.0 rattle-sweltering-christmas.glitch.me
@@ -457936,7 +457933,6 @@
 0.0.0.0 robloxi.com.es
 0.0.0.0 robloxii.com
 0.0.0.0 robloxs.com.es
-0.0.0.0 robloxsupp.eu
 0.0.0.0 robloxtrenches.com
 0.0.0.0 robloxtutorial.com
 0.0.0.0 robloxw.com.es
@@ -467892,6 +467888,7 @@
 0.0.0.0 scoparius.xyz
 0.0.0.0 scope-consent-purger.vercel.app
 0.0.0.0 scope.dedspac.ru
+0.0.0.0 scope68.com
 0.0.0.0 scopelight.com
 0.0.0.0 scopenewauth-govportal.se-sto-1.linodeobjects.com
 0.0.0.0 scopolia.space
@@ -475053,6 +475050,7 @@
 0.0.0.0 sportingbeteur.adsrv.eacdn.com
 0.0.0.0 sportingnews.122.2o7.net
 0.0.0.0 sportingnews.us.intellitxt.com
+0.0.0.0 sportisimo-store.shop
 0.0.0.0 sportisimo.annacorinet.sbs
 0.0.0.0 sportisimo.click
 0.0.0.0 sportisimo.ddeichmann-de.com
@@ -475077,6 +475075,7 @@
 0.0.0.0 sportisimos-cz.shop
 0.0.0.0 sportisimoshop.com
 0.0.0.0 sportisimoskonline.shop
+0.0.0.0 sportisimostore.shop
 0.0.0.0 sportisimotop-cz.shop
 0.0.0.0 sportmovementcentre.com
 0.0.0.0 sportmusic.servemp3.com
@@ -480420,6 +480419,7 @@
 0.0.0.0 swiftearn.click
 0.0.0.0 swiftedgefinvexor-system.com
 0.0.0.0 swiftfieldxc.vercel.app
+0.0.0.0 swiftfusion.tech
 0.0.0.0 swiftnodeaccessrefix.pages.dev
 0.0.0.0 swiftnoderessolves.pages.dev
 0.0.0.0 swiftonyx16.com
@@ -500800,6 +500800,7 @@
 0.0.0.0 win3656.cc
 0.0.0.0 winadiscount.com
 0.0.0.0 winaproduct.com
+0.0.0.0 winbitbrowser.com
 0.0.0.0 wince.dedspac.ru
 0.0.0.0 wincert.us.intellitxt.com
 0.0.0.0 wincleaner.com
@@ -531061,6 +531062,7 @@
 0.0.0.0 xads.codon.vn
 0.0.0.0 xads.joboko.com
 0.0.0.0 xads.zedo.com
+0.0.0.0 xaerosminimap.com
 0.0.0.0 xakep.fun
 0.0.0.0 xakep.site
 0.0.0.0 xakep.website
@@ -532207,7 +532209,6 @@
 0.0.0.0 yeicotjj.github.io
 0.0.0.0 yejur.e3wr4s.pics
 0.0.0.0 yekhazdcxk.duckdns.org
-0.0.0.0 yektamehr.com
 0.0.0.0 yelahaye.surf
 0.0.0.0 yeld.ulitron.ru
 0.0.0.0 yell.ulitron.ru
