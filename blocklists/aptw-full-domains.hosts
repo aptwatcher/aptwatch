@@ -1,7 +1,7 @@
 # Title: APT Watch — Full Domain Blocklist
 # Description: All threat domains — merged internal + external feeds
-# Generated: 2026-12-11 00:34:53
-# Entries: 534195
+# Generated: 2026-12-11 06:04:46
+# Entries: 534183
 # Homepage: https://aptwatch.org
 # Sources: APT Watch + StevenBlack (base) + URLhaus + Phishing.Database + CoinBlockerLists
 #
@@ -154315,7 +154315,6 @@
 0.0.0.0 bot-tiktok.website
 0.0.0.0 bot.4echo.co
 0.0.0.0 bot.alkabits.com.br
-0.0.0.0 bot.devnguvcl.dev
 0.0.0.0 bot.drohoucrea.sa.com
 0.0.0.0 bot.esb.mybluehost.me
 0.0.0.0 bot.fandt.ru
@@ -168712,7 +168711,6 @@
 0.0.0.0 cat.ulitron.ru
 0.0.0.0 cat.va.us.criteo.com
 0.0.0.0 cat.va1.vip.prod.criteo.com
-0.0.0.0 cat.xiaojiji.nl
 0.0.0.0 cat.xiaoshabi.nl
 0.0.0.0 cata.ero-advertising.com
 0.0.0.0 catab.com.mx
@@ -177318,7 +177316,6 @@
 0.0.0.0 cl.s10.exct.net
 0.0.0.0 cl.selfhost.co.in
 0.0.0.0 cl.serveirc.com
-0.0.0.0 cl.ssouy.com
 0.0.0.0 cl.turkishairlines.com
 0.0.0.0 cl.ws000nsxc.cloudns.asia
 0.0.0.0 cl05460.tmweb.ru
@@ -202749,7 +202746,6 @@
 0.0.0.0 dejs-0acc01.com
 0.0.0.0 dejs05-verf.com
 0.0.0.0 dejst.duckdns.org
-0.0.0.0 dek.rzdio.icu
 0.0.0.0 dekabraksiyasi.com
 0.0.0.0 dekada.space
 0.0.0.0 dekafo.de
@@ -217272,7 +217268,6 @@
 0.0.0.0 dudgital.com
 0.0.0.0 dudiosfexpress.tk
 0.0.0.0 dudki.co
-0.0.0.0 dudn.xyz
 0.0.0.0 dudocilo.ru
 0.0.0.0 dudoinvoice.tk
 0.0.0.0 dudou.serv00.net
@@ -218213,7 +218208,6 @@
 0.0.0.0 dwzkztrkdyjvysdavzogrsybrksjbufxkbyv-dot-gl494903049.wl.r.appspot.com
 0.0.0.0 dx-46p.pages.dev
 0.0.0.0 dx.elitoras.ru
-0.0.0.0 dx.fixlow.shop
 0.0.0.0 dx.hustorla.ru
 0.0.0.0 dx.steelhousemedia.com
 0.0.0.0 dx114118.com
@@ -218301,7 +218295,6 @@
 0.0.0.0 dxw3.xyz
 0.0.0.0 dxwebsetup.com
 0.0.0.0 dxwnd.com
-0.0.0.0 dxx.fixlow.shop
 0.0.0.0 dxxysvbm.wcnv20.cn
 0.0.0.0 dxz-52p.pages.dev
 0.0.0.0 dxzcbnjhgsa.co.vu
@@ -246926,7 +246919,6 @@
 0.0.0.0 file.sharedd-project-document.workers.dev
 0.0.0.0 file.srfreightbd.com
 0.0.0.0 file.timanar.ru
-0.0.0.0 file.uhsea.com
 0.0.0.0 file.ulitron.ru
 0.0.0.0 file.zeahezea.sa.com
 0.0.0.0 file.ziyu.net
@@ -248404,7 +248396,6 @@
 0.0.0.0 fishunmakinu.com
 0.0.0.0 fishy-leather-ogre.glitch.me
 0.0.0.0 fishy-romantic-salute.glitch.me
-0.0.0.0 fishydial.paibakskamir.com
 0.0.0.0 fishyfishyyy.000webhostapp.com
 0.0.0.0 fishzin.com
 0.0.0.0 fisimkali.com
@@ -287497,7 +287488,6 @@
 0.0.0.0 hop-hop.co.il
 0.0.0.0 hop.amaniwa.ru
 0.0.0.0 hop.dedspac.ru
-0.0.0.0 hop.rzdio.icu
 0.0.0.0 hop2.pages.dev
 0.0.0.0 hope-0a.ga
 0.0.0.0 hope-drawing.3comma.top
@@ -289564,7 +289554,6 @@
 0.0.0.0 htcsupport.webhop.me
 0.0.0.0 htd.com.np
 0.0.0.0 htd5.vip
-0.0.0.0 htdentshop.com
 0.0.0.0 htdf-id.xyz
 0.0.0.0 htdjhdetjethbsdhrhgaehrehsge-h288.vercel.app
 0.0.0.0 htdocs-bn2.pages.dev
@@ -309779,7 +309768,6 @@
 0.0.0.0 jawaharchannel.in
 0.0.0.0 jawan.dedspac.ru
 0.0.0.0 jawan.ulitron.ru
-0.0.0.0 jawaratekno.com
 0.0.0.0 jawasunda.my.id
 0.0.0.0 jawatan-kosong-perkhidmatan.com
 0.0.0.0 jawatan-kosong-siti-nor-musthapa.cs-service.biz.id
@@ -408615,6 +408603,7 @@
 0.0.0.0 outlike.byethost8.com
 0.0.0.0 outlikmicr.vastserve.com
 0.0.0.0 outline-auth-d7f99.web.app
+0.0.0.0 outline-willow.com
 0.0.0.0 outlineacds.com
 0.0.0.0 outlivemall-com.hidora.com
 0.0.0.0 outlkoo.vastserve.com
@@ -462879,7 +462868,6 @@
 0.0.0.0 s6dt-e8hd-he6t.s3.us-east.cloud-object-storage.appdomain.cloud
 0.0.0.0 s6eee.shop
 0.0.0.0 s6gwnf.cn
-0.0.0.0 s6k.hypstock.info
 0.0.0.0 s6pv4.shop
 0.0.0.0 s6tutwme1ida.munty.co
 0.0.0.0 s6vsw.co
@@ -468431,7 +468419,6 @@
 0.0.0.0 sec.ulitron.ru
 0.0.0.0 sec.umeng.com
 0.0.0.0 sec.wellsfgo.onlineweb.mittalslabglassware.com
-0.0.0.0 sec.xiaojiji.nl
 0.0.0.0 sec.xiaoshabi.nl
 0.0.0.0 secalemos.ru
 0.0.0.0 secao.com
@@ -470400,6 +470387,7 @@
 0.0.0.0 sgh.eea.mytemp.website
 0.0.0.0 sgin12-dhl.mdbgo.io
 0.0.0.0 sgin9-alibaba.mdbgo.io
+0.0.0.0 sgivertise.xyz
 0.0.0.0 sgjzvxxu5g5kd3p.moolin.ru
 0.0.0.0 sgkb-service.secppmerchge.my
 0.0.0.0 sgluco.shop
@@ -475340,7 +475328,6 @@
 0.0.0.0 srbija.wiki
 0.0.0.0 src-wswhatsapp.cc
 0.0.0.0 src.kitcode.net
-0.0.0.0 src1.minibai.com
 0.0.0.0 srch.atdmt.com
 0.0.0.0 srcontabilidade.pt
 0.0.0.0 srcrastz.eu.cc
@@ -485883,7 +485870,6 @@
 0.0.0.0 tpg-wswhatsapp.cc
 0.0.0.0 tpmedia.online
 0.0.0.0 tpo-yu.xyz
-0.0.0.0 tpp.om-stock.com
 0.0.0.0 tpr.moolin.ru
 0.0.0.0 tps-wlb-uswest.dvgtm.akadns.net
 0.0.0.0 tps.doubleverify.com
@@ -500784,6 +500770,7 @@
 0.0.0.0 win3656.cc
 0.0.0.0 winadiscount.com
 0.0.0.0 winaproduct.com
+0.0.0.0 winbitbrowser.com
 0.0.0.0 wince.dedspac.ru
 0.0.0.0 wincert.us.intellitxt.com
 0.0.0.0 wincleaner.com
@@ -532192,6 +532179,7 @@
 0.0.0.0 yeicotjj.github.io
 0.0.0.0 yejur.e3wr4s.pics
 0.0.0.0 yekhazdcxk.duckdns.org
+0.0.0.0 yektamehr.com
 0.0.0.0 yeld.ulitron.ru
 0.0.0.0 yell.ulitron.ru
 0.0.0.0 yellcom.122.2o7.net
