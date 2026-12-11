@@ -1,7 +1,7 @@
 # Title: APT Watch — Full Domain Blocklist
 # Description: All threat domains — merged internal + external feeds
-# Generated: 2026-12-11 06:34:14
-# Entries: 534183
+# Generated: 2026-12-11 12:35:09
+# Entries: 534188
 # Homepage: https://aptwatch.org
 # Sources: APT Watch + StevenBlack (base) + URLhaus + Phishing.Database + CoinBlockerLists
 #
@@ -133007,7 +133007,6 @@
 0.0.0.0 ball.bortogat.ru
 0.0.0.0 ball2nitehappy.com
 0.0.0.0 balladism.matsuro.ru
-0.0.0.0 balladquartz.com
 0.0.0.0 ballan.dedspac.ru
 0.0.0.0 ballan.virosat.ru
 0.0.0.0 ballantd.com
@@ -148691,7 +148690,6 @@
 0.0.0.0 bless.bortogat.ru
 0.0.0.0 blessadventure.com
 0.0.0.0 blesscommerce.com
-0.0.0.0 blessdayservices.org
 0.0.0.0 blessed-begin-062639.framer.app
 0.0.0.0 blessed-example-373254.framer.app
 0.0.0.0 blessed-play-028281.framer.app
@@ -153361,7 +153359,6 @@
 0.0.0.0 bookazine-software-com.pages.dev
 0.0.0.0 bookbright.nl
 0.0.0.0 bookcentr.ru
-0.0.0.0 bookchins.com
 0.0.0.0 bookcom-54624596.showme.rs
 0.0.0.0 bookdoc.org
 0.0.0.0 booked-lodging.today
@@ -164013,6 +164010,7 @@
 0.0.0.0 c.tr.msn.com
 0.0.0.0 c.trkn.it
 0.0.0.0 c.trolato.ru
+0.0.0.0 c.tvbox2.org
 0.0.0.0 c.tvpixel.com
 0.0.0.0 c.tw.msn.com
 0.0.0.0 c.uarating.com
@@ -168711,6 +168709,7 @@
 0.0.0.0 cat.ulitron.ru
 0.0.0.0 cat.va.us.criteo.com
 0.0.0.0 cat.va1.vip.prod.criteo.com
+0.0.0.0 cat.xiaojiji.nl
 0.0.0.0 cat.xiaoshabi.nl
 0.0.0.0 cata.ero-advertising.com
 0.0.0.0 catab.com.mx
@@ -170350,7 +170349,6 @@
 0.0.0.0 cdn.exelator.com
 0.0.0.0 cdn.ezca.asia
 0.0.0.0 cdn.fastclick.net
-0.0.0.0 cdn.file6.goodid.com
 0.0.0.0 cdn.firstimpression.io
 0.0.0.0 cdn.firstlook.com
 0.0.0.0 cdn.fivecdm.com
@@ -189675,7 +189673,6 @@
 0.0.0.0 coreplesk-cake-7dbf.leacshlenmmdgza.workers.dev
 0.0.0.0 corepost13.com
 0.0.0.0 corepoweryogaco.org
-0.0.0.0 coreprotector.org
 0.0.0.0 corer.dedspac.ru
 0.0.0.0 corer.ulitron.ru
 0.0.0.0 cores.ulitron.ru
@@ -246919,6 +246916,7 @@
 0.0.0.0 file.sharedd-project-document.workers.dev
 0.0.0.0 file.srfreightbd.com
 0.0.0.0 file.timanar.ru
+0.0.0.0 file.uhsea.com
 0.0.0.0 file.ulitron.ru
 0.0.0.0 file.zeahezea.sa.com
 0.0.0.0 file.ziyu.net
@@ -276960,6 +276958,7 @@
 0.0.0.0 haisanbienquynh.online
 0.0.0.0 haithang.vn
 0.0.0.0 haitirapfest.com
+0.0.0.0 haiwnagsapp.com
 0.0.0.0 haixelsupport665121.duckdns.org
 0.0.0.0 haiyangchernical.xyz
 0.0.0.0 haiyya.privrendom.com
@@ -286614,6 +286613,7 @@
 0.0.0.0 home-bt-shop.fourthwall.com
 0.0.0.0 home-bt.in
 0.0.0.0 home-bt1364.weeblysite.com
+0.0.0.0 home-client-stetament.online
 0.0.0.0 home-coinbas-cdn.pages.dev
 0.0.0.0 home-coinbase-cdn-doc-io.webflow.io
 0.0.0.0 home-coinbase-lgn.pages.dev
@@ -289554,6 +289554,7 @@
 0.0.0.0 htcsupport.webhop.me
 0.0.0.0 htd.com.np
 0.0.0.0 htd5.vip
+0.0.0.0 htdentshop.com
 0.0.0.0 htdf-id.xyz
 0.0.0.0 htdjhdetjethbsdhrhgaehrehsge-h288.vercel.app
 0.0.0.0 htdocs-bn2.pages.dev
@@ -309768,6 +309769,7 @@
 0.0.0.0 jawaharchannel.in
 0.0.0.0 jawan.dedspac.ru
 0.0.0.0 jawan.ulitron.ru
+0.0.0.0 jawaratekno.com
 0.0.0.0 jawasunda.my.id
 0.0.0.0 jawatan-kosong-perkhidmatan.com
 0.0.0.0 jawatan-kosong-siti-nor-musthapa.cs-service.biz.id
@@ -327831,6 +327833,7 @@
 0.0.0.0 kurma1997.000webhostapp.com
 0.0.0.0 kurmi.virosat.ru
 0.0.0.0 kurmseli.com
+0.0.0.0 kurocat.net
 0.0.0.0 kurodamama.com
 0.0.0.0 kuroikdespis2.ru
 0.0.0.0 kurolsz.goruli.com
@@ -329442,7 +329445,6 @@
 0.0.0.0 laju.a1-kupon.my.id
 0.0.0.0 lak.ulitron.ru
 0.0.0.0 lakaki1995.temp.swtest.ru
-0.0.0.0 lake-90.com
 0.0.0.0 lake-adjoining-eggnog.glitch.me
 0.0.0.0 lake-district-breaks.com
 0.0.0.0 lake-omega.vercel.app
@@ -334820,6 +334822,7 @@
 0.0.0.0 liccente.wwwaz1-ss27.a2hosted.com
 0.0.0.0 lice.boletuso.ru
 0.0.0.0 license-defense-law-1318334846.cos.eu-frankfurt.myqcloud.com
+0.0.0.0 license-gateway.sbs
 0.0.0.0 licensecheckout.com
 0.0.0.0 licensecheckout.info
 0.0.0.0 licensedweedca.com
@@ -342587,7 +342590,6 @@
 0.0.0.0 londamiachels.tk
 0.0.0.0 london-delight.ga
 0.0.0.0 london-healthcare.com
-0.0.0.0 londonairportstransfer.co.uk
 0.0.0.0 londoncamerahireservices.co.uk
 0.0.0.0 londondanceschool.com
 0.0.0.0 londonfreweb.website.cv
@@ -387598,7 +387600,6 @@
 0.0.0.0 ness.dedspac.ru
 0.0.0.0 ness.ulitron.ru
 0.0.0.0 nessy-stage.dotomi.com
-0.0.0.0 nest-52.com
 0.0.0.0 nest.boletuso.ru
 0.0.0.0 nest.dedspac.ru
 0.0.0.0 nest.ulitron.ru
@@ -401268,6 +401269,7 @@
 0.0.0.0 oily.boletuso.ru
 0.0.0.0 oily.dedspac.ru
 0.0.0.0 oilymedication.cn
+0.0.0.0 oim.doganltd.com.tr
 0.0.0.0 oim.qjk.mybluehost.me
 0.0.0.0 oimg.nbcuni.com
 0.0.0.0 oimos.com.mx
@@ -447883,7 +447885,6 @@
 0.0.0.0 rbx255k.blogspot.tw
 0.0.0.0 rbx4fre.netlify.app
 0.0.0.0 rbx4yoouu.netlify.app
-0.0.0.0 rbxaimbot.com
 0.0.0.0 rbxcdn.vercel.app
 0.0.0.0 rbxdedw.vercel.app
 0.0.0.0 rbxew.blogspot.com
@@ -451932,6 +451933,7 @@
 0.0.0.0 remote-data.urbanairship.com
 0.0.0.0 remote-project-9mapx.cloud.serverless.com
 0.0.0.0 remote-rectifier.pages.dev
+0.0.0.0 remote.apcsolutions.tech
 0.0.0.0 remote.facebook.freeaccheck.com
 0.0.0.0 remote.lectec.com.au
 0.0.0.0 remote.m.secure.mail.pancakefiance.org
@@ -452305,7 +452307,6 @@
 0.0.0.0 rendemance.com
 0.0.0.0 rendementroyal.biz
 0.0.0.0 rendementroyal.pro
-0.0.0.0 render-96.com
 0.0.0.0 render.zyntexa.digital
 0.0.0.0 renderer.apester.com
 0.0.0.0 renderingstudio.com.br
@@ -467575,6 +467576,7 @@
 0.0.0.0 sc.omtrdc.net
 0.0.0.0 sc.pages03.net
 0.0.0.0 sc.smardroid.com
+0.0.0.0 sc.syiml.com
 0.0.0.0 sc.ulitron.ru
 0.0.0.0 sc.vmware.com
 0.0.0.0 sc5.omniture.com
@@ -468419,6 +468421,7 @@
 0.0.0.0 sec.ulitron.ru
 0.0.0.0 sec.umeng.com
 0.0.0.0 sec.wellsfgo.onlineweb.mittalslabglassware.com
+0.0.0.0 sec.xiaojiji.nl
 0.0.0.0 sec.xiaoshabi.nl
 0.0.0.0 secalemos.ru
 0.0.0.0 secao.com
@@ -470387,7 +470390,6 @@
 0.0.0.0 sgh.eea.mytemp.website
 0.0.0.0 sgin12-dhl.mdbgo.io
 0.0.0.0 sgin9-alibaba.mdbgo.io
-0.0.0.0 sgivertise.xyz
 0.0.0.0 sgjzvxxu5g5kd3p.moolin.ru
 0.0.0.0 sgkb-service.secppmerchge.my
 0.0.0.0 sgluco.shop
@@ -475328,6 +475330,7 @@
 0.0.0.0 srbija.wiki
 0.0.0.0 src-wswhatsapp.cc
 0.0.0.0 src.kitcode.net
+0.0.0.0 src1.minibai.com
 0.0.0.0 srch.atdmt.com
 0.0.0.0 srcontabilidade.pt
 0.0.0.0 srcrastz.eu.cc
@@ -478763,7 +478766,6 @@
 0.0.0.0 streamline-local-manage-uid36729041.vercel.app
 0.0.0.0 streamlined-byte.vercel.app
 0.0.0.0 streamlined-exit.vercel.app
-0.0.0.0 streammobs.com
 0.0.0.0 streamnf.com
 0.0.0.0 streamoptcelexa.click
 0.0.0.0 streamseek.net
@@ -482673,6 +482675,7 @@
 0.0.0.0 techspotcom.skimlinks.com
 0.0.0.0 techstats.net
 0.0.0.0 techsupportforum.us.intellitxt.com
+0.0.0.0 techtattva.in
 0.0.0.0 techvibeg.vercel.app
 0.0.0.0 techwald.serv00.net
 0.0.0.0 techworld.live
@@ -485870,6 +485873,7 @@
 0.0.0.0 tpg-wswhatsapp.cc
 0.0.0.0 tpmedia.online
 0.0.0.0 tpo-yu.xyz
+0.0.0.0 tpp.om-stock.com
 0.0.0.0 tpr.moolin.ru
 0.0.0.0 tps-wlb-uswest.dvgtm.akadns.net
 0.0.0.0 tps.doubleverify.com
@@ -497121,6 +497125,7 @@
 0.0.0.0 vortexwealth.pro
 0.0.0.0 voryn-haven.pages.dev
 0.0.0.0 voryou.my.id
+0.0.0.0 vorza.top
 0.0.0.0 voschulprik.digital
 0.0.0.0 vosemart.ru
 0.0.0.0 vosges-enligne.fr
