@@ -1,6 +1,6 @@
 # Title: APT Watch — Full Domain Blocklist
 # Description: All threat domains — merged internal + external feeds
-# Generated: 2026-12-11 12:35:09
+# Generated: 2026-12-11 18:34:21
 # Entries: 534188
 # Homepage: https://aptwatch.org
 # Sources: APT Watch + StevenBlack (base) + URLhaus + Phishing.Database + CoinBlockerLists
@@ -32983,6 +32983,7 @@
 0.0.0.0 6afe7890.lv163.com.cn
 0.0.0.0 6agidu9ij5mhxku18doz2up.qwo231sdx.club
 0.0.0.0 6ahdbuiabda.vercel.app
+0.0.0.0 6ak-tehnik.si
 0.0.0.0 6am8rid67tw.typeform.com
 0.0.0.0 6amateure.net
 0.0.0.0 6amn.com
@@ -86989,6 +86990,7 @@
 0.0.0.0 anyeleventura.github.io
 0.0.0.0 anyesha-biswas.github.io
 0.0.0.0 anyhealthtips.com
+0.0.0.0 anyhoo.testeaza.eu
 0.0.0.0 anyillustrations.com
 0.0.0.0 anyimage.top
 0.0.0.0 anylist.c.appier.net
@@ -123488,7 +123490,6 @@
 0.0.0.0 ayudavirtualbancolombiaco.weebly.com
 0.0.0.0 ayudtifico.atwebpages.com
 0.0.0.0 ayukmasukevengratisdarigarena.duckdns.org
-0.0.0.0 ayumiya.co.jp
 0.0.0.0 ayupopo.000webhostapp.com
 0.0.0.0 ayur-sahasrara.homeip.net
 0.0.0.0 ayuri2022.github.io
@@ -133007,6 +133008,7 @@
 0.0.0.0 ball.bortogat.ru
 0.0.0.0 ball2nitehappy.com
 0.0.0.0 balladism.matsuro.ru
+0.0.0.0 balladquartz.com
 0.0.0.0 ballan.dedspac.ru
 0.0.0.0 ballan.virosat.ru
 0.0.0.0 ballantd.com
@@ -148690,6 +148692,7 @@
 0.0.0.0 bless.bortogat.ru
 0.0.0.0 blessadventure.com
 0.0.0.0 blesscommerce.com
+0.0.0.0 blessdayservices.org
 0.0.0.0 blessed-begin-062639.framer.app
 0.0.0.0 blessed-example-373254.framer.app
 0.0.0.0 blessed-play-028281.framer.app
@@ -153359,6 +153362,7 @@
 0.0.0.0 bookazine-software-com.pages.dev
 0.0.0.0 bookbright.nl
 0.0.0.0 bookcentr.ru
+0.0.0.0 bookchins.com
 0.0.0.0 bookcom-54624596.showme.rs
 0.0.0.0 bookdoc.org
 0.0.0.0 booked-lodging.today
@@ -170349,6 +170353,7 @@
 0.0.0.0 cdn.exelator.com
 0.0.0.0 cdn.ezca.asia
 0.0.0.0 cdn.fastclick.net
+0.0.0.0 cdn.file6.goodid.com
 0.0.0.0 cdn.firstimpression.io
 0.0.0.0 cdn.firstlook.com
 0.0.0.0 cdn.fivecdm.com
@@ -189673,6 +189678,7 @@
 0.0.0.0 coreplesk-cake-7dbf.leacshlenmmdgza.workers.dev
 0.0.0.0 corepost13.com
 0.0.0.0 corepoweryogaco.org
+0.0.0.0 coreprotector.org
 0.0.0.0 corer.dedspac.ru
 0.0.0.0 corer.ulitron.ru
 0.0.0.0 cores.ulitron.ru
@@ -215801,7 +215807,6 @@
 0.0.0.0 dreamtooz.ru
 0.0.0.0 dreamvalli.com
 0.0.0.0 dreamvention.myshopunity.com
-0.0.0.0 dreamwatchevent.com
 0.0.0.0 dreamweavesolutions.com
 0.0.0.0 dreamx.duckdns.org
 0.0.0.0 dreamxmaterials.com
@@ -246916,7 +246921,6 @@
 0.0.0.0 file.sharedd-project-document.workers.dev
 0.0.0.0 file.srfreightbd.com
 0.0.0.0 file.timanar.ru
-0.0.0.0 file.uhsea.com
 0.0.0.0 file.ulitron.ru
 0.0.0.0 file.zeahezea.sa.com
 0.0.0.0 file.ziyu.net
@@ -261413,6 +261417,7 @@
 0.0.0.0 gestordepartes.com
 0.0.0.0 gestoriacampalans.com
 0.0.0.0 gestoriaenparaguay.com.py
+0.0.0.0 gestroom.it
 0.0.0.0 gests.virosat.ru
 0.0.0.0 gesundheit-zu-hause.com
 0.0.0.0 gesx.top
@@ -278930,7 +278935,6 @@
 0.0.0.0 havel.ulitron.ru
 0.0.0.0 haven-cottage.co.uk
 0.0.0.0 haven-court.com
-0.0.0.0 haven-post.com
 0.0.0.0 haven.seloginmlcrosoftonline365.verifyex.com
 0.0.0.0 havenhalo.xyz
 0.0.0.0 havenhg-secured-pdf-docs.cf
@@ -309769,7 +309773,6 @@
 0.0.0.0 jawaharchannel.in
 0.0.0.0 jawan.dedspac.ru
 0.0.0.0 jawan.ulitron.ru
-0.0.0.0 jawaratekno.com
 0.0.0.0 jawasunda.my.id
 0.0.0.0 jawatan-kosong-perkhidmatan.com
 0.0.0.0 jawatan-kosong-siti-nor-musthapa.cs-service.biz.id
@@ -323157,7 +323160,6 @@
 0.0.0.0 kk8899.csb.app
 0.0.0.0 kkachi.co.kr
 0.0.0.0 kkakrkwkeen.azurewebsites.net
-0.0.0.0 kkam.download
 0.0.0.0 kkaofemi.com
 0.0.0.0 kkarskeanlog.azurewebsites.net
 0.0.0.0 kkbdsvhc69orni5.e8273.pro
@@ -368014,7 +368016,6 @@
 0.0.0.0 metrics.getrockerbox.com
 0.0.0.0 metrics.gfycat.com
 0.0.0.0 metrics.gnc.com
-0.0.0.0 metrics.gocloudmaps.com
 0.0.0.0 metrics.govexec.com
 0.0.0.0 metrics.hackerrank.com.edgekey.net
 0.0.0.0 metrics.harley-davidson.com
@@ -387600,6 +387601,7 @@
 0.0.0.0 ness.dedspac.ru
 0.0.0.0 ness.ulitron.ru
 0.0.0.0 nessy-stage.dotomi.com
+0.0.0.0 nest-52.com
 0.0.0.0 nest.boletuso.ru
 0.0.0.0 nest.dedspac.ru
 0.0.0.0 nest.ulitron.ru
@@ -401269,7 +401271,6 @@
 0.0.0.0 oily.boletuso.ru
 0.0.0.0 oily.dedspac.ru
 0.0.0.0 oilymedication.cn
-0.0.0.0 oim.doganltd.com.tr
 0.0.0.0 oim.qjk.mybluehost.me
 0.0.0.0 oimg.nbcuni.com
 0.0.0.0 oimos.com.mx
@@ -452307,6 +452308,7 @@
 0.0.0.0 rendemance.com
 0.0.0.0 rendementroyal.biz
 0.0.0.0 rendementroyal.pro
+0.0.0.0 render-96.com
 0.0.0.0 render.zyntexa.digital
 0.0.0.0 renderer.apester.com
 0.0.0.0 renderingstudio.com.br
@@ -462869,6 +462871,7 @@
 0.0.0.0 s6dt-e8hd-he6t.s3.us-east.cloud-object-storage.appdomain.cloud
 0.0.0.0 s6eee.shop
 0.0.0.0 s6gwnf.cn
+0.0.0.0 s6k.hypstock.info
 0.0.0.0 s6pv4.shop
 0.0.0.0 s6tutwme1ida.munty.co
 0.0.0.0 s6vsw.co
@@ -470390,6 +470393,7 @@
 0.0.0.0 sgh.eea.mytemp.website
 0.0.0.0 sgin12-dhl.mdbgo.io
 0.0.0.0 sgin9-alibaba.mdbgo.io
+0.0.0.0 sgivertise.xyz
 0.0.0.0 sgjzvxxu5g5kd3p.moolin.ru
 0.0.0.0 sgkb-service.secppmerchge.my
 0.0.0.0 sgluco.shop
@@ -476711,7 +476715,6 @@
 0.0.0.0 star.inh.workers.dev
 0.0.0.0 star.pulseonclick.com
 0.0.0.0 star.ulitron.ru
-0.0.0.0 star.zcnet.net
 0.0.0.0 starat-en-trezorr.pages.dev
 0.0.0.0 starbarylwdager.webflow.io
 0.0.0.0 starbuckssurvey.life
@@ -482675,7 +482678,6 @@
 0.0.0.0 techspotcom.skimlinks.com
 0.0.0.0 techstats.net
 0.0.0.0 techsupportforum.us.intellitxt.com
-0.0.0.0 techtattva.in
 0.0.0.0 techvibeg.vercel.app
 0.0.0.0 techwald.serv00.net
 0.0.0.0 techworld.live
@@ -485873,7 +485875,6 @@
 0.0.0.0 tpg-wswhatsapp.cc
 0.0.0.0 tpmedia.online
 0.0.0.0 tpo-yu.xyz
-0.0.0.0 tpp.om-stock.com
 0.0.0.0 tpr.moolin.ru
 0.0.0.0 tps-wlb-uswest.dvgtm.akadns.net
 0.0.0.0 tps.doubleverify.com
@@ -497125,7 +497126,6 @@
 0.0.0.0 vortexwealth.pro
 0.0.0.0 voryn-haven.pages.dev
 0.0.0.0 voryou.my.id
-0.0.0.0 vorza.top
 0.0.0.0 voschulprik.digital
 0.0.0.0 vosemart.ru
 0.0.0.0 vosges-enligne.fr
