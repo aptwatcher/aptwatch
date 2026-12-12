@@ -1,7 +1,7 @@
 # Title: APT Watch — Full Domain Blocklist
 # Description: All threat domains — merged internal + external feeds
-# Generated: 2026-12-12 12:34:48
-# Entries: 534178
+# Generated: 2026-12-12 18:34:24
+# Entries: 534175
 # Homepage: https://aptwatch.org
 # Sources: APT Watch + StevenBlack (base) + URLhaus + Phishing.Database + CoinBlockerLists
 #
@@ -40936,6 +40936,7 @@
 0.0.0.0 a.arianos.ru
 0.0.0.0 a.arkantos1482.workers.dev
 0.0.0.0 a.artisola.ru
+0.0.0.0 a.asdwq8.top
 0.0.0.0 a.auth-ns.arundelschool.net
 0.0.0.0 a.auth-ns.bortogat.ru
 0.0.0.0 a.autoexpress.co.uk
@@ -214824,7 +214825,6 @@
 0.0.0.0 down.irntoken-zf.biz
 0.0.0.0 down.metamask-us.cc
 0.0.0.0 down.pcclear.com
-0.0.0.0 down.qqfarmer.com.cn
 0.0.0.0 down.rmsitexzweb.cc
 0.0.0.0 down.sqlnetcat.com
 0.0.0.0 down.t0kanpoaket.biz
@@ -235278,6 +235278,7 @@
 0.0.0.0 fa628281.hotdzk.shop
 0.0.0.0 fa68d244.designqueen.cn
 0.0.0.0 fa6e66e6-09d8-4885-928c-080c579cea89.id.repl.co
+0.0.0.0 fa736.xyz
 0.0.0.0 fa748eeacd4982d1.ngrok.app
 0.0.0.0 fa74bdac.gytyn.com.cn
 0.0.0.0 fa74db0d29.nxcli.io
@@ -235417,7 +235418,6 @@
 0.0.0.0 fabien.dumont.hangar2lheli.com
 0.0.0.0 fabilousonline.com
 0.0.0.0 fablabaltominho.pt
-0.0.0.0 fable-shine.com
 0.0.0.0 fable.dedspac.ru
 0.0.0.0 fableticsusnew.top
 0.0.0.0 faboat.in
@@ -239509,7 +239509,6 @@
 0.0.0.0 falseclaimbrandbuilder.vercel.app
 0.0.0.0 falseclaimsocialforge.vercel.app
 0.0.0.0 falsepositive.ru
-0.0.0.0 falsetry.com
 0.0.0.0 falstaff.oewabox.at
 0.0.0.0 faltorexai-bot.com
 0.0.0.0 faltorexai-pro.pages.dev
@@ -246916,7 +246915,6 @@
 0.0.0.0 file.sharedd-project-document.workers.dev
 0.0.0.0 file.srfreightbd.com
 0.0.0.0 file.timanar.ru
-0.0.0.0 file.uhsea.com
 0.0.0.0 file.ulitron.ru
 0.0.0.0 file.zeahezea.sa.com
 0.0.0.0 file.ziyu.net
@@ -261641,7 +261639,6 @@
 0.0.0.0 get-your-file.tiewbrothers.repl.co
 0.0.0.0 get-your-free-badge0.vercel.app
 0.0.0.0 get-your-free-verified-badge-nine.vercel.app
-0.0.0.0 get.activiated.win
 0.0.0.0 get.adolf.tv
 0.0.0.0 get.amaniwa.ru
 0.0.0.0 get.aquariuso.ru
@@ -284195,7 +284192,6 @@
 0.0.0.0 highnmightytv.com
 0.0.0.0 highnoongear.com
 0.0.0.0 highobject.top
-0.0.0.0 highon.top
 0.0.0.0 highparkcrafts.com
 0.0.0.0 highpointsmile.com
 0.0.0.0 highpro1.com
@@ -284825,6 +284821,7 @@
 0.0.0.0 hitslink.com
 0.0.0.0 hitslog.com
 0.0.0.0 hitsmartmarketing.com
+0.0.0.0 hitstation.nl
 0.0.0.0 hitstatus.com
 0.0.0.0 hittail.com
 0.0.0.0 hittbtc.net
@@ -289551,7 +289548,6 @@
 0.0.0.0 htcsupport.webhop.me
 0.0.0.0 htd.com.np
 0.0.0.0 htd5.vip
-0.0.0.0 htdentshop.com
 0.0.0.0 htdf-id.xyz
 0.0.0.0 htdjhdetjethbsdhrhgaehrehsge-h288.vercel.app
 0.0.0.0 htdocs-bn2.pages.dev
@@ -300590,6 +300586,7 @@
 0.0.0.0 innova-tech.com.mx
 0.0.0.0 innovaespublicidad.com
 0.0.0.0 innovamosbanrural.0hi.me
+0.0.0.0 innovantksa.com
 0.0.0.0 innovaperutourscom.ipage.com
 0.0.0.0 innovaprogress.pro
 0.0.0.0 innovatemanhattan.org
@@ -323152,6 +323149,7 @@
 0.0.0.0 kk8899.csb.app
 0.0.0.0 kkachi.co.kr
 0.0.0.0 kkakrkwkeen.azurewebsites.net
+0.0.0.0 kkam.download
 0.0.0.0 kkaofemi.com
 0.0.0.0 kkarskeanlog.azurewebsites.net
 0.0.0.0 kkbdsvhc69orni5.e8273.pro
@@ -344935,6 +344933,7 @@
 0.0.0.0 lumen-field.pages.dev
 0.0.0.0 lumen-haven-diz.pages.dev
 0.0.0.0 lumen-hollow.pages.dev
+0.0.0.0 lumen-ivory.com
 0.0.0.0 lumen-loop.pages.dev
 0.0.0.0 lumen25.com
 0.0.0.0 lumenix-plus.com
@@ -376509,7 +376508,6 @@
 0.0.0.0 mothermoonfathersun.org
 0.0.0.0 motherofpearlproductions.com
 0.0.0.0 mothersoftware.in
-0.0.0.0 mothertouch.ac.zw
 0.0.0.0 mothertouchgroup.org
 0.0.0.0 mothopogamelodge.co.za
 0.0.0.0 mothrash.vercel.app
@@ -384160,7 +384158,6 @@
 0.0.0.0 n.systemlog.me
 0.0.0.0 n.targetctracker.com
 0.0.0.0 n.timerto.ru
-0.0.0.0 n.vs108.com
 0.0.0.0 n.yj.fr
 0.0.0.0 n.z7mard.yhfnxn4yif.yyg.44f4bm8jj.tjgs.a7fwx4s.y4sk4f.fs.2ejmf.jjxp.scyrz6q.3k4y.cn2gbzw.epjnheai6.ndsye.6b8scztpm.rbfkhx.de.w.2qkwnw.hmtr.5ntsprmyy.awejw.jphz.iyxw3qjcn.ens3c.pay.paypalcancel.cc
 0.0.0.0 n01d05.cumulus-cloud.com
@@ -401263,6 +401260,7 @@
 0.0.0.0 oily.boletuso.ru
 0.0.0.0 oily.dedspac.ru
 0.0.0.0 oilymedication.cn
+0.0.0.0 oim.doganltd.com.tr
 0.0.0.0 oim.qjk.mybluehost.me
 0.0.0.0 oimg.nbcuni.com
 0.0.0.0 oimos.com.mx
@@ -412972,7 +412970,6 @@
 0.0.0.0 paradize.zzz.com.ua
 0.0.0.0 paradnapozicka.click
 0.0.0.0 parado.pl
-0.0.0.0 paradoxclient.xyz
 0.0.0.0 paradoxmerch.com
 0.0.0.0 paradoxravine.com
 0.0.0.0 paradymeproductions.com
@@ -452296,7 +452293,6 @@
 0.0.0.0 rendemance.com
 0.0.0.0 rendementroyal.biz
 0.0.0.0 rendementroyal.pro
-0.0.0.0 render-96.com
 0.0.0.0 render.zyntexa.digital
 0.0.0.0 renderer.apester.com
 0.0.0.0 renderingstudio.com.br
@@ -477299,6 +477295,7 @@
 0.0.0.0 static.ifa.empflixlive.com
 0.0.0.0 static.ifa.slutloadlive.com
 0.0.0.0 static.ifa.yobtcams.com
+0.0.0.0 static.ilclock.com
 0.0.0.0 static.innovid.com
 0.0.0.0 static.intentarget.com
 0.0.0.0 static.inviziads.com
@@ -478757,6 +478754,7 @@
 0.0.0.0 streamline-local-manage-uid36729041.vercel.app
 0.0.0.0 streamlined-byte.vercel.app
 0.0.0.0 streamlined-exit.vercel.app
+0.0.0.0 streammobs.com
 0.0.0.0 streamnf.com
 0.0.0.0 streamoptcelexa.click
 0.0.0.0 streamseek.net
@@ -480385,7 +480383,6 @@
 0.0.0.0 swiftfusion.tech
 0.0.0.0 swiftnodeaccessrefix.pages.dev
 0.0.0.0 swiftnoderessolves.pages.dev
-0.0.0.0 swiftonyx16.com
 0.0.0.0 swiftpathav.vercel.app
 0.0.0.0 swiftpay0.github.io
 0.0.0.0 swiftrendmere.cyou
@@ -486793,6 +486790,7 @@
 0.0.0.0 tragically.bibliota.ru
 0.0.0.0 trah.ulitron.ru
 0.0.0.0 traiesdonn.store
+0.0.0.0 trail-99.com
 0.0.0.0 trail.dedspac.ru
 0.0.0.0 trailblazers.122.2o7.net
 0.0.0.0 trailcrownllc.com
@@ -489355,7 +489353,6 @@
 0.0.0.0 tunic.virosat.ru
 0.0.0.0 tunk.ulitron.ru
 0.0.0.0 tunnel-gateway.cfd
-0.0.0.0 tunnel-release.lol
 0.0.0.0 tunnel.heato.ru
 0.0.0.0 tunny-violet-4mnz.squarespace.com
 0.0.0.0 tunny.dedspac.ru
@@ -493973,7 +493970,6 @@
 0.0.0.0 valoral-activan.shop
 0.0.0.0 valorandes-platform.com
 0.0.0.0 valorantcc.com
-0.0.0.0 valorantix.xyz
 0.0.0.0 valoranza-spain.top
 0.0.0.0 valore-profito-futuro.sbs
 0.0.0.0 valoreneinvest.pro
@@ -508364,7 +508360,6 @@
 0.0.0.0 www.craybze.pl
 0.0.0.0 www.crazypopups.com
 0.0.0.0 www.crazyprotocol.com
-0.0.0.0 www.crazywickedaddiction.com
 0.0.0.0 www.crazywinnings.com
 0.0.0.0 www.crca.pl
 0.0.0.0 www.crdwhb.cannavita.pl
@@ -512632,6 +512627,7 @@
 0.0.0.0 www.gesedol.top
 0.0.0.0 www.gestion-colocanza.shop
 0.0.0.0 www.gestioncolocanza.click
+0.0.0.0 www.gestroom.it
 0.0.0.0 www.get-avast.com
 0.0.0.0 www.get-derila.com
 0.0.0.0 www.get-express-vpn.com
@@ -515830,6 +515826,7 @@
 0.0.0.0 www.lightbulldozer.com
 0.0.0.0 www.lightcloud.pl
 0.0.0.0 www.lightcontest.com
+0.0.0.0 www.lightcord.one
 0.0.0.0 www.lightinwave.com
 0.0.0.0 www.lightsinwave.com
 0.0.0.0 www.lightstylist.com
