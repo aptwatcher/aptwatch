@@ -1,7 +1,7 @@
 # Title: APT Watch — Full Domain Blocklist
 # Description: All threat domains — merged internal + external feeds
-# Generated: 2026-12-12 06:34:40
-# Entries: 534170
+# Generated: 2026-12-12 12:34:48
+# Entries: 534178
 # Homepage: https://aptwatch.org
 # Sources: APT Watch + StevenBlack (base) + URLhaus + Phishing.Database + CoinBlockerLists
 #
@@ -156330,6 +156330,7 @@
 0.0.0.0 breeze-worker-dark-ca9c.c1-oudost-orage.workers.dev
 0.0.0.0 breeze.virosat.ru
 0.0.0.0 breezeartcreatives.com
+0.0.0.0 breezeclient.org
 0.0.0.0 breezeline-100662.weeblysite.com
 0.0.0.0 breezeline-103237.weeblysite.com
 0.0.0.0 breezenvironmental.com
@@ -156936,6 +156937,7 @@
 0.0.0.0 bright-toffee-67trea.netlify.app
 0.0.0.0 bright-waves.com
 0.0.0.0 bright-zuccutto-ca3d41.netlify.app
+0.0.0.0 bright.moonlightcodex.us
 0.0.0.0 brightangelsschool.com
 0.0.0.0 brightbluebeetle.com
 0.0.0.0 brightbondiferage.com
@@ -211519,7 +211521,6 @@
 0.0.0.0 dl.securefiledrives.com
 0.0.0.0 dl.sj.ijinshan.com
 0.0.0.0 dl.skyled.it
-0.0.0.0 dl.systemflowtech.net
 0.0.0.0 dl.t39uvk5.top
 0.0.0.0 dl.tevipshoo.shop
 0.0.0.0 dl1d2m8ri9v3j.cloudfront.net
@@ -214867,7 +214868,6 @@
 0.0.0.0 download-metamask.app
 0.0.0.0 download-metamask.im
 0.0.0.0 download-mm.com
-0.0.0.0 download-online.top
 0.0.0.0 download-resourses.info
 0.0.0.0 download-shares.com
 0.0.0.0 download-signed-documents-and-contracts-git-main-growthomar.vercel.app
@@ -217994,6 +217994,7 @@
 0.0.0.0 dw.hustorla.ru
 0.0.0.0 dw.kim.cardiopedbrasil.com.br
 0.0.0.0 dw.lp.eu.mobilehub4u.com
+0.0.0.0 dw7ibk87023bonus.top
 0.0.0.0 dw9120.live
 0.0.0.0 dwaai.com
 0.0.0.0 dwaju3.gasthof-schoenblick.eu
@@ -276955,6 +276956,7 @@
 0.0.0.0 haisanbienquynh.online
 0.0.0.0 haithang.vn
 0.0.0.0 haitirapfest.com
+0.0.0.0 haiwnagsapp.com
 0.0.0.0 haixelsupport665121.duckdns.org
 0.0.0.0 haiyangchernical.xyz
 0.0.0.0 haiyya.privrendom.com
@@ -284193,6 +284195,7 @@
 0.0.0.0 highnmightytv.com
 0.0.0.0 highnoongear.com
 0.0.0.0 highobject.top
+0.0.0.0 highon.top
 0.0.0.0 highparkcrafts.com
 0.0.0.0 highpointsmile.com
 0.0.0.0 highpro1.com
@@ -284822,7 +284825,6 @@
 0.0.0.0 hitslink.com
 0.0.0.0 hitslog.com
 0.0.0.0 hitsmartmarketing.com
-0.0.0.0 hitstation.nl
 0.0.0.0 hitstatus.com
 0.0.0.0 hittail.com
 0.0.0.0 hittbtc.net
@@ -291125,6 +291127,7 @@
 0.0.0.0 huzucoxloqlvgixu-dot-millinium.ey.r.appspot.com
 0.0.0.0 huzurdansi.com
 0.0.0.0 huzurparkanaokulu.com
+0.0.0.0 huzz-client.com
 0.0.0.0 huzza.dedspac.ru
 0.0.0.0 hv.adingo.jp
 0.0.0.0 hv3.webstat.com
@@ -322901,7 +322904,6 @@
 0.0.0.0 kitty.dedspac.ru
 0.0.0.0 kitty.ulitron.ru
 0.0.0.0 kittycatking.com
-0.0.0.0 kittycraftplugins.net
 0.0.0.0 kittygfs.cc
 0.0.0.0 kittyhawkpier.com
 0.0.0.0 kittyland.to
@@ -323150,7 +323152,6 @@
 0.0.0.0 kk8899.csb.app
 0.0.0.0 kkachi.co.kr
 0.0.0.0 kkakrkwkeen.azurewebsites.net
-0.0.0.0 kkam.download
 0.0.0.0 kkaofemi.com
 0.0.0.0 kkarskeanlog.azurewebsites.net
 0.0.0.0 kkbdsvhc69orni5.e8273.pro
@@ -344934,7 +344935,6 @@
 0.0.0.0 lumen-field.pages.dev
 0.0.0.0 lumen-haven-diz.pages.dev
 0.0.0.0 lumen-hollow.pages.dev
-0.0.0.0 lumen-ivory.com
 0.0.0.0 lumen-loop.pages.dev
 0.0.0.0 lumen25.com
 0.0.0.0 lumenix-plus.com
@@ -376509,6 +376509,7 @@
 0.0.0.0 mothermoonfathersun.org
 0.0.0.0 motherofpearlproductions.com
 0.0.0.0 mothersoftware.in
+0.0.0.0 mothertouch.ac.zw
 0.0.0.0 mothertouchgroup.org
 0.0.0.0 mothopogamelodge.co.za
 0.0.0.0 mothrash.vercel.app
@@ -377545,7 +377546,6 @@
 0.0.0.0 mse.com.pk
 0.0.0.0 msealinomae.ordnfhiumnsetelivhorthu.link
 0.0.0.0 msec.dedspac.ru
-0.0.0.0 msedge.vg
 0.0.0.0 msend.microad.jp
 0.0.0.0 msenterprisesignonline.com
 0.0.0.0 msenterpriseverifysecure.glitch.me
@@ -395550,6 +395550,7 @@
 0.0.0.0 nov.bortogat.ru
 0.0.0.0 nov.dedspac.ru
 0.0.0.0 nova-75.com
+0.0.0.0 nova-client.com
 0.0.0.0 nova-itacard.azurewebsites.net
 0.0.0.0 nova-office.pl
 0.0.0.0 nova-purrfect-cork.glitch.me
@@ -412971,6 +412972,7 @@
 0.0.0.0 paradize.zzz.com.ua
 0.0.0.0 paradnapozicka.click
 0.0.0.0 parado.pl
+0.0.0.0 paradoxclient.xyz
 0.0.0.0 paradoxmerch.com
 0.0.0.0 paradoxravine.com
 0.0.0.0 paradymeproductions.com
@@ -429004,6 +429006,7 @@
 0.0.0.0 press-register-here.pages.dev
 0.0.0.0 press-retail.me
 0.0.0.0 press.youth4work.com
+0.0.0.0 press98.com
 0.0.0.0 presscuttingservice.com
 0.0.0.0 presse.leboncoincorporate.com
 0.0.0.0 pressealgerei.fr
@@ -432821,7 +432824,6 @@
 0.0.0.0 pruintco.com
 0.0.0.0 prujkzcwil.duckdns.org
 0.0.0.0 prukia.000webhostapp.com
-0.0.0.0 prukr.store
 0.0.0.0 prumo-quinhenca.com
 0.0.0.0 prumoproventeira-ai.com
 0.0.0.0 prun-meta.pages.dev
@@ -467486,6 +467488,7 @@
 0.0.0.0 sblglobaltech.com
 0.0.0.0 sbloccareprepagataevolution.com
 0.0.0.0 sblocco-webb.com
+0.0.0.0 sblock.top
 0.0.0.0 sbloffers.replit.app
 0.0.0.0 sbluewins.byethost18.com
 0.0.0.0 sbm.wyv.mybluehost.me
@@ -472355,6 +472358,7 @@
 0.0.0.0 skyauction.122.2o7.net
 0.0.0.0 skybarrow-system.com
 0.0.0.0 skybarrowfundvia-app.com
+0.0.0.0 skyblock-addons.com
 0.0.0.0 skyblock-addons.org
 0.0.0.0 skyblocker.me
 0.0.0.0 skyblocker.st
@@ -474144,6 +474148,7 @@
 0.0.0.0 sooty.dedspac.ru
 0.0.0.0 sooty.virosat.ru
 0.0.0.0 sooubh.github.io
+0.0.0.0 sooyun-hongkong.com.cn
 0.0.0.0 soozidann.wixstudio.com
 0.0.0.0 soozidann.wixstudio.io
 0.0.0.0 sop.boletuso.ru
@@ -477294,7 +477299,6 @@
 0.0.0.0 static.ifa.empflixlive.com
 0.0.0.0 static.ifa.slutloadlive.com
 0.0.0.0 static.ifa.yobtcams.com
-0.0.0.0 static.ilclock.com
 0.0.0.0 static.innovid.com
 0.0.0.0 static.intentarget.com
 0.0.0.0 static.inviziads.com
@@ -478179,6 +478183,7 @@
 0.0.0.0 stirring-pastelito-8a47d7.netlify.app
 0.0.0.0 stirring-rough-anatosaurus.glitch.me
 0.0.0.0 stirs.dedspac.ru
+0.0.0.0 stitch15.com
 0.0.0.0 stitchcarton.2ix.ch
 0.0.0.0 stitchvibe.org
 0.0.0.0 stite-namepage-ntd17897.pages.dev
@@ -478752,7 +478757,6 @@
 0.0.0.0 streamline-local-manage-uid36729041.vercel.app
 0.0.0.0 streamlined-byte.vercel.app
 0.0.0.0 streamlined-exit.vercel.app
-0.0.0.0 streammobs.com
 0.0.0.0 streamnf.com
 0.0.0.0 streamoptcelexa.click
 0.0.0.0 streamseek.net
@@ -480378,6 +480382,7 @@
 0.0.0.0 swiftearn.click
 0.0.0.0 swiftedgefinvexor-system.com
 0.0.0.0 swiftfieldxc.vercel.app
+0.0.0.0 swiftfusion.tech
 0.0.0.0 swiftnodeaccessrefix.pages.dev
 0.0.0.0 swiftnoderessolves.pages.dev
 0.0.0.0 swiftonyx16.com
@@ -486788,7 +486793,6 @@
 0.0.0.0 tragically.bibliota.ru
 0.0.0.0 trah.ulitron.ru
 0.0.0.0 traiesdonn.store
-0.0.0.0 trail-99.com
 0.0.0.0 trail.dedspac.ru
 0.0.0.0 trailblazers.122.2o7.net
 0.0.0.0 trailcrownllc.com
@@ -489351,6 +489355,7 @@
 0.0.0.0 tunic.virosat.ru
 0.0.0.0 tunk.ulitron.ru
 0.0.0.0 tunnel-gateway.cfd
+0.0.0.0 tunnel-release.lol
 0.0.0.0 tunnel.heato.ru
 0.0.0.0 tunny-violet-4mnz.squarespace.com
 0.0.0.0 tunny.dedspac.ru
@@ -489652,6 +489657,7 @@
 0.0.0.0 twrbx.xyz
 0.0.0.0 twskype.com
 0.0.0.0 twttr.com
+0.0.0.0 twu-hwt.org
 0.0.0.0 twx.ulitron.ru
 0.0.0.0 twxhwpuzyc.myfunnelish.com
 0.0.0.0 twyn.com
@@ -493967,6 +493973,7 @@
 0.0.0.0 valoral-activan.shop
 0.0.0.0 valorandes-platform.com
 0.0.0.0 valorantcc.com
+0.0.0.0 valorantix.xyz
 0.0.0.0 valoranza-spain.top
 0.0.0.0 valore-profito-futuro.sbs
 0.0.0.0 valoreneinvest.pro
@@ -500601,6 +500608,7 @@
 0.0.0.0 wiecejnizflirt.com
 0.0.0.0 wiedzatopasja.pl
 0.0.0.0 wiek-sprawdz-teraz.base44.app
+0.0.0.0 wielixclient.net
 0.0.0.0 wielkanagroda.com
 0.0.0.0 wielkaniespodzianka.pl
 0.0.0.0 wieloczynnikowy-a6ab6d.webflow.io
@@ -523733,6 +523741,7 @@
 0.0.0.0 www.sillagevalsonde.net
 0.0.0.0 www.silnainvestmin.digital
 0.0.0.0 www.silny-fondex.online
+0.0.0.0 www.silver-hubdachwohnwagen.de
 0.0.0.0 www.silveragesoftware.com
 0.0.0.0 www.silverboxcreativestudio.com
 0.0.0.0 www.silverbrook.cyou
@@ -531019,7 +531028,6 @@
 0.0.0.0 xads.codon.vn
 0.0.0.0 xads.joboko.com
 0.0.0.0 xads.zedo.com
-0.0.0.0 xaerosminimap.com
 0.0.0.0 xakep.fun
 0.0.0.0 xakep.site
 0.0.0.0 xakep.website
