@@ -1,7 +1,7 @@
 # Title: APT Watch — Full Domain Blocklist
 # Description: All threat domains — merged internal + external feeds
-# Generated: 2026-12-12 00:34:16
-# Entries: 534171
+# Generated: 2026-12-12 06:05:16
+# Entries: 534170
 # Homepage: https://aptwatch.org
 # Sources: APT Watch + StevenBlack (base) + URLhaus + Phishing.Database + CoinBlockerLists
 #
@@ -153358,6 +153358,7 @@
 0.0.0.0 bookazine-software-com.pages.dev
 0.0.0.0 bookbright.nl
 0.0.0.0 bookcentr.ru
+0.0.0.0 bookchins.com
 0.0.0.0 bookcom-54624596.showme.rs
 0.0.0.0 bookdoc.org
 0.0.0.0 booked-lodging.today
@@ -276954,7 +276955,6 @@
 0.0.0.0 haisanbienquynh.online
 0.0.0.0 haithang.vn
 0.0.0.0 haitirapfest.com
-0.0.0.0 haiwnagsapp.com
 0.0.0.0 haixelsupport665121.duckdns.org
 0.0.0.0 haiyangchernical.xyz
 0.0.0.0 haiyya.privrendom.com
@@ -323150,6 +323150,7 @@
 0.0.0.0 kk8899.csb.app
 0.0.0.0 kkachi.co.kr
 0.0.0.0 kkakrkwkeen.azurewebsites.net
+0.0.0.0 kkam.download
 0.0.0.0 kkaofemi.com
 0.0.0.0 kkarskeanlog.azurewebsites.net
 0.0.0.0 kkbdsvhc69orni5.e8273.pro
@@ -377544,6 +377545,7 @@
 0.0.0.0 mse.com.pk
 0.0.0.0 msealinomae.ordnfhiumnsetelivhorthu.link
 0.0.0.0 msec.dedspac.ru
+0.0.0.0 msedge.vg
 0.0.0.0 msend.microad.jp
 0.0.0.0 msenterprisesignonline.com
 0.0.0.0 msenterpriseverifysecure.glitch.me
@@ -392773,6 +392775,7 @@
 0.0.0.0 nimbopio.com
 0.0.0.0 nimbopio.thyasd.com
 0.0.0.0 nimbovalimatria.com
+0.0.0.0 nimbus-loft.com
 0.0.0.0 nimbuschoicek.store
 0.0.0.0 nimbusnimbus.top
 0.0.0.0 nimbusrendics.digital
@@ -407984,7 +407987,6 @@
 0.0.0.0 osrzmefjyr.pqnsatfas.net
 0.0.0.0 oss-content.securestudies.com
 0.0.0.0 oss.sanwe.workers.dev
-0.0.0.0 oss.sky678.cc
 0.0.0.0 ossadiva.com
 0.0.0.0 ossamazaidi.github.io
 0.0.0.0 ossavelle.vip
@@ -420436,6 +420438,7 @@
 0.0.0.0 picturesque-maroon-conkerberry.glitch.me
 0.0.0.0 picturesque-tartan-whippet.glitch.me
 0.0.0.0 picturetrus.duckdns.org
+0.0.0.0 pictureurl.com
 0.0.0.0 picturez.vercel.app
 0.0.0.0 picue.net
 0.0.0.0 picugolos.tk
@@ -462815,6 +462818,7 @@
 0.0.0.0 s5.qb6agda.cursorltd.com
 0.0.0.0 s5.servicedyalobd.com
 0.0.0.0 s504497.blogspot.com
+0.0.0.0 s53.eu
 0.0.0.0 s54rew.pages.dev
 0.0.0.0 s57.elitoras.ru
 0.0.0.0 s57040.hostnl1.fornex.org
@@ -472352,10 +472356,8 @@
 0.0.0.0 skybarrow-system.com
 0.0.0.0 skybarrowfundvia-app.com
 0.0.0.0 skyblock-addons.org
-0.0.0.0 skyblock-extras.org
 0.0.0.0 skyblocker.me
 0.0.0.0 skyblocker.st
-0.0.0.0 skyblockextras.org
 0.0.0.0 skyblockprofileviewer.com
 0.0.0.0 skybydream.com
 0.0.0.0 skycithereforeit.com
@@ -474142,7 +474144,6 @@
 0.0.0.0 sooty.dedspac.ru
 0.0.0.0 sooty.virosat.ru
 0.0.0.0 sooubh.github.io
-0.0.0.0 sooyun-hongkong.com.cn
 0.0.0.0 soozidann.wixstudio.com
 0.0.0.0 soozidann.wixstudio.io
 0.0.0.0 sop.boletuso.ru
@@ -480377,7 +480378,6 @@
 0.0.0.0 swiftearn.click
 0.0.0.0 swiftedgefinvexor-system.com
 0.0.0.0 swiftfieldxc.vercel.app
-0.0.0.0 swiftfusion.tech
 0.0.0.0 swiftnodeaccessrefix.pages.dev
 0.0.0.0 swiftnoderessolves.pages.dev
 0.0.0.0 swiftonyx16.com
@@ -485857,6 +485857,7 @@
 0.0.0.0 tpg-wswhatsapp.cc
 0.0.0.0 tpmedia.online
 0.0.0.0 tpo-yu.xyz
+0.0.0.0 tpp.om-stock.com
 0.0.0.0 tpr.moolin.ru
 0.0.0.0 tps-wlb-uswest.dvgtm.akadns.net
 0.0.0.0 tps.doubleverify.com
@@ -497755,7 +497756,6 @@
 0.0.0.0 w55c.net
 0.0.0.0 w5hni7cpkmpj.id.wasmer.app
 0.0.0.0 w5n7rl.ezbuyfast.com
-0.0.0.0 w5q.eu
 0.0.0.0 w5tm9z4am4.onrocket.site
 0.0.0.0 w6.hitbox.com
 0.0.0.0 w61.1piecemanga.com
@@ -523733,7 +523733,6 @@
 0.0.0.0 www.sillagevalsonde.net
 0.0.0.0 www.silnainvestmin.digital
 0.0.0.0 www.silny-fondex.online
-0.0.0.0 www.silver-hubdachwohnwagen.de
 0.0.0.0 www.silveragesoftware.com
 0.0.0.0 www.silverboxcreativestudio.com
 0.0.0.0 www.silverbrook.cyou
