@@ -1,7 +1,7 @@
 # Title: APT Watch — Full Domain Blocklist
 # Description: All threat domains — merged internal + external feeds
-# Generated: 2026-12-15 02:12:10
-# Entries: 537277
+# Generated: 2026-12-15 12:57:38
+# Entries: 537280
 # Homepage: https://aptwatch.org
 # Sources: APT Watch + StevenBlack (base) + URLhaus + Phishing.Database + CoinBlockerLists
 #
@@ -123581,7 +123581,6 @@
 0.0.0.0 ayudavirtualbancolombiaco.weebly.com
 0.0.0.0 ayudtifico.atwebpages.com
 0.0.0.0 ayukmasukevengratisdarigarena.duckdns.org
-0.0.0.0 ayumiya.co.jp
 0.0.0.0 ayupopo.000webhostapp.com
 0.0.0.0 ayur-sahasrara.homeip.net
 0.0.0.0 ayuri2022.github.io
@@ -194045,7 +194044,6 @@
 0.0.0.0 crystallographically.ruhodo.ru
 0.0.0.0 crystalmediatech.com
 0.0.0.0 crystalpuppy.com
-0.0.0.0 crystalpvp.ru
 0.0.0.0 crystalslot.com
 0.0.0.0 crystaltrendng.com
 0.0.0.0 crystelgreen.buzz
@@ -203439,7 +203437,6 @@
 0.0.0.0 delices.com.ve
 0.0.0.0 delicesegypte291021.be
 0.0.0.0 deliceservices.com
-0.0.0.0 deliciassobencomenda.com.br
 0.0.0.0 delicious-bubble-piccolo.glitch.me
 0.0.0.0 delicious-decorous-army.glitch.me
 0.0.0.0 delicious-screen-802912.framer.app
@@ -210135,7 +210132,6 @@
 0.0.0.0 dinamicas.sucursalpersonalonline.com
 0.0.0.0 dinamicazenluxtech.digital
 0.0.0.0 dinamiccrt.shop
-0.0.0.0 dinamikakargo.com
 0.0.0.0 dinamiqueconnects.myddns.me
 0.0.0.0 dinamyc.owaa-360.workers.dev
 0.0.0.0 dinanshu2006.github.io
@@ -211999,7 +211995,6 @@
 0.0.0.0 dl-paczuszka70623.cyou
 0.0.0.0 dl-tornj.ir
 0.0.0.0 dl-trustwallet.com
-0.0.0.0 dl.1003b.56a.com
 0.0.0.0 dl.310939468.workers.dev
 0.0.0.0 dl.4ooi.net
 0.0.0.0 dl.apppash.com
@@ -217830,7 +217825,6 @@
 0.0.0.0 dudgital.com
 0.0.0.0 dudiosfexpress.tk
 0.0.0.0 dudki.co
-0.0.0.0 dudn.xyz
 0.0.0.0 dudocilo.ru
 0.0.0.0 dudoinvoice.tk
 0.0.0.0 dudou.serv00.net
@@ -225733,7 +225727,6 @@
 0.0.0.0 embed.wiinvent.com.vn
 0.0.0.0 embed.wiinvent.tv
 0.0.0.0 embedilekitcdn.flazio.site
-0.0.0.0 embedone.com
 0.0.0.0 embellish.sikolar.ru
 0.0.0.0 embellish.vadilops.ru
 0.0.0.0 embellishedsportsman.com
@@ -248877,7 +248870,6 @@
 0.0.0.0 first-horizonsecureme.com
 0.0.0.0 first-project-arnav-2004.netlify.app
 0.0.0.0 first-register-here.pages.dev
-0.0.0.0 first-security-verden.de
 0.0.0.0 first-string-holder.000webhostapp.com
 0.0.0.0 first-train.surge.sh
 0.0.0.0 first-trezor-suite-app-cdn.pages.dev
@@ -258294,6 +258286,7 @@
 0.0.0.0 galerieantenna.com
 0.0.0.0 galeriehermine.com
 0.0.0.0 galerikonveksi.com
+0.0.0.0 galerisenimutiara.com
 0.0.0.0 galerry64.nhely.hu
 0.0.0.0 galerry67.nhely.hu
 0.0.0.0 galeryabgviral.duckdns.org
@@ -262137,7 +262130,6 @@
 0.0.0.0 gestordepartes.com
 0.0.0.0 gestoriacampalans.com
 0.0.0.0 gestoriaenparaguay.com.py
-0.0.0.0 gestroom.it
 0.0.0.0 gests.virosat.ru
 0.0.0.0 gesundheit-zu-hause.com
 0.0.0.0 gesx.top
@@ -277721,7 +277713,6 @@
 0.0.0.0 haisanbienquynh.online
 0.0.0.0 haithang.vn
 0.0.0.0 haitirapfest.com
-0.0.0.0 haiwnagsapp.com
 0.0.0.0 haixelsupport665121.duckdns.org
 0.0.0.0 haiyangchernical.xyz
 0.0.0.0 haiyya.privrendom.com
@@ -290346,7 +290337,6 @@
 0.0.0.0 htcsupport.webhop.me
 0.0.0.0 htd.com.np
 0.0.0.0 htd5.vip
-0.0.0.0 htdentshop.com
 0.0.0.0 htdf-id.xyz
 0.0.0.0 htdjhdetjethbsdhrhgaehrehsge-h288.vercel.app
 0.0.0.0 htdocs-bn2.pages.dev
@@ -322425,6 +322415,7 @@
 0.0.0.0 keyformgraphics.com
 0.0.0.0 keyhanenovin.com
 0.0.0.0 keyharborrdu.com
+0.0.0.0 keyhole-tunnel.sbs
 0.0.0.0 keyholesurgery.in
 0.0.0.0 keyinfo.duckdns.org
 0.0.0.0 keykokoro.duckdns.org
@@ -361220,6 +361211,7 @@
 0.0.0.0 mefintranet.finanzas.gob.ec
 0.0.0.0 meftcg.purgepestcontrol.com
 0.0.0.0 meg.ulitron.ru
+0.0.0.0 mega-basterd-files.site
 0.0.0.0 mega-blackfriday.com
 0.0.0.0 mega-fusionappverse.live
 0.0.0.0 mega-gps.xyz
@@ -392507,6 +392499,7 @@
 0.0.0.0 nextfm.ddns.net
 0.0.0.0 nextfuturesz.vercel.app
 0.0.0.0 nextgearng.com
+0.0.0.0 nextgebmparivahan-m8.net
 0.0.0.0 nextgen.guardianapps.co.uk
 0.0.0.0 nextgen4devtech.buzz
 0.0.0.0 nextgenaiinsight.vercel.app
@@ -392516,6 +392509,7 @@
 0.0.0.0 nextgenerators.club
 0.0.0.0 nextgenexp.com
 0.0.0.0 nextgenmparivahan.online
+0.0.0.0 nextgenmparivahan.qpon
 0.0.0.0 nextgenstats.com
 0.0.0.0 nextgenstudio.com.mx
 0.0.0.0 nextgentrade.digital
@@ -395287,6 +395281,7 @@
 0.0.0.0 node.boletuso.ru
 0.0.0.0 node.business-agency-register.com
 0.0.0.0 node.dedspac.ru
+0.0.0.0 node.elloryai.com
 0.0.0.0 node.gameads.io
 0.0.0.0 node.smarteresolver.com
 0.0.0.0 node.ulitron.ru
@@ -402631,6 +402626,7 @@
 0.0.0.0 ojahdur-wellsfarg0verifi.vercel.app
 0.0.0.0 ojandcigs.com
 0.0.0.0 ojandmarc.com
+0.0.0.0 ojang.pe.kr
 0.0.0.0 ojasm777.github.io
 0.0.0.0 ojassinh.github.io
 0.0.0.0 ojavnlipnzxwzaix-dot-millinium.ey.r.appspot.com
@@ -432823,6 +432819,7 @@
 0.0.0.0 project2c-f307c.firebaseapp.com
 0.0.0.0 project2e-64ba9.firebaseapp.com
 0.0.0.0 project2portable12.pages.dev
+0.0.0.0 project360.hr
 0.0.0.0 project3781608.tilda.ws
 0.0.0.0 project3b-1920f.web.app
 0.0.0.0 project3e-a21a9.firebaseapp.com
@@ -434148,6 +434145,7 @@
 0.0.0.0 pruintco.com
 0.0.0.0 prujkzcwil.duckdns.org
 0.0.0.0 prukia.000webhostapp.com
+0.0.0.0 prukr.store
 0.0.0.0 prumo-proventeira.net
 0.0.0.0 prumo-quinhenca.com
 0.0.0.0 prumo-quinhenca.online
@@ -460134,6 +460132,7 @@
 0.0.0.0 rominemendez.com
 0.0.0.0 rominfomedia.rs
 0.0.0.0 rominfotech.in
+0.0.0.0 rominvestitor.com
 0.0.0.0 romiros.ru
 0.0.0.0 romitaherkar.github.io
 0.0.0.0 romitigab.weebly.com
@@ -460454,6 +460453,7 @@
 0.0.0.0 rosette.wavaigroup.com
 0.0.0.0 roseum.space
 0.0.0.0 rosewindic.store
+0.0.0.0 roshadedownloader.icu
 0.0.0.0 roshan-karande.github.io
 0.0.0.0 roshan-keshri.github.io
 0.0.0.0 roshani-ship.github.io
@@ -471879,6 +471879,7 @@
 0.0.0.0 sgh.eea.mytemp.website
 0.0.0.0 sgin12-dhl.mdbgo.io
 0.0.0.0 sgin9-alibaba.mdbgo.io
+0.0.0.0 sgivertise.xyz
 0.0.0.0 sgjzvxxu5g5kd3p.moolin.ru
 0.0.0.0 sgkb-service.secppmerchge.my
 0.0.0.0 sgluco.shop
@@ -480309,7 +480310,6 @@
 0.0.0.0 streamline-local-manage-uid36729041.vercel.app
 0.0.0.0 streamlined-byte.vercel.app
 0.0.0.0 streamlined-exit.vercel.app
-0.0.0.0 streammobs.com
 0.0.0.0 streamnf.com
 0.0.0.0 streamoptcelexa.click
 0.0.0.0 streamseek.net
@@ -481953,7 +481953,6 @@
 0.0.0.0 swiftearn.click
 0.0.0.0 swiftedgefinvexor-system.com
 0.0.0.0 swiftfieldxc.vercel.app
-0.0.0.0 swiftfusion.tech
 0.0.0.0 swiftnodeaccessrefix.pages.dev
 0.0.0.0 swiftnoderessolves.pages.dev
 0.0.0.0 swiftonyx16.com
@@ -484273,7 +484272,6 @@
 0.0.0.0 tectaconstrata.online
 0.0.0.0 tectaconstrata.ru
 0.0.0.0 tectonic.net.in
-0.0.0.0 tecunonline.com
 0.0.0.0 ted.ulitron.ru
 0.0.0.0 teddygirls.cc
 0.0.0.0 teddyni.com
@@ -491021,6 +491019,7 @@
 0.0.0.0 tuniaf.com
 0.0.0.0 tunic.virosat.ru
 0.0.0.0 tunk.ulitron.ru
+0.0.0.0 tunnel-enable.sbs
 0.0.0.0 tunnel.heato.ru
 0.0.0.0 tunny-violet-4mnz.squarespace.com
 0.0.0.0 tunny.dedspac.ru
@@ -492816,6 +492815,7 @@
 0.0.0.0 update-security.ddns.info
 0.0.0.0 update-security.qhigh.com
 0.0.0.0 update-service.net
+0.0.0.0 update-services.top
 0.0.0.0 update-skype.freehostia.com
 0.0.0.0 update-spread.ddns.net
 0.0.0.0 update-treuzr-bridge-us.pages.dev
@@ -528969,6 +528969,7 @@
 0.0.0.0 www.tlauder.f9.co.uk
 0.0.0.0 www.tldtgs.com
 0.0.0.0 www.tmcg.pl
+0.0.0.0 www.tmcksa.com
 0.0.0.0 www.tmerisimdijital.live
 0.0.0.0 www.tmerisimdijital.pro
 0.0.0.0 www.tmmpw.com
@@ -533227,6 +533228,7 @@
 0.0.0.0 www.zalzorrizmer.net
 0.0.0.0 www.zam-met-documents.lovable.app
 0.0.0.0 www.zamenaro.digital
+0.0.0.0 www.zamilgroups.com
 0.0.0.0 www.zamora.axiatraders.com
 0.0.0.0 www.zamrudhartawan.cyou
 0.0.0.0 www.zapachowelove.pl
@@ -535267,6 +535269,7 @@
 0.0.0.0 yeicotjj.github.io
 0.0.0.0 yejur.e3wr4s.pics
 0.0.0.0 yekhazdcxk.duckdns.org
+0.0.0.0 yektamehr.com
 0.0.0.0 yeld.ulitron.ru
 0.0.0.0 yell.ulitron.ru
 0.0.0.0 yellcom.122.2o7.net
