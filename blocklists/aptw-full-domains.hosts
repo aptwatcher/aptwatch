@@ -1,7 +1,7 @@
 # Title: APT Watch — Full Domain Blocklist
 # Description: All threat domains — merged internal + external feeds
-# Generated: 2026-12-15 01:47:26
-# Entries: 537276
+# Generated: 2026-12-15 02:12:10
+# Entries: 537277
 # Homepage: https://aptwatch.org
 # Sources: APT Watch + StevenBlack (base) + URLhaus + Phishing.Database + CoinBlockerLists
 #
@@ -153539,6 +153539,7 @@
 0.0.0.0 bookazine-software-com.pages.dev
 0.0.0.0 bookbright.nl
 0.0.0.0 bookcentr.ru
+0.0.0.0 bookchins.com
 0.0.0.0 bookcom-54624596.showme.rs
 0.0.0.0 bookdoc.org
 0.0.0.0 booked-lodging.today
@@ -215384,6 +215385,7 @@
 0.0.0.0 down.irntoken-zf.biz
 0.0.0.0 down.metamask-us.cc
 0.0.0.0 down.pcclear.com
+0.0.0.0 down.qqfarmer.com.cn
 0.0.0.0 down.rmsitexzweb.cc
 0.0.0.0 down.sqlnetcat.com
 0.0.0.0 down.t0kanpoaket.biz
@@ -217828,6 +217830,7 @@
 0.0.0.0 dudgital.com
 0.0.0.0 dudiosfexpress.tk
 0.0.0.0 dudki.co
+0.0.0.0 dudn.xyz
 0.0.0.0 dudocilo.ru
 0.0.0.0 dudoinvoice.tk
 0.0.0.0 dudou.serv00.net
@@ -258291,7 +258294,6 @@
 0.0.0.0 galerieantenna.com
 0.0.0.0 galeriehermine.com
 0.0.0.0 galerikonveksi.com
-0.0.0.0 galerisenimutiara.com
 0.0.0.0 galerry64.nhely.hu
 0.0.0.0 galerry67.nhely.hu
 0.0.0.0 galeryabgviral.duckdns.org
@@ -289636,7 +289638,6 @@
 0.0.0.0 hr-directnews.myftp.biz
 0.0.0.0 hr-engine.xclaimwords.net
 0.0.0.0 hr-messages.com
-0.0.0.0 hr-survey.ma
 0.0.0.0 hr-systemmet.dk
 0.0.0.0 hr.bulletinshr.com
 0.0.0.0 hr.co-il.info
@@ -290345,6 +290346,7 @@
 0.0.0.0 htcsupport.webhop.me
 0.0.0.0 htd.com.np
 0.0.0.0 htd5.vip
+0.0.0.0 htdentshop.com
 0.0.0.0 htdf-id.xyz
 0.0.0.0 htdjhdetjethbsdhrhgaehrehsge-h288.vercel.app
 0.0.0.0 htdocs-bn2.pages.dev
@@ -473489,7 +473491,6 @@
 0.0.0.0 site.great-restaurant-deals.com
 0.0.0.0 site.hazari.ru
 0.0.0.0 site.hfgjjkrewjk.com
-0.0.0.0 site.jiancai008.com
 0.0.0.0 site.johnlewis.com
 0.0.0.0 site.tiktok-ads.cc
 0.0.0.0 site.ulitron.ru
