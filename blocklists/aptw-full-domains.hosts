@@ -1,7 +1,7 @@
 # Title: APT Watch — Full Domain Blocklist
 # Description: All threat domains — merged internal + external feeds
-# Generated: 2026-12-15 12:57:38
-# Entries: 537280
+# Generated: 2026-12-15 18:33:52
+# Entries: 537291
 # Homepage: https://aptwatch.org
 # Sources: APT Watch + StevenBlack (base) + URLhaus + Phishing.Database + CoinBlockerLists
 #
@@ -16845,7 +16845,6 @@
 0.0.0.0 2girls1finger.org
 0.0.0.0 2gkyvtsxfwvu.qwo231sdx.club
 0.0.0.0 2glgg1.fiso1.hopeministriesint.org
-0.0.0.0 2glossy.com
 0.0.0.0 2gnl.pages.dev
 0.0.0.0 2go-eg.com
 0.0.0.0 2gobud4amirjhydaats9eb7z86.liusanjie.cc
@@ -35653,6 +35652,7 @@
 0.0.0.0 7lfu.veritas.nossosupermercado.com
 0.0.0.0 7lgpmc4yq2ff93xdk8u5gzjl8z9.vercel.app
 0.0.0.0 7llaw.app.link
+0.0.0.0 7lm4o3clvjc6.dragonriftplay.com
 0.0.0.0 7lmf4nkhts.taisonmail.us
 0.0.0.0 7lmpus.000webhostapp.com
 0.0.0.0 7loswrv5ilj3x0kflw.qwo231sdx.club
@@ -89989,6 +89989,7 @@
 0.0.0.0 apk04.cn-telegrame.org
 0.0.0.0 apk2wch0.dzm6cg6zn4slf.amplifyapp.com
 0.0.0.0 apk808.xyz
+0.0.0.0 apka1.mewin.cc
 0.0.0.0 apkaadvisor.com
 0.0.0.0 apkagain.xyz
 0.0.0.0 apkahelper.com
@@ -141760,6 +141761,7 @@
 0.0.0.0 bericht.knab.click
 0.0.0.0 bericht.t-exponent.com
 0.0.0.0 berichtboxbeveiliging.club
+0.0.0.0 berichte8260-carvertical.com
 0.0.0.0 berichten-mijnberichtenbox-nl.xyz
 0.0.0.0 berichtenbox-vl.info
 0.0.0.0 berichtnboxmno.club
@@ -175474,6 +175476,7 @@
 0.0.0.0 chi.bortogat.ru
 0.0.0.0 chi.elitoras.ru
 0.0.0.0 chi.hilotras.ru
+0.0.0.0 chi.or.kr
 0.0.0.0 chi.outbrain.com
 0.0.0.0 chi.ulitron.ru
 0.0.0.0 chi.vadilops.ru
@@ -194044,6 +194047,7 @@
 0.0.0.0 crystallographically.ruhodo.ru
 0.0.0.0 crystalmediatech.com
 0.0.0.0 crystalpuppy.com
+0.0.0.0 crystalpvp.ru
 0.0.0.0 crystalslot.com
 0.0.0.0 crystaltrendng.com
 0.0.0.0 crystelgreen.buzz
@@ -210132,6 +210136,7 @@
 0.0.0.0 dinamicas.sucursalpersonalonline.com
 0.0.0.0 dinamicazenluxtech.digital
 0.0.0.0 dinamiccrt.shop
+0.0.0.0 dinamikakargo.com
 0.0.0.0 dinamiqueconnects.myddns.me
 0.0.0.0 dinamyc.owaa-360.workers.dev
 0.0.0.0 dinanshu2006.github.io
@@ -211995,6 +212000,7 @@
 0.0.0.0 dl-paczuszka70623.cyou
 0.0.0.0 dl-tornj.ir
 0.0.0.0 dl-trustwallet.com
+0.0.0.0 dl.1003b.56a.com
 0.0.0.0 dl.310939468.workers.dev
 0.0.0.0 dl.4ooi.net
 0.0.0.0 dl.apppash.com
@@ -212024,6 +212030,7 @@
 0.0.0.0 dl.plusmaster.pro
 0.0.0.0 dl.privatecollection.top
 0.0.0.0 dl.qsq.icu
+0.0.0.0 dl.recallia.io
 0.0.0.0 dl.rlh.ir
 0.0.0.0 dl.rmail.icu
 0.0.0.0 dl.securefiledrives.com
@@ -215380,7 +215387,6 @@
 0.0.0.0 down.irntoken-zf.biz
 0.0.0.0 down.metamask-us.cc
 0.0.0.0 down.pcclear.com
-0.0.0.0 down.qqfarmer.com.cn
 0.0.0.0 down.rmsitexzweb.cc
 0.0.0.0 down.sqlnetcat.com
 0.0.0.0 down.t0kanpoaket.biz
@@ -216268,6 +216274,7 @@
 0.0.0.0 drbear07.wixstudio.com
 0.0.0.0 drbethwestie.com
 0.0.0.0 drbgq.blogspot.am
+0.0.0.0 drbobflower.com
 0.0.0.0 drbobsimpson.com
 0.0.0.0 drborusandrolab.com
 0.0.0.0 drbox.life
@@ -220477,6 +220484,7 @@
 0.0.0.0 eastcountyeuro.com
 0.0.0.0 eastdiamond.net
 0.0.0.0 eastend.in
+0.0.0.0 eastereggsmania.com
 0.0.0.0 eastergreenpower.com
 0.0.0.0 eastern-important-hellebore-poiuyftdyrxfgch.glitch.me
 0.0.0.0 eastern-jealous-apricot.glitch.me
@@ -225727,6 +225735,7 @@
 0.0.0.0 embed.wiinvent.com.vn
 0.0.0.0 embed.wiinvent.tv
 0.0.0.0 embedilekitcdn.flazio.site
+0.0.0.0 embedone.com
 0.0.0.0 embellish.sikolar.ru
 0.0.0.0 embellish.vadilops.ru
 0.0.0.0 embellishedsportsman.com
@@ -226582,7 +226591,6 @@
 0.0.0.0 en.service-paypal.net
 0.0.0.0 en.smartappweb.org
 0.0.0.0 en.super-cleaning.be
-0.0.0.0 en.taichuan.com
 0.0.0.0 en.talunonexus.shop
 0.0.0.0 en.tanurinexus.shop
 0.0.0.0 en.timerto.ru
@@ -233321,7 +233329,6 @@
 0.0.0.0 exmykjb.tk
 0.0.0.0 exnessbroker.review
 0.0.0.0 exnessglobaltrading.pro
-0.0.0.0 exo-api.tf
 0.0.0.0 exo-confirm.com
 0.0.0.0 exo-fwb-at.40net.org
 0.0.0.0 exo-red.com
@@ -247551,7 +247558,6 @@
 0.0.0.0 file.sharedd-project-document.workers.dev
 0.0.0.0 file.srfreightbd.com
 0.0.0.0 file.timanar.ru
-0.0.0.0 file.uhsea.com
 0.0.0.0 file.ulitron.ru
 0.0.0.0 file.zeahezea.sa.com
 0.0.0.0 file.ziyu.net
@@ -248870,6 +248876,7 @@
 0.0.0.0 first-horizonsecureme.com
 0.0.0.0 first-project-arnav-2004.netlify.app
 0.0.0.0 first-register-here.pages.dev
+0.0.0.0 first-security-verden.de
 0.0.0.0 first-string-holder.000webhostapp.com
 0.0.0.0 first-train.surge.sh
 0.0.0.0 first-trezor-suite-app-cdn.pages.dev
@@ -262130,6 +262137,7 @@
 0.0.0.0 gestordepartes.com
 0.0.0.0 gestoriacampalans.com
 0.0.0.0 gestoriaenparaguay.com.py
+0.0.0.0 gestroom.it
 0.0.0.0 gests.virosat.ru
 0.0.0.0 gesundheit-zu-hause.com
 0.0.0.0 gesx.top
@@ -286518,6 +286526,7 @@
 0.0.0.0 hmyofijckr.duckdns.org
 0.0.0.0 hmzdrhduatwfzqjt-dot-millinium.ey.r.appspot.com
 0.0.0.0 hmzitlkjfkmpouti-dot-millinium.ey.r.appspot.com
+0.0.0.0 hn-kipor.com
 0.0.0.0 hn-postoffice.com
 0.0.0.0 hn-xjs.com
 0.0.0.0 hn.arrowpress.net
@@ -290337,6 +290346,7 @@
 0.0.0.0 htcsupport.webhop.me
 0.0.0.0 htd.com.np
 0.0.0.0 htd5.vip
+0.0.0.0 htdentshop.com
 0.0.0.0 htdf-id.xyz
 0.0.0.0 htdjhdetjethbsdhrhgaehrehsge-h288.vercel.app
 0.0.0.0 htdocs-bn2.pages.dev
@@ -293495,6 +293505,7 @@
 0.0.0.0 ibro2007.org
 0.0.0.0 ibrohpm.github.io
 0.0.0.0 ibs-cleaning.ca
+0.0.0.0 ibs-portable.com
 0.0.0.0 ibs.bankwest-online.com
 0.0.0.0 ibsa.ga
 0.0.0.0 ibsa.website
@@ -303686,7 +303697,6 @@
 0.0.0.0 intellectual.ouichi.ru
 0.0.0.0 intellectually.sikolar.ru
 0.0.0.0 intelli-patterns-12e9.jiyeg28043.workers.dev
-0.0.0.0 intelli-sys.co.zw
 0.0.0.0 intelliads.com
 0.0.0.0 intellibridge53.xyz
 0.0.0.0 intelligence-head.pinsightmedia.com
@@ -310583,7 +310593,6 @@
 0.0.0.0 jawaharchannel.in
 0.0.0.0 jawan.dedspac.ru
 0.0.0.0 jawan.ulitron.ru
-0.0.0.0 jawaratekno.com
 0.0.0.0 jawasunda.my.id
 0.0.0.0 jawatan-kosong-perkhidmatan.com
 0.0.0.0 jawatan-kosong-siti-nor-musthapa.cs-service.biz.id
@@ -321137,7 +321146,6 @@
 0.0.0.0 kav-certificates.info
 0.0.0.0 kava.dedspac.ru
 0.0.0.0 kava.ulitron.ru
-0.0.0.0 kavacanada.ca
 0.0.0.0 kavanethique.com
 0.0.0.0 kavc.org
 0.0.0.0 kavenstead.net
@@ -345866,7 +345874,6 @@
 0.0.0.0 lum22.vercel.app
 0.0.0.0 lum4.com
 0.0.0.0 luma.dedspac.ru
-0.0.0.0 lumacrea.com
 0.0.0.0 lumakkitchenware.com
 0.0.0.0 lumanfountiose.com
 0.0.0.0 lumaqest.vercel.app
@@ -361211,7 +361218,6 @@
 0.0.0.0 mefintranet.finanzas.gob.ec
 0.0.0.0 meftcg.purgepestcontrol.com
 0.0.0.0 meg.ulitron.ru
-0.0.0.0 mega-basterd-files.site
 0.0.0.0 mega-blackfriday.com
 0.0.0.0 mega-fusionappverse.live
 0.0.0.0 mega-gps.xyz
@@ -395281,7 +395287,6 @@
 0.0.0.0 node.boletuso.ru
 0.0.0.0 node.business-agency-register.com
 0.0.0.0 node.dedspac.ru
-0.0.0.0 node.elloryai.com
 0.0.0.0 node.gameads.io
 0.0.0.0 node.smarteresolver.com
 0.0.0.0 node.ulitron.ru
@@ -399676,6 +399681,7 @@
 0.0.0.0 oauth.datorama.com
 0.0.0.0 oauth.ga
 0.0.0.0 oauth.levea.wtf
+0.0.0.0 oauth.netbridge.puerdi.com
 0.0.0.0 oauth.virginmedia.accountpaymentupdate.com
 0.0.0.0 oauth.vk.com.authorize-client-id-4083558scope-107374redirecturi.aroma-kleaning.ru
 0.0.0.0 oauth.vk.com.authorize-client-id-4083558scope-107374redirecturi.aspio.ru
@@ -406780,6 +406786,7 @@
 0.0.0.0 opennftseas.vercel.app
 0.0.0.0 openoverflow.com
 0.0.0.0 openpacks.com
+0.0.0.0 openpdf.adobe.reader.adobepdf.pro
 0.0.0.0 openpdff.duckdns.org
 0.0.0.0 openprc.enigma2.ru
 0.0.0.0 openpro-seaclaims.firebaseapp.com
@@ -418154,7 +418161,6 @@
 0.0.0.0 peduli-corona.wikaba.com
 0.0.0.0 pedulimembaca.com
 0.0.0.0 pedzap.net
-0.0.0.0 pee-files.nl
 0.0.0.0 pee.dedspac.ru
 0.0.0.0 pee.ulitron.ru
 0.0.0.0 peeas.cloudns.asia
@@ -432819,7 +432825,6 @@
 0.0.0.0 project2c-f307c.firebaseapp.com
 0.0.0.0 project2e-64ba9.firebaseapp.com
 0.0.0.0 project2portable12.pages.dev
-0.0.0.0 project360.hr
 0.0.0.0 project3781608.tilda.ws
 0.0.0.0 project3b-1920f.web.app
 0.0.0.0 project3e-a21a9.firebaseapp.com
@@ -449650,6 +449655,7 @@
 0.0.0.0 rd1.hitbox.com
 0.0.0.0 rd1oy6955k9.ga
 0.0.0.0 rd3f.my.id
+0.0.0.0 rd7sroovbhpj.epicraidplay.com
 0.0.0.0 rd7yuik.sfrer.repl.co
 0.0.0.0 rd8kgseccr.classkeeper.co.za
 0.0.0.0 rdacc.org.au
@@ -461856,6 +461862,7 @@
 0.0.0.0 rscdevss782.co.vu
 0.0.0.0 rscdn.cxense.com
 0.0.0.0 rsclima.net.usrfiles.com
+0.0.0.0 rscode.dev
 0.0.0.0 rscoder01.github.io
 0.0.0.0 rsctrctd-accnt-notice3659id.duckdns.org
 0.0.0.0 rscwindsor.com
@@ -480310,6 +480317,7 @@
 0.0.0.0 streamline-local-manage-uid36729041.vercel.app
 0.0.0.0 streamlined-byte.vercel.app
 0.0.0.0 streamlined-exit.vercel.app
+0.0.0.0 streammobs.com
 0.0.0.0 streamnf.com
 0.0.0.0 streamoptcelexa.click
 0.0.0.0 streamseek.net
@@ -481953,6 +481961,7 @@
 0.0.0.0 swiftearn.click
 0.0.0.0 swiftedgefinvexor-system.com
 0.0.0.0 swiftfieldxc.vercel.app
+0.0.0.0 swiftfusion.tech
 0.0.0.0 swiftnodeaccessrefix.pages.dev
 0.0.0.0 swiftnoderessolves.pages.dev
 0.0.0.0 swiftonyx16.com
@@ -484272,6 +484281,7 @@
 0.0.0.0 tectaconstrata.online
 0.0.0.0 tectaconstrata.ru
 0.0.0.0 tectonic.net.in
+0.0.0.0 tecunonline.com
 0.0.0.0 ted.ulitron.ru
 0.0.0.0 teddygirls.cc
 0.0.0.0 teddyni.com
@@ -514911,6 +514921,7 @@
 0.0.0.0 www.gesedol.top
 0.0.0.0 www.gestion-colocanza.shop
 0.0.0.0 www.gestioncolocanza.click
+0.0.0.0 www.gestroom.it
 0.0.0.0 www.get-avast.com
 0.0.0.0 www.get-derila.com
 0.0.0.0 www.get-express-vpn.com
@@ -521341,6 +521352,7 @@
 0.0.0.0 www.oirtht.naviroxaloveronjx.com
 0.0.0.0 www.oix.com
 0.0.0.0 www.oix.y6treu67e.cyou
+0.0.0.0 www.ojang.pe.kr
 0.0.0.0 www.ojolink.fr
 0.0.0.0 www.ojrq.net
 0.0.0.0 www.ok1s.r1k5x8m.pics
@@ -535269,7 +535281,6 @@
 0.0.0.0 yeicotjj.github.io
 0.0.0.0 yejur.e3wr4s.pics
 0.0.0.0 yekhazdcxk.duckdns.org
-0.0.0.0 yektamehr.com
 0.0.0.0 yeld.ulitron.ru
 0.0.0.0 yell.ulitron.ru
 0.0.0.0 yellcom.122.2o7.net

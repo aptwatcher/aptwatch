@@ -4,8 +4,8 @@
 #
 # Category: apt/threat-intelligence
 # Maintainer: APT Watch (aptwatch.org)
-# Generated: 2026-12-15 12:57:37
-# Entries: 3523
+# Generated: 2026-12-15 18:33:51
+# Entries: 3526
 #
 # This file is auto-generated from the APT intelligence database.
 # DO NOT EDIT MANUALLY — re-run generate_blocklists.py instead.
@@ -1002,6 +1002,7 @@
 177.45.150.33
 177.68.42.191
 178.128.215.84
+178.130.46.120
 178.16.54.129
 178.162.150.74
 178.162.220.14
@@ -1375,6 +1376,7 @@
 193.200.78.49
 193.226.78.213
 193.228.128.147
+193.228.128.2
 193.228.131.161
 193.23.199.14
 193.23.216.39
@@ -3221,6 +3223,7 @@
 89.125.189.85
 89.125.209.168
 89.127.233.0
+89.185.80.134
 89.185.83.8
 89.185.84.141
 89.185.84.204
