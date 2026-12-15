@@ -242,6 +242,14 @@ IN_SCOPE_ACTORS = [
     #     "Russian hackers" and the title named no actor. Tool/kit names from the primary,
     #     plus GTIG's cluster for the DarkSword distributor.
     "darksword", "androsnitch", "ultimatefingerprinter", "poisoned source", "unc6353",
+    # --- 2026-12-14 scope additions (deploy bundle backlog-dystopia-2026-12-14): actors and
+    #     campaigns created that day, plus the Operation Dystopia (Akira) standing watch.
+    #     "n0n" is 3 chars -> whole-word match. The bare words "schoolboys" and "royal" are
+    #     deliberately absent (common words); "the gentlemen" is already listed above.
+    "gentlemen ransomware", "storm-2697", "gold sherwood", "phantom mantis",
+    "n0n", "karakurt", "tommyleaks", "schoolboys ransomware",
+    "caspian raven", "bsf rat",
+    "operation dystopia", "m00nservice",
 ]
 
 # Keywords that flag likely Russian-linked / relevant ops even without a named
