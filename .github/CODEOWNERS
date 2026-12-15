@@ -1,0 +1,27 @@
+# =============================================================
+# CODEOWNERS — Require maintainer review for sensitive paths
+# =============================================================
+
+# Security-critical: workflows and CI pipeline
+.github/                    @aptwatcher
+.github/workflows/          @aptwatcher
+.github/CODEOWNERS          @aptwatcher
+
+# Security-critical: submission validation pipeline
+community/validate_submission.py  @aptwatcher
+community/import_approved.py      @aptwatcher
+
+# Core scripts
+scripts/                    @aptwatcher
+apt.py                      @aptwatcher
+
+# Database schema
+database/                   @aptwatcher
+
+# Project config
+.gitignore                  @aptwatcher
+LICENSE                     @aptwatcher
+config.ini.example          @aptwatcher
+
+# IOC data files
+iocs/                       @aptwatcher

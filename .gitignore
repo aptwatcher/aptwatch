@@ -1,0 +1,109 @@
+# =========================
+# API Keys & Secrets
+# =========================
+config.ini
+.env
+server/.ssh/
+
+# =========================
+# Databases (large binaries)
+# =========================
+database/apt_intel.db
+database/apt_intel.db-wal
+database/apt_intel.db-shm
+database/apt_intel.db.bak
+/apt_intel_web.db
+
+# [web-db-decouple-2026-06-20] The web export is NO LONGER committed to this repo. Committing a
+# fresh ~43 MB binary every sync bloated .git past 1 GB and OOM-killed git gc on the VPS. The DB
+# is now served from https://api.aptwatch.org/apt_intel_web.db (nginx + Cloudflare, CORS). Keep it
+# ignored everywhere so it can never re-enter history. (Was previously force-included via
+# `!web/apt_intel_web.db` for GitHub Pages; that line is intentionally removed.)
+web/apt_intel_web.db
+*.db-wal
+*.db-shm
+*.db-journal
+
+# =========================
+# Private admin page (local only)
+# =========================
+web/admin.html
+
+# =========================
+# Classified reports (TLP:AMBER/RED)
+# =========================
+reports/*.docx
+reports/CRITICAL-TARGETS-*.txt
+
+# =========================
+# Scan data (too large for git)
+# =========================
+scans/*.csv
+
+# =========================
+# Logs
+# =========================
+database/logs/
+community/import_log.txt
+logs/
+*.log
+
+# rss_discovery.py run artifacts (jetables, régénérés à chaque run — ne pas committer)
+discovery_*.json
+scripts/rss_out.json
+
+# =========================
+# Cache
+# =========================
+database/cache/
+
+# =========================
+# Python
+# =========================
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.eggs/
+venv/
+.venv/
+env/
+
+# =========================
+# Docker
+# =========================
+docker-compose.override.yml
+
+# =========================
+# OS files
+# =========================
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.swp
+*.swo
+*~
+
+# =========================
+# IDE
+# =========================
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# =========================
+# Server-specific (not in repo)
+# =========================
+/var/log/apt-intel/
+iocs/suricata/generation_report.json
+
+# Step 2.E: deploy bundles are scratch, not versioned
+deploy/
+
+# Any stray .bak files
+*.bak
