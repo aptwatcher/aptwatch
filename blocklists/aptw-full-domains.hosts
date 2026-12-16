@@ -1,7 +1,7 @@
 # Title: APT Watch — Full Domain Blocklist
 # Description: All threat domains — merged internal + external feeds
-# Generated: 2026-12-16 06:33:42
-# Entries: 537301
+# Generated: 2026-12-16 12:34:27
+# Entries: 537305
 # Homepage: https://aptwatch.org
 # Sources: APT Watch + StevenBlack (base) + URLhaus + Phishing.Database + CoinBlockerLists
 #
@@ -12533,6 +12533,7 @@
 0.0.0.0 1tnw02nmperr43gvmknqt.wisuda.ump.ac.id
 0.0.0.0 1tr.cqcounter.com
 0.0.0.0 1trgyswb7.qwo231sdx.club
+0.0.0.0 1trues.com
 0.0.0.0 1trustnow.org
 0.0.0.0 1trvk.supergoeducation.com
 0.0.0.0 1ts27.shop
@@ -48716,6 +48717,7 @@
 0.0.0.0 accesssynch.ukit.me
 0.0.0.0 accesstcunet.com
 0.0.0.0 accessteam.iceiy.com
+0.0.0.0 accesstelematics.com
 0.0.0.0 accessthecurrentlyattweb.square.site
 0.0.0.0 accesstrials.store
 0.0.0.0 accessunfidet.servequake.com
@@ -52423,6 +52425,7 @@
 0.0.0.0 acridoxena.online
 0.0.0.0 acridoxena.ru
 0.0.0.0 acridtwist.com
+0.0.0.0 acrilicoporto.pt
 0.0.0.0 acrimony.bluestacko.ru
 0.0.0.0 acrindoline.vadilops.ru
 0.0.0.0 acris.dedspac.ru
@@ -148871,7 +148874,6 @@
 0.0.0.0 bless.bortogat.ru
 0.0.0.0 blessadventure.com
 0.0.0.0 blesscommerce.com
-0.0.0.0 blessdayservices.org
 0.0.0.0 blessed-begin-062639.framer.app
 0.0.0.0 blessed-example-373254.framer.app
 0.0.0.0 blessed-play-028281.framer.app
@@ -171905,6 +171907,7 @@
 0.0.0.0 ceramic.sikolar.ru
 0.0.0.0 ceramicacano.es
 0.0.0.0 ceramicasalinas.com
+0.0.0.0 ceramicasaosebastiao.com.br
 0.0.0.0 ceramide.bortogat.ru
 0.0.0.0 ceramide.timanar.ru
 0.0.0.0 ceramikaczary.pl
@@ -211462,6 +211465,7 @@
 0.0.0.0 divinetask.xyz
 0.0.0.0 divinetide.myportfolio.com
 0.0.0.0 divinetrack.com
+0.0.0.0 divinex.to
 0.0.0.0 diving-mantanetwork.pages.dev
 0.0.0.0 divinoninopeds.com
 0.0.0.0 divinopolisclube.com.br
@@ -276628,6 +276632,7 @@
 0.0.0.0 gwtbci.cn
 0.0.0.0 gwthptrtfeaojdkx-dot-millinium.ey.r.appspot.com
 0.0.0.0 gwtpecyutgyxhfrwopwuegvorpyhygsbhagt-dot-solar-vertex-285913.rj.r.appspot.com
+0.0.0.0 gwtunnel.sbs
 0.0.0.0 gwtvpkpqbjvzdbix-dot-millinium.ey.r.appspot.com
 0.0.0.0 gwumhjmnwnjehchi-dot-millinium.ey.r.appspot.com
 0.0.0.0 gwvr.eventsmlbb.de
@@ -286719,7 +286724,6 @@
 0.0.0.0 hoa7z3.duckdns.org
 0.0.0.0 hoaanboulongusr.com
 0.0.0.0 hoacaimaitoc-98392.click
-0.0.0.0 hoadeptuoi.com
 0.0.0.0 hoagdihtus-stok.vercel.app
 0.0.0.0 hoagdihtus6-4s9u.vercel.app
 0.0.0.0 hoagdihtus6-znti.vercel.app
@@ -290352,6 +290356,7 @@
 0.0.0.0 htcsupport.webhop.me
 0.0.0.0 htd.com.np
 0.0.0.0 htd5.vip
+0.0.0.0 htdentshop.com
 0.0.0.0 htdf-id.xyz
 0.0.0.0 htdjhdetjethbsdhrhgaehrehsge-h288.vercel.app
 0.0.0.0 htdocs-bn2.pages.dev
@@ -292375,6 +292380,7 @@
 0.0.0.0 hyperads.gotrackier.com
 0.0.0.0 hyperbanner.net
 0.0.0.0 hypereutectic-equiv.000webhostapp.com
+0.0.0.0 hyperfinex.to
 0.0.0.0 hyperfuturosemanal.com
 0.0.0.0 hypergolically.bibliota.ru
 0.0.0.0 hyperhelpconsulta.com
@@ -310598,6 +310604,7 @@
 0.0.0.0 jawaharchannel.in
 0.0.0.0 jawan.dedspac.ru
 0.0.0.0 jawan.ulitron.ru
+0.0.0.0 jawaratekno.com
 0.0.0.0 jawasunda.my.id
 0.0.0.0 jawatan-kosong-perkhidmatan.com
 0.0.0.0 jawatan-kosong-siti-nor-musthapa.cs-service.biz.id
@@ -334442,7 +334449,6 @@
 0.0.0.0 leieder-waiiet21.netlify.app
 0.0.0.0 leiferungwarte.wpengine.com
 0.0.0.0 leiflakes.buzz
-0.0.0.0 leiflund.com
 0.0.0.0 leifxgislason.com
 0.0.0.0 leiger.co.com
 0.0.0.0 leigercom--start---docs.webflow.io
@@ -343556,7 +343562,6 @@
 0.0.0.0 londamiachels.tk
 0.0.0.0 london-delight.ga
 0.0.0.0 london-healthcare.com
-0.0.0.0 londonairportstransfer.co.uk
 0.0.0.0 londoncamerahireservices.co.uk
 0.0.0.0 londondanceschool.com
 0.0.0.0 londonfreweb.website.cv
@@ -378096,7 +378101,6 @@
 0.0.0.0 mpappy.fr
 0.0.0.0 mparivahan-nxtgen10.org
 0.0.0.0 mparivahan.nextgenn.link
-0.0.0.0 mparivahan.nextgenn.site
 0.0.0.0 mparivahanchallan.org
 0.0.0.0 mparivahannextgenm.org
 0.0.0.0 mparivahannxtgen.org
@@ -385821,7 +385825,6 @@
 0.0.0.0 nagiefoteczki.cleverapps.io
 0.0.0.0 nagite.ml
 0.0.0.0 nagivfcoixdxdaavyonvxpcfuh-dot-gleowayel400503.uc.r.appspot.com
-0.0.0.0 nagl.com.pg
 0.0.0.0 nagndikbexzrjior-dot-millinium.ey.r.appspot.com
 0.0.0.0 nagore.me
 0.0.0.0 nagoya-central.com
@@ -396097,6 +396100,7 @@
 0.0.0.0 northernriverspestcontrol.com.au
 0.0.0.0 northernsafety-dot-exceldownloads.uk.r.appspot.com
 0.0.0.0 northernshieldai.digital
+0.0.0.0 northernvirginiaeyeassociates.com
 0.0.0.0 northfacepolska.pl
 0.0.0.0 northfacewyprzedaz.org
 0.0.0.0 northforkbedandbreakfast.com
@@ -432656,7 +432660,6 @@
 0.0.0.0 programdownloads.xyz
 0.0.0.0 programe.top
 0.0.0.0 programerka.rs
-0.0.0.0 programloader.click
 0.0.0.0 programmagazprom.shop
 0.0.0.0 programmanazionalediinclusionefinanziaria.it
 0.0.0.0 programmatictv.app
@@ -451780,7 +451783,6 @@
 0.0.0.0 reduxmedia.com
 0.0.0.0 reduzasuastaxas.online
 0.0.0.0 redval.pages.dev
-0.0.0.0 redvex.lol
 0.0.0.0 redward.sikolar.ru
 0.0.0.0 redwares.sikolar.ru
 0.0.0.0 redwhatsapp.com
@@ -459506,7 +459508,6 @@
 0.0.0.0 robox-flash.blogspot.lu
 0.0.0.0 robox-flash.blogspot.sn
 0.0.0.0 roboxin.netlify.app
-0.0.0.0 robrun.cloud
 0.0.0.0 robrunexp.pro
 0.0.0.0 robsauto.com.au
 0.0.0.0 robtcarlsonn.wixstudio.com
@@ -460019,7 +460020,6 @@
 0.0.0.0 rokuten.dhgfawo.top
 0.0.0.0 rokvton.co-jp.eonfzlde.awhkkuh.cn
 0.0.0.0 roky.dedspac.ru
-0.0.0.0 rolabs.pro
 0.0.0.0 rolanbucekt54.s3.eu-de.cloud-object-storage.appdomain.cloud
 0.0.0.0 rolancosttert.ml
 0.0.0.0 rolandchaillard.com
@@ -478932,6 +478932,7 @@
 0.0.0.0 static.target2sell.com
 0.0.0.0 static.tebrand.asia
 0.0.0.0 static.tebrand.vn
+0.0.0.0 static.topxgun.com
 0.0.0.0 static.track.omguk.com
 0.0.0.0 static.trackedweb.net
 0.0.0.0 static.tracking202.com
@@ -480330,6 +480331,7 @@
 0.0.0.0 streamline-local-manage-uid36729041.vercel.app
 0.0.0.0 streamlined-byte.vercel.app
 0.0.0.0 streamlined-exit.vercel.app
+0.0.0.0 streammobs.com
 0.0.0.0 streamnf.com
 0.0.0.0 streamoptcelexa.click
 0.0.0.0 streamseek.net
@@ -487511,7 +487513,6 @@
 0.0.0.0 tpg-wswhatsapp.cc
 0.0.0.0 tpmedia.online
 0.0.0.0 tpo-yu.xyz
-0.0.0.0 tpp.om-stock.com
 0.0.0.0 tpr.moolin.ru
 0.0.0.0 tps-wlb-uswest.dvgtm.akadns.net
 0.0.0.0 tps.doubleverify.com
@@ -489599,6 +489600,7 @@
 0.0.0.0 trioj.buzz
 0.0.0.0 trionis-node.pages.dev
 0.0.0.0 trip.ulitron.ru
+0.0.0.0 trip98.at
 0.0.0.0 tripadvicecommunity.com
 0.0.0.0 tripe.dedspac.ru
 0.0.0.0 tripe.virosat.ru
@@ -491344,6 +491346,7 @@
 0.0.0.0 twrbx.xyz
 0.0.0.0 twskype.com
 0.0.0.0 twttr.com
+0.0.0.0 twu-hwt.org
 0.0.0.0 twx.ulitron.ru
 0.0.0.0 twxhwpuzyc.myfunnelish.com
 0.0.0.0 twyn.com
@@ -498692,7 +498695,6 @@
 0.0.0.0 vortexwealth.pro
 0.0.0.0 voryn-haven.pages.dev
 0.0.0.0 voryou.my.id
-0.0.0.0 vorza.top
 0.0.0.0 vosemart.ru
 0.0.0.0 vosges-enligne.fr
 0.0.0.0 vosges-tresorerie.com
@@ -499342,6 +499344,7 @@
 0.0.0.0 w55c.net
 0.0.0.0 w5hni7cpkmpj.id.wasmer.app
 0.0.0.0 w5n7rl.ezbuyfast.com
+0.0.0.0 w5q.eu
 0.0.0.0 w5tm9z4am4.onrocket.site
 0.0.0.0 w6.hitbox.com
 0.0.0.0 w61.1piecemanga.com
@@ -514932,7 +514935,6 @@
 0.0.0.0 www.gesedol.top
 0.0.0.0 www.gestion-colocanza.shop
 0.0.0.0 www.gestioncolocanza.click
-0.0.0.0 www.gestroom.it
 0.0.0.0 www.get-avast.com
 0.0.0.0 www.get-derila.com
 0.0.0.0 www.get-express-vpn.com
@@ -536343,6 +536345,7 @@
 0.0.0.0 zbikraigua.duckdns.org
 0.0.0.0 zbiornik.com
 0.0.0.0 zblm3ohq7.moolin.ru
+0.0.0.0 zbvision.com
 0.0.0.0 zc.adswizz.com
 0.0.0.0 zc.tktookshop999.top
 0.0.0.0 zc.zeroredirect1.com
@@ -536998,6 +537001,7 @@
 0.0.0.0 zombieland.website
 0.0.0.0 zona-segura.viabcp.sa.com
 0.0.0.0 zona.dedspac.ru
+0.0.0.0 zonaah.co.uk
 0.0.0.0 zonar.dedspac.ru
 0.0.0.0 zonarivo.store
 0.0.0.0 zonawm.biz.popunder.ru
