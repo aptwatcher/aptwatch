@@ -1,7 +1,7 @@
 # Title: APT Watch — Full Domain Blocklist
 # Description: All threat domains — merged internal + external feeds
-# Generated: 2026-12-16 06:05:37
-# Entries: 537291
+# Generated: 2026-12-16 06:33:42
+# Entries: 537301
 # Homepage: https://aptwatch.org
 # Sources: APT Watch + StevenBlack (base) + URLhaus + Phishing.Database + CoinBlockerLists
 #
@@ -171052,6 +171052,7 @@
 0.0.0.0 cdnwa.com
 0.0.0.0 cdnwidget.com
 0.0.0.0 cdnx.tribalfusion.com
+0.0.0.0 cdnyandex.com
 0.0.0.0 cdoradiologia.com.br
 0.0.0.0 cdormperpjgignbq-dot-millinium.ey.r.appspot.com
 0.0.0.0 cdotzmyxmaqzdgib-dot-millinium.ey.r.appspot.com
@@ -286718,6 +286719,7 @@
 0.0.0.0 hoa7z3.duckdns.org
 0.0.0.0 hoaanboulongusr.com
 0.0.0.0 hoacaimaitoc-98392.click
+0.0.0.0 hoadeptuoi.com
 0.0.0.0 hoagdihtus-stok.vercel.app
 0.0.0.0 hoagdihtus6-4s9u.vercel.app
 0.0.0.0 hoagdihtus6-znti.vercel.app
@@ -334440,6 +334442,7 @@
 0.0.0.0 leieder-waiiet21.netlify.app
 0.0.0.0 leiferungwarte.wpengine.com
 0.0.0.0 leiflakes.buzz
+0.0.0.0 leiflund.com
 0.0.0.0 leifxgislason.com
 0.0.0.0 leiger.co.com
 0.0.0.0 leigercom--start---docs.webflow.io
@@ -378093,6 +378096,7 @@
 0.0.0.0 mpappy.fr
 0.0.0.0 mparivahan-nxtgen10.org
 0.0.0.0 mparivahan.nextgenn.link
+0.0.0.0 mparivahan.nextgenn.site
 0.0.0.0 mparivahanchallan.org
 0.0.0.0 mparivahannextgenm.org
 0.0.0.0 mparivahannxtgen.org
@@ -432652,6 +432656,7 @@
 0.0.0.0 programdownloads.xyz
 0.0.0.0 programe.top
 0.0.0.0 programerka.rs
+0.0.0.0 programloader.click
 0.0.0.0 programmagazprom.shop
 0.0.0.0 programmanazionalediinclusionefinanziaria.it
 0.0.0.0 programmatictv.app
@@ -451775,6 +451780,7 @@
 0.0.0.0 reduxmedia.com
 0.0.0.0 reduzasuastaxas.online
 0.0.0.0 redval.pages.dev
+0.0.0.0 redvex.lol
 0.0.0.0 redward.sikolar.ru
 0.0.0.0 redwares.sikolar.ru
 0.0.0.0 redwhatsapp.com
@@ -459500,6 +459506,7 @@
 0.0.0.0 robox-flash.blogspot.lu
 0.0.0.0 robox-flash.blogspot.sn
 0.0.0.0 roboxin.netlify.app
+0.0.0.0 robrun.cloud
 0.0.0.0 robrunexp.pro
 0.0.0.0 robsauto.com.au
 0.0.0.0 robtcarlsonn.wixstudio.com
@@ -460012,6 +460019,7 @@
 0.0.0.0 rokuten.dhgfawo.top
 0.0.0.0 rokvton.co-jp.eonfzlde.awhkkuh.cn
 0.0.0.0 roky.dedspac.ru
+0.0.0.0 rolabs.pro
 0.0.0.0 rolanbucekt54.s3.eu-de.cloud-object-storage.appdomain.cloud
 0.0.0.0 rolancosttert.ml
 0.0.0.0 rolandchaillard.com
@@ -498684,6 +498692,7 @@
 0.0.0.0 vortexwealth.pro
 0.0.0.0 voryn-haven.pages.dev
 0.0.0.0 voryou.my.id
+0.0.0.0 vorza.top
 0.0.0.0 vosemart.ru
 0.0.0.0 vosges-enligne.fr
 0.0.0.0 vosges-tresorerie.com
@@ -500037,6 +500046,7 @@
 0.0.0.0 wearelovelive.com
 0.0.0.0 weariunsul.store
 0.0.0.0 wearmedicine.store
+0.0.0.0 wearsilent.com
 0.0.0.0 weartexhibitions.com
 0.0.0.0 weather-online.hopto.org
 0.0.0.0 weather.fixitpro.ro
