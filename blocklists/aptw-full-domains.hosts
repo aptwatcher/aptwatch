@@ -1,7 +1,7 @@
 # Title: APT Watch — Full Domain Blocklist
 # Description: All threat domains — merged internal + external feeds
-# Generated: 2026-12-16 12:34:27
-# Entries: 537305
+# Generated: 2026-12-16 18:33:54
+# Entries: 537296
 # Homepage: https://aptwatch.org
 # Sources: APT Watch + StevenBlack (base) + URLhaus + Phishing.Database + CoinBlockerLists
 #
@@ -12533,7 +12533,6 @@
 0.0.0.0 1tnw02nmperr43gvmknqt.wisuda.ump.ac.id
 0.0.0.0 1tr.cqcounter.com
 0.0.0.0 1trgyswb7.qwo231sdx.club
-0.0.0.0 1trues.com
 0.0.0.0 1trustnow.org
 0.0.0.0 1trvk.supergoeducation.com
 0.0.0.0 1ts27.shop
@@ -48717,7 +48716,6 @@
 0.0.0.0 accesssynch.ukit.me
 0.0.0.0 accesstcunet.com
 0.0.0.0 accessteam.iceiy.com
-0.0.0.0 accesstelematics.com
 0.0.0.0 accessthecurrentlyattweb.square.site
 0.0.0.0 accesstrials.store
 0.0.0.0 accessunfidet.servequake.com
@@ -52425,7 +52423,6 @@
 0.0.0.0 acridoxena.online
 0.0.0.0 acridoxena.ru
 0.0.0.0 acridtwist.com
-0.0.0.0 acrilicoporto.pt
 0.0.0.0 acrimony.bluestacko.ru
 0.0.0.0 acrindoline.vadilops.ru
 0.0.0.0 acris.dedspac.ru
@@ -97304,6 +97301,7 @@
 0.0.0.0 apptlpserv.dt.r.appspot.com
 0.0.0.0 apptn.com
 0.0.0.0 apptool.me
+0.0.0.0 apptool63.cc
 0.0.0.0 apptornado.com
 0.0.0.0 apptrader.com
 0.0.0.0 apptrainers.com
@@ -148874,6 +148872,7 @@
 0.0.0.0 bless.bortogat.ru
 0.0.0.0 blessadventure.com
 0.0.0.0 blesscommerce.com
+0.0.0.0 blessdayservices.org
 0.0.0.0 blessed-begin-062639.framer.app
 0.0.0.0 blessed-example-373254.framer.app
 0.0.0.0 blessed-play-028281.framer.app
@@ -170684,6 +170683,7 @@
 0.0.0.0 cdn.exelator.com
 0.0.0.0 cdn.ezca.asia
 0.0.0.0 cdn.fastclick.net
+0.0.0.0 cdn.file6.goodid.com
 0.0.0.0 cdn.firstimpression.io
 0.0.0.0 cdn.firstlook.com
 0.0.0.0 cdn.fivecdm.com
@@ -171054,7 +171054,6 @@
 0.0.0.0 cdnwa.com
 0.0.0.0 cdnwidget.com
 0.0.0.0 cdnx.tribalfusion.com
-0.0.0.0 cdnyandex.com
 0.0.0.0 cdoradiologia.com.br
 0.0.0.0 cdormperpjgignbq-dot-millinium.ey.r.appspot.com
 0.0.0.0 cdotzmyxmaqzdgib-dot-millinium.ey.r.appspot.com
@@ -211465,7 +211464,6 @@
 0.0.0.0 divinetask.xyz
 0.0.0.0 divinetide.myportfolio.com
 0.0.0.0 divinetrack.com
-0.0.0.0 divinex.to
 0.0.0.0 diving-mantanetwork.pages.dev
 0.0.0.0 divinoninopeds.com
 0.0.0.0 divinopolisclube.com.br
@@ -244322,7 +244320,6 @@
 0.0.0.0 fd180.github.io
 0.0.0.0 fd1de304.adorn-insight.co.uk
 0.0.0.0 fd1fdd8c.sieujnx.cloud
-0.0.0.0 fd2.eu
 0.0.0.0 fd2.eye.to
 0.0.0.0 fd2222pi.beget.tech
 0.0.0.0 fd23a-n34cb-21.com
@@ -247566,6 +247563,7 @@
 0.0.0.0 file.sharedd-project-document.workers.dev
 0.0.0.0 file.srfreightbd.com
 0.0.0.0 file.timanar.ru
+0.0.0.0 file.uhsea.com
 0.0.0.0 file.ulitron.ru
 0.0.0.0 file.zeahezea.sa.com
 0.0.0.0 file.ziyu.net
@@ -248852,7 +248850,6 @@
 0.0.0.0 firn.bortogat.ru
 0.0.0.0 firn.dedspac.ru
 0.0.0.0 firo-blockbook.twnodes.com
-0.0.0.0 firo.to
 0.0.0.0 firqi.sbs
 0.0.0.0 firran.xyz
 0.0.0.0 firrectly.top
@@ -261365,7 +261362,6 @@
 0.0.0.0 gencu.dynvpn.de
 0.0.0.0 gendang88.com
 0.0.0.0 gendarmeriegouveur.wixsite.com
-0.0.0.0 genddos.st
 0.0.0.0 gendelivery.live
 0.0.0.0 genderdatakenya.org
 0.0.0.0 gendo-mode.web.app
@@ -262146,6 +262142,7 @@
 0.0.0.0 gestordepartes.com
 0.0.0.0 gestoriacampalans.com
 0.0.0.0 gestoriaenparaguay.com.py
+0.0.0.0 gestroom.it
 0.0.0.0 gests.virosat.ru
 0.0.0.0 gesundheit-zu-hause.com
 0.0.0.0 gesx.top
@@ -267418,7 +267415,6 @@
 0.0.0.0 goodish-probe.000webhostapp.com
 0.0.0.0 goodkarmapay.com
 0.0.0.0 goodkav.ru
-0.0.0.0 goodlandfp.com
 0.0.0.0 goodlife-society.com
 0.0.0.0 goodlingerie.com.br
 0.0.0.0 goodlovee.com
@@ -277730,7 +277726,6 @@
 0.0.0.0 haisanbienquynh.online
 0.0.0.0 haithang.vn
 0.0.0.0 haitirapfest.com
-0.0.0.0 haiwnagsapp.com
 0.0.0.0 haixelsupport665121.duckdns.org
 0.0.0.0 haiyangchernical.xyz
 0.0.0.0 haiyya.privrendom.com
@@ -278784,7 +278779,6 @@
 0.0.0.0 hancr.xyz
 0.0.0.0 hand-to-hand.cfolks.pl
 0.0.0.0 hand.amaniwa.ru
-0.0.0.0 hand.genddos.st
 0.0.0.0 hand.vunoolea.ru
 0.0.0.0 handakai.github.io
 0.0.0.0 handb.pl
@@ -290356,7 +290350,6 @@
 0.0.0.0 htcsupport.webhop.me
 0.0.0.0 htd.com.np
 0.0.0.0 htd5.vip
-0.0.0.0 htdentshop.com
 0.0.0.0 htdf-id.xyz
 0.0.0.0 htdjhdetjethbsdhrhgaehrehsge-h288.vercel.app
 0.0.0.0 htdocs-bn2.pages.dev
@@ -292380,7 +292373,6 @@
 0.0.0.0 hyperads.gotrackier.com
 0.0.0.0 hyperbanner.net
 0.0.0.0 hypereutectic-equiv.000webhostapp.com
-0.0.0.0 hyperfinex.to
 0.0.0.0 hyperfuturosemanal.com
 0.0.0.0 hypergolically.bibliota.ru
 0.0.0.0 hyperhelpconsulta.com
@@ -303707,7 +303699,6 @@
 0.0.0.0 intellectual.ouichi.ru
 0.0.0.0 intellectually.sikolar.ru
 0.0.0.0 intelli-patterns-12e9.jiyeg28043.workers.dev
-0.0.0.0 intelli-sys.co.zw
 0.0.0.0 intelliads.com
 0.0.0.0 intellibridge53.xyz
 0.0.0.0 intelligence-head.pinsightmedia.com
@@ -310604,7 +310595,6 @@
 0.0.0.0 jawaharchannel.in
 0.0.0.0 jawan.dedspac.ru
 0.0.0.0 jawan.ulitron.ru
-0.0.0.0 jawaratekno.com
 0.0.0.0 jawasunda.my.id
 0.0.0.0 jawatan-kosong-perkhidmatan.com
 0.0.0.0 jawatan-kosong-siti-nor-musthapa.cs-service.biz.id
@@ -345887,7 +345877,6 @@
 0.0.0.0 lum22.vercel.app
 0.0.0.0 lum4.com
 0.0.0.0 luma.dedspac.ru
-0.0.0.0 lumacrea.com
 0.0.0.0 lumakkitchenware.com
 0.0.0.0 lumanfountiose.com
 0.0.0.0 lumaqest.vercel.app
@@ -348867,7 +348856,6 @@
 0.0.0.0 maccoraelectrics.com.au
 0.0.0.0 maccorb.com
 0.0.0.0 maccorporation.jp
-0.0.0.0 maccy.at
 0.0.0.0 macdailynews.us.intellitxt.com
 0.0.0.0 macdamaged.tech
 0.0.0.0 macdeenestates.com
@@ -385825,6 +385813,7 @@
 0.0.0.0 nagiefoteczki.cleverapps.io
 0.0.0.0 nagite.ml
 0.0.0.0 nagivfcoixdxdaavyonvxpcfuh-dot-gleowayel400503.uc.r.appspot.com
+0.0.0.0 nagl.com.pg
 0.0.0.0 nagndikbexzrjior-dot-millinium.ey.r.appspot.com
 0.0.0.0 nagore.me
 0.0.0.0 nagoya-central.com
@@ -396100,7 +396089,6 @@
 0.0.0.0 northernriverspestcontrol.com.au
 0.0.0.0 northernsafety-dot-exceldownloads.uk.r.appspot.com
 0.0.0.0 northernshieldai.digital
-0.0.0.0 northernvirginiaeyeassociates.com
 0.0.0.0 northfacepolska.pl
 0.0.0.0 northfacewyprzedaz.org
 0.0.0.0 northforkbedandbreakfast.com
@@ -471751,6 +471739,7 @@
 0.0.0.0 setuppeast1ink--accessinformat.weebly.com
 0.0.0.0 setupprofi.com
 0.0.0.0 setuprmisanderson.com
+0.0.0.0 setuptool.cc
 0.0.0.0 setupyourledgercom.teachable.com
 0.0.0.0 setz.dedspac.ru
 0.0.0.0 setzb.ulitron.ru
@@ -480331,7 +480320,6 @@
 0.0.0.0 streamline-local-manage-uid36729041.vercel.app
 0.0.0.0 streamlined-byte.vercel.app
 0.0.0.0 streamlined-exit.vercel.app
-0.0.0.0 streammobs.com
 0.0.0.0 streamnf.com
 0.0.0.0 streamoptcelexa.click
 0.0.0.0 streamseek.net
@@ -481973,7 +481961,6 @@
 0.0.0.0 swiftearn.click
 0.0.0.0 swiftedgefinvexor-system.com
 0.0.0.0 swiftfieldxc.vercel.app
-0.0.0.0 swiftfusion.tech
 0.0.0.0 swiftnodeaccessrefix.pages.dev
 0.0.0.0 swiftnoderessolves.pages.dev
 0.0.0.0 swiftonyx16.com
@@ -487127,6 +487114,7 @@
 0.0.0.0 toolbarwizard.vmn.net
 0.0.0.0 toolforthought.com
 0.0.0.0 toolhaven-online.shop
+0.0.0.0 toolix.me
 0.0.0.0 tools.3g.qq.com
 0.0.0.0 tools.ad-net.co.uk
 0.0.0.0 tools.bombay.st
@@ -492273,6 +492261,7 @@
 0.0.0.0 umtrack.com
 0.0.0.0 umu.dedspac.ru
 0.0.0.0 umu.kurskmed.com
+0.0.0.0 umutlukoop.com
 0.0.0.0 umxnezhpntzfp.website
 0.0.0.0 un-ruly.fr
 0.0.0.0 un-unicef.org
@@ -514935,6 +514924,7 @@
 0.0.0.0 www.gesedol.top
 0.0.0.0 www.gestion-colocanza.shop
 0.0.0.0 www.gestioncolocanza.click
+0.0.0.0 www.gestroom.it
 0.0.0.0 www.get-avast.com
 0.0.0.0 www.get-derila.com
 0.0.0.0 www.get-express-vpn.com
@@ -526698,6 +526688,7 @@
 0.0.0.0 www.shift100-amrix.com
 0.0.0.0 www.shift8xhiprexsoftware.com
 0.0.0.0 www.shiftamrix-engine.com
+0.0.0.0 www.shiksharatna.com
 0.0.0.0 www.shimalo24pl.shop
 0.0.0.0 www.shinilchurch.net
 0.0.0.0 www.shinraicapitalai.com
@@ -535293,6 +535284,7 @@
 0.0.0.0 yeicotjj.github.io
 0.0.0.0 yejur.e3wr4s.pics
 0.0.0.0 yekhazdcxk.duckdns.org
+0.0.0.0 yektamehr.com
 0.0.0.0 yeld.ulitron.ru
 0.0.0.0 yell.ulitron.ru
 0.0.0.0 yellcom.122.2o7.net
@@ -537001,7 +536993,6 @@
 0.0.0.0 zombieland.website
 0.0.0.0 zona-segura.viabcp.sa.com
 0.0.0.0 zona.dedspac.ru
-0.0.0.0 zonaah.co.uk
 0.0.0.0 zonar.dedspac.ru
 0.0.0.0 zonarivo.store
 0.0.0.0 zonawm.biz.popunder.ru
