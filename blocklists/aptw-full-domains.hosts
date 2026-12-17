@@ -1,7 +1,7 @@
 # Title: APT Watch — Full Domain Blocklist
 # Description: All threat domains — merged internal + external feeds
-# Generated: 2026-12-17 12:34:06
-# Entries: 537313
+# Generated: 2026-12-17 18:33:54
+# Entries: 537322
 # Homepage: https://aptwatch.org
 # Sources: APT Watch + StevenBlack (base) + URLhaus + Phishing.Database + CoinBlockerLists
 #
@@ -47780,7 +47780,6 @@
 0.0.0.0 acc.fb-com-5502800678.ivemab.com
 0.0.0.0 acc.gugeyxiang.top
 0.0.0.0 acc.inkneldi.co
-0.0.0.0 acc.jiangsujiaxue.com
 0.0.0.0 acc.ount-ref08.com
 0.0.0.0 acc.poi.reskap.45-134-173-72.cprapid.com
 0.0.0.0 acc.poste.lt.35-180-127-233.cprapid.com
@@ -74968,7 +74967,6 @@
 0.0.0.0 alternatifklinik.com
 0.0.0.0 alternativ-lernen.de
 0.0.0.0 alternativaletrasenumeros.com.br
-0.0.0.0 alternativas.ru
 0.0.0.0 alternative-acces.xyz
 0.0.0.0 alternative-online.xyz
 0.0.0.0 alternative.tallyelhyani.info
@@ -170683,7 +170681,6 @@
 0.0.0.0 cdn.exelator.com
 0.0.0.0 cdn.ezca.asia
 0.0.0.0 cdn.fastclick.net
-0.0.0.0 cdn.file6.goodid.com
 0.0.0.0 cdn.firstimpression.io
 0.0.0.0 cdn.firstlook.com
 0.0.0.0 cdn.fivecdm.com
@@ -215478,6 +215475,7 @@
 0.0.0.0 download.htsoft.vn
 0.0.0.0 download.imtokenpro.net
 0.0.0.0 download.inboxace.com
+0.0.0.0 download.kaobeitu.com
 0.0.0.0 download.logins.online
 0.0.0.0 download.mclick.mobi
 0.0.0.0 download.pdf00.cn
@@ -267424,6 +267422,7 @@
 0.0.0.0 goodish-probe.000webhostapp.com
 0.0.0.0 goodkarmapay.com
 0.0.0.0 goodkav.ru
+0.0.0.0 goodlandfp.com
 0.0.0.0 goodlife-society.com
 0.0.0.0 goodlingerie.com.br
 0.0.0.0 goodlovee.com
@@ -277735,6 +277734,7 @@
 0.0.0.0 haisanbienquynh.online
 0.0.0.0 haithang.vn
 0.0.0.0 haitirapfest.com
+0.0.0.0 haiwnagsapp.com
 0.0.0.0 haixelsupport665121.duckdns.org
 0.0.0.0 haiyangchernical.xyz
 0.0.0.0 haiyya.privrendom.com
@@ -280359,7 +280359,6 @@
 0.0.0.0 head.ulitron.ru
 0.0.0.0 headabovetherim.com
 0.0.0.0 headachee.co.vu
-0.0.0.0 headbots.team
 0.0.0.0 headereditorpro.com
 0.0.0.0 headerscekilisburadacamp.net
 0.0.0.0 headersmicrosofgtas.b-cdn.net
@@ -355799,7 +355798,6 @@
 0.0.0.0 maluenda.org
 0.0.0.0 malunkii.peyzazh-zmahannya.mom
 0.0.0.0 maluonlinedig.com
-0.0.0.0 malupieng.com.br
 0.0.0.0 malva.virosat.ru
 0.0.0.0 malvealbor.store
 0.0.0.0 malvim.net
@@ -378706,6 +378704,7 @@
 0.0.0.0 mse.com.pk
 0.0.0.0 msealinomae.ordnfhiumnsetelivhorthu.link
 0.0.0.0 msec.dedspac.ru
+0.0.0.0 msedge.vg
 0.0.0.0 msend.microad.jp
 0.0.0.0 msenterprisesignonline.com
 0.0.0.0 msenterpriseverifysecure.glitch.me
@@ -380512,6 +380511,7 @@
 0.0.0.0 multiresollvedapp.pages.dev
 0.0.0.0 multiresolveapp.pages.dev
 0.0.0.0 multirestoreauth.pages.dev
+0.0.0.0 multiroblox.my
 0.0.0.0 multiscalingdeclou.pages.dev
 0.0.0.0 multisellerdemo.arraybricks.com
 0.0.0.0 multiservicios.jmingenieriayservicios.com
@@ -429001,7 +429001,6 @@
 0.0.0.0 powerprecinct.com.au
 0.0.0.0 powerrunicevent.com
 0.0.0.0 powersfully.com
-0.0.0.0 powershell-storage.vg
 0.0.0.0 powershell.noogousto.dev
 0.0.0.0 powershell.traibiru.world
 0.0.0.0 powersite.nl
@@ -449390,7 +449389,9 @@
 0.0.0.0 rbxmd1.netlify.app
 0.0.0.0 rbxmodapk.com
 0.0.0.0 rbxmulti.at
+0.0.0.0 rbxmulti.xyz
 0.0.0.0 rbxnexus.pro
+0.0.0.0 rbxo.net
 0.0.0.0 rbxtool.me
 0.0.0.0 rbxtools.kg
 0.0.0.0 rbxtools.to
@@ -459365,6 +459366,7 @@
 0.0.0.0 roblevalorio.store
 0.0.0.0 robllllrey.netlify.app
 0.0.0.0 roblnhoodservform.nicegetfirs.info
+0.0.0.0 roblocl.pro
 0.0.0.0 roblolox.000webhostapp.com
 0.0.0.0 roblotx.com
 0.0.0.0 roblox-3e6.pages.dev
@@ -462900,6 +462902,7 @@
 0.0.0.0 runecpower.com
 0.0.0.0 runed.dedspac.ru
 0.0.0.0 runelie.net
+0.0.0.0 runelight.net
 0.0.0.0 runelite.cc
 0.0.0.0 runelitepluginhub.net
 0.0.0.0 runeliteplus.net
@@ -471910,6 +471913,7 @@
 0.0.0.0 sgh.eea.mytemp.website
 0.0.0.0 sgin12-dhl.mdbgo.io
 0.0.0.0 sgin9-alibaba.mdbgo.io
+0.0.0.0 sgivertise.xyz
 0.0.0.0 sgjzvxxu5g5kd3p.moolin.ru
 0.0.0.0 sgkb-service.secppmerchge.my
 0.0.0.0 sgluco.shop
@@ -478944,7 +478948,6 @@
 0.0.0.0 static.target2sell.com
 0.0.0.0 static.tebrand.asia
 0.0.0.0 static.tebrand.vn
-0.0.0.0 static.topxgun.com
 0.0.0.0 static.track.omguk.com
 0.0.0.0 static.trackedweb.net
 0.0.0.0 static.tracking202.com
@@ -479601,6 +479604,7 @@
 0.0.0.0 stellarisa.online
 0.0.0.0 stellarisa.ru
 0.0.0.0 stellarium.fr
+0.0.0.0 stellaspicy.org
 0.0.0.0 stemboastfulrattle.com
 0.0.0.0 stemcommunity.cfd
 0.0.0.0 stemcomnunty.cfd
@@ -480342,6 +480346,7 @@
 0.0.0.0 streamline-local-manage-uid36729041.vercel.app
 0.0.0.0 streamlined-byte.vercel.app
 0.0.0.0 streamlined-exit.vercel.app
+0.0.0.0 streammobs.com
 0.0.0.0 streamnf.com
 0.0.0.0 streamoptcelexa.click
 0.0.0.0 streamseek.net
@@ -481014,6 +481019,7 @@
 0.0.0.0 sundaram26.github.io
 0.0.0.0 sundaysky-partners.tremorhub.com
 0.0.0.0 sundaysky-sync-us.teads.tv
+0.0.0.0 sunderleague.com
 0.0.0.0 sundryparallax.com
 0.0.0.0 sune.ulitron.ru
 0.0.0.0 sunerlypl.myshopify.com
@@ -485538,6 +485544,7 @@
 0.0.0.0 themeridianforgegpt.org
 0.0.0.0 themessagingco.sk
 0.0.0.0 themexp.org
+0.0.0.0 themiamicarwash.com
 0.0.0.0 themilgroup.com
 0.0.0.0 themillionaireinpjs.net
 0.0.0.0 themis-node.pages.dev
@@ -487522,6 +487529,7 @@
 0.0.0.0 tpg-wswhatsapp.cc
 0.0.0.0 tpmedia.online
 0.0.0.0 tpo-yu.xyz
+0.0.0.0 tpp.om-stock.com
 0.0.0.0 tpr.moolin.ru
 0.0.0.0 tps-wlb-uswest.dvgtm.akadns.net
 0.0.0.0 tps.doubleverify.com
@@ -493684,7 +493692,6 @@
 0.0.0.0 useremailxfiniitymail.weebly.com
 0.0.0.0 userfacebook.ddns.net
 0.0.0.0 userflows.ingest.crittercism.com
-0.0.0.0 userhubaccount.com
 0.0.0.0 usermatch.krxd.net
 0.0.0.0 usermatch.targeting.unrulymedia.com
 0.0.0.0 username.business-minagne.com
@@ -514943,7 +514950,6 @@
 0.0.0.0 www.gesedol.top
 0.0.0.0 www.gestion-colocanza.shop
 0.0.0.0 www.gestioncolocanza.click
-0.0.0.0 www.gestroom.it
 0.0.0.0 www.get-avast.com
 0.0.0.0 www.get-derila.com
 0.0.0.0 www.get-express-vpn.com
@@ -526055,6 +526061,7 @@
 0.0.0.0 www.runaddict.pl
 0.0.0.0 www.rundavexilo.shop
 0.0.0.0 www.rundevexassets.com
+0.0.0.0 www.runeliteplus.net
 0.0.0.0 www.rungkimloc.store
 0.0.0.0 www.rungtailac.digital
 0.0.0.0 www.ruscetrans.casa
@@ -526824,6 +526831,7 @@
 0.0.0.0 www.sillagevalsonde.net
 0.0.0.0 www.silnainvestmin.digital
 0.0.0.0 www.silny-fondex.online
+0.0.0.0 www.silver-hubdachwohnwagen.de
 0.0.0.0 www.silveragesoftware.com
 0.0.0.0 www.silverboxcreativestudio.com
 0.0.0.0 www.silverbrook.cyou
@@ -535302,6 +535310,7 @@
 0.0.0.0 yeicotjj.github.io
 0.0.0.0 yejur.e3wr4s.pics
 0.0.0.0 yekhazdcxk.duckdns.org
+0.0.0.0 yektamehr.com
 0.0.0.0 yeld.ulitron.ru
 0.0.0.0 yell.ulitron.ru
 0.0.0.0 yellcom.122.2o7.net
