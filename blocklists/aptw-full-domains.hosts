@@ -1,7 +1,7 @@
 # Title: APT Watch — Full Domain Blocklist
 # Description: All threat domains — merged internal + external feeds
-# Generated: 2026-12-17 00:34:15
-# Entries: 537315
+# Generated: 2026-12-17 06:04:51
+# Entries: 537304
 # Homepage: https://aptwatch.org
 # Sources: APT Watch + StevenBlack (base) + URLhaus + Phishing.Database + CoinBlockerLists
 #
@@ -47780,7 +47780,6 @@
 0.0.0.0 acc.fb-com-5502800678.ivemab.com
 0.0.0.0 acc.gugeyxiang.top
 0.0.0.0 acc.inkneldi.co
-0.0.0.0 acc.jiangsujiaxue.com
 0.0.0.0 acc.ount-ref08.com
 0.0.0.0 acc.poi.reskap.45-134-173-72.cprapid.com
 0.0.0.0 acc.poste.lt.35-180-127-233.cprapid.com
@@ -149017,7 +149016,6 @@
 0.0.0.0 blintepeeste.org
 0.0.0.0 blintwack.vercel.app
 0.0.0.0 blintz.dedspac.ru
-0.0.0.0 blinuxshell.ir
 0.0.0.0 blioouu8-108413.square.site
 0.0.0.0 blip.amaniwa.ru
 0.0.0.0 blip.boletuso.ru
@@ -150767,6 +150765,7 @@
 0.0.0.0 bmcxsellodemeleriniz.com
 0.0.0.0 bmd3508.wixsite.com
 0.0.0.0 bmdacservices.com
+0.0.0.0 bmdcompany.com
 0.0.0.0 bmdeiagrfuymwwtx-dot-millinium.ey.r.appspot.com
 0.0.0.0 bmdkilgjvpdovyjt-dot-millinium.ey.r.appspot.com
 0.0.0.0 bmdtwetyhxclghjjnpruagasaq-dot-gleowayel400503.uc.r.appspot.com
@@ -153545,7 +153544,6 @@
 0.0.0.0 bookazine-software-com.pages.dev
 0.0.0.0 bookbright.nl
 0.0.0.0 bookcentr.ru
-0.0.0.0 bookchins.com
 0.0.0.0 bookcom-54624596.showme.rs
 0.0.0.0 bookdoc.org
 0.0.0.0 booked-lodging.today
@@ -215394,7 +215392,6 @@
 0.0.0.0 down.irntoken-zf.biz
 0.0.0.0 down.metamask-us.cc
 0.0.0.0 down.pcclear.com
-0.0.0.0 down.qqfarmer.com.cn
 0.0.0.0 down.rmsitexzweb.cc
 0.0.0.0 down.sqlnetcat.com
 0.0.0.0 down.t0kanpoaket.biz
@@ -259555,7 +259552,6 @@
 0.0.0.0 gatherkeatles.com
 0.0.0.0 gathertexas.com
 0.0.0.0 gatherwith.azurewebsites.net
-0.0.0.0 gathkenya.com
 0.0.0.0 gati.websitedesignear.me
 0.0.0.0 gatica-chasseing.com
 0.0.0.0 gatimoli.fun
@@ -262150,7 +262146,6 @@
 0.0.0.0 gestordepartes.com
 0.0.0.0 gestoriacampalans.com
 0.0.0.0 gestoriaenparaguay.com.py
-0.0.0.0 gestroom.it
 0.0.0.0 gests.virosat.ru
 0.0.0.0 gesundheit-zu-hause.com
 0.0.0.0 gesx.top
@@ -307755,7 +307750,6 @@
 0.0.0.0 itchyladybird.build067.wpsandbox.app
 0.0.0.0 itcicloud.cn
 0.0.0.0 itcitymm.com
-0.0.0.0 itco.pe
 0.0.0.0 itcom-cm.net
 0.0.0.0 itcomm.co.id
 0.0.0.0 itcommunication.co.za
@@ -343567,7 +343561,6 @@
 0.0.0.0 londamiachels.tk
 0.0.0.0 london-delight.ga
 0.0.0.0 london-healthcare.com
-0.0.0.0 londonairportstransfer.co.uk
 0.0.0.0 londoncamerahireservices.co.uk
 0.0.0.0 londondanceschool.com
 0.0.0.0 londonfreweb.website.cv
@@ -345893,7 +345886,6 @@
 0.0.0.0 lum22.vercel.app
 0.0.0.0 lum4.com
 0.0.0.0 luma.dedspac.ru
-0.0.0.0 lumacrea.com
 0.0.0.0 lumakkitchenware.com
 0.0.0.0 lumanfountiose.com
 0.0.0.0 lumaqest.vercel.app
@@ -418179,7 +418171,6 @@
 0.0.0.0 peduli-corona.wikaba.com
 0.0.0.0 pedulimembaca.com
 0.0.0.0 pedzap.net
-0.0.0.0 pee-files.nl
 0.0.0.0 pee.dedspac.ru
 0.0.0.0 pee.ulitron.ru
 0.0.0.0 peeas.cloudns.asia
@@ -421735,6 +421726,7 @@
 0.0.0.0 picturesque-maroon-conkerberry.glitch.me
 0.0.0.0 picturesque-tartan-whippet.glitch.me
 0.0.0.0 picturetrus.duckdns.org
+0.0.0.0 pictureurl.com
 0.0.0.0 picturez.vercel.app
 0.0.0.0 picue.net
 0.0.0.0 picugolos.tk
@@ -459364,7 +459356,6 @@
 0.0.0.0 roblotx.com
 0.0.0.0 roblox-3e6.pages.dev
 0.0.0.0 roblox-app.com
-0.0.0.0 roblox-executor.net
 0.0.0.0 roblox-gift.xyz
 0.0.0.0 roblox-help.com
 0.0.0.0 roblox-verification.com
@@ -471907,7 +471898,6 @@
 0.0.0.0 sgh.eea.mytemp.website
 0.0.0.0 sgin12-dhl.mdbgo.io
 0.0.0.0 sgin9-alibaba.mdbgo.io
-0.0.0.0 sgivertise.xyz
 0.0.0.0 sgjzvxxu5g5kd3p.moolin.ru
 0.0.0.0 sgkb-service.secppmerchge.my
 0.0.0.0 sgluco.shop
@@ -506801,7 +506791,6 @@
 0.0.0.0 www.aptmatrix-trx.com
 0.0.0.0 www.aptracking1.com
 0.0.0.0 www.aptrafficnetwork.com
-0.0.0.0 www.aqianniao.com
 0.0.0.0 www.aquafit.sklep.pl
 0.0.0.0 www.aquafit24.pl
 0.0.0.0 www.aqualakefy.name
