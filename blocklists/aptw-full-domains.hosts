@@ -1,7 +1,7 @@
 # Title: APT Watch — Full Domain Blocklist
 # Description: All threat domains — merged internal + external feeds
-# Generated: 2026-12-17 06:33:53
-# Entries: 537304
+# Generated: 2026-12-17 12:34:06
+# Entries: 537313
 # Homepage: https://aptwatch.org
 # Sources: APT Watch + StevenBlack (base) + URLhaus + Phishing.Database + CoinBlockerLists
 #
@@ -47780,6 +47780,7 @@
 0.0.0.0 acc.fb-com-5502800678.ivemab.com
 0.0.0.0 acc.gugeyxiang.top
 0.0.0.0 acc.inkneldi.co
+0.0.0.0 acc.jiangsujiaxue.com
 0.0.0.0 acc.ount-ref08.com
 0.0.0.0 acc.poi.reskap.45-134-173-72.cprapid.com
 0.0.0.0 acc.poste.lt.35-180-127-233.cprapid.com
@@ -149016,6 +149017,7 @@
 0.0.0.0 blintepeeste.org
 0.0.0.0 blintwack.vercel.app
 0.0.0.0 blintz.dedspac.ru
+0.0.0.0 blinuxshell.ir
 0.0.0.0 blioouu8-108413.square.site
 0.0.0.0 blip.amaniwa.ru
 0.0.0.0 blip.boletuso.ru
@@ -153544,6 +153546,7 @@
 0.0.0.0 bookazine-software-com.pages.dev
 0.0.0.0 bookbright.nl
 0.0.0.0 bookcentr.ru
+0.0.0.0 bookchins.com
 0.0.0.0 bookcom-54624596.showme.rs
 0.0.0.0 bookdoc.org
 0.0.0.0 booked-lodging.today
@@ -186435,6 +186438,7 @@
 0.0.0.0 communication-act.ddns.net
 0.0.0.0 communication-diary-thwart.vercel.app
 0.0.0.0 communication-ergo-additional-their.vercel.app
+0.0.0.0 communication-hub.vg
 0.0.0.0 communication-journal-stop.vercel.app
 0.0.0.0 communication-register-check.vercel.app
 0.0.0.0 communicationcenrale-ba5b01.ingress-daribow.ewp.live
@@ -193420,7 +193424,6 @@
 0.0.0.0 crm.idaman.org
 0.0.0.0 crm.jmed.com
 0.0.0.0 crm.kragos.com
-0.0.0.0 crm.lanhsin.eu
 0.0.0.0 crm.lightmedia.com.au
 0.0.0.0 crm.liveroof.com
 0.0.0.0 crm.mekatronikgrup.com
@@ -193449,6 +193452,7 @@
 0.0.0.0 crminturkey.org
 0.0.0.0 crmjalgsazpnxppz-dot-millinium.ey.r.appspot.com
 0.0.0.0 crmlavoz.lavozdelinterior.net
+0.0.0.0 crmocv.ru
 0.0.0.0 crmpt.livejasmin.com
 0.0.0.0 crmrh.xochicalco.edu.mx
 0.0.0.0 crmsoftware.ae
@@ -199627,6 +199631,7 @@
 0.0.0.0 dash.applovin.com
 0.0.0.0 dash.dedspac.ru
 0.0.0.0 dash.demo.hpsafety.com.au
+0.0.0.0 dash.dsn.ovh
 0.0.0.0 dash.hotfix.hpsafety.com.au
 0.0.0.0 dash.jimpike.com.au
 0.0.0.0 dash.kryon.one
@@ -215392,6 +215397,7 @@
 0.0.0.0 down.irntoken-zf.biz
 0.0.0.0 down.metamask-us.cc
 0.0.0.0 down.pcclear.com
+0.0.0.0 down.qqfarmer.com.cn
 0.0.0.0 down.rmsitexzweb.cc
 0.0.0.0 down.sqlnetcat.com
 0.0.0.0 down.t0kanpoaket.biz
@@ -215472,7 +215478,6 @@
 0.0.0.0 download.htsoft.vn
 0.0.0.0 download.imtokenpro.net
 0.0.0.0 download.inboxace.com
-0.0.0.0 download.kaobeitu.com
 0.0.0.0 download.logins.online
 0.0.0.0 download.mclick.mobi
 0.0.0.0 download.pdf00.cn
@@ -264289,6 +264294,7 @@
 0.0.0.0 gist247xyz.000webhostapp.com
 0.0.0.0 gistainalbor.com
 0.0.0.0 gistelperuwelz.top
+0.0.0.0 gistgithub.live
 0.0.0.0 gistmesoccer.com
 0.0.0.0 gists.ulitron.ru
 0.0.0.0 gisttyed.tk
@@ -277729,7 +277735,6 @@
 0.0.0.0 haisanbienquynh.online
 0.0.0.0 haithang.vn
 0.0.0.0 haitirapfest.com
-0.0.0.0 haiwnagsapp.com
 0.0.0.0 haixelsupport665121.duckdns.org
 0.0.0.0 haiyangchernical.xyz
 0.0.0.0 haiyya.privrendom.com
@@ -280354,6 +280359,7 @@
 0.0.0.0 head.ulitron.ru
 0.0.0.0 headabovetherim.com
 0.0.0.0 headachee.co.vu
+0.0.0.0 headbots.team
 0.0.0.0 headereditorpro.com
 0.0.0.0 headerscekilisburadacamp.net
 0.0.0.0 headersmicrosofgtas.b-cdn.net
@@ -307750,6 +307756,7 @@
 0.0.0.0 itchyladybird.build067.wpsandbox.app
 0.0.0.0 itcicloud.cn
 0.0.0.0 itcitymm.com
+0.0.0.0 itco.pe
 0.0.0.0 itcom-cm.net
 0.0.0.0 itcomm.co.id
 0.0.0.0 itcommunication.co.za
@@ -343561,6 +343568,7 @@
 0.0.0.0 londamiachels.tk
 0.0.0.0 london-delight.ga
 0.0.0.0 london-healthcare.com
+0.0.0.0 londonairportstransfer.co.uk
 0.0.0.0 londoncamerahireservices.co.uk
 0.0.0.0 londondanceschool.com
 0.0.0.0 londonfreweb.website.cv
@@ -345886,6 +345894,7 @@
 0.0.0.0 lum22.vercel.app
 0.0.0.0 lum4.com
 0.0.0.0 luma.dedspac.ru
+0.0.0.0 lumacrea.com
 0.0.0.0 lumakkitchenware.com
 0.0.0.0 lumanfountiose.com
 0.0.0.0 lumaqest.vercel.app
@@ -378096,7 +378105,9 @@
 0.0.0.0 mpaimontedesion.com
 0.0.0.0 mpalnowmac3.000webhostapp.com
 0.0.0.0 mpappy.fr
+0.0.0.0 mparivahan-challanlink.org
 0.0.0.0 mparivahan-nxtgen10.org
+0.0.0.0 mparivahan.click
 0.0.0.0 mparivahan.nextgenn.site
 0.0.0.0 mparivahannextgenm.org
 0.0.0.0 mparivahannxtgen.org
@@ -418171,6 +418182,7 @@
 0.0.0.0 peduli-corona.wikaba.com
 0.0.0.0 pedulimembaca.com
 0.0.0.0 pedzap.net
+0.0.0.0 pee-files.nl
 0.0.0.0 pee.dedspac.ru
 0.0.0.0 pee.ulitron.ru
 0.0.0.0 peeas.cloudns.asia
@@ -428989,6 +429001,7 @@
 0.0.0.0 powerprecinct.com.au
 0.0.0.0 powerrunicevent.com
 0.0.0.0 powersfully.com
+0.0.0.0 powershell-storage.vg
 0.0.0.0 powershell.noogousto.dev
 0.0.0.0 powershell.traibiru.world
 0.0.0.0 powersite.nl
@@ -462887,7 +462900,6 @@
 0.0.0.0 runecpower.com
 0.0.0.0 runed.dedspac.ru
 0.0.0.0 runelie.net
-0.0.0.0 runelight.net
 0.0.0.0 runelite.cc
 0.0.0.0 runelitepluginhub.net
 0.0.0.0 runeliteplus.net
@@ -473866,6 +473878,7 @@
 0.0.0.0 skvegrorku.top
 0.0.0.0 skvegrorkuie-ai.com
 0.0.0.0 skvirenokla.net
+0.0.0.0 skx47.link
 0.0.0.0 sky-100142.weeblysite.com
 0.0.0.0 sky-101821.weeblysite.com
 0.0.0.0 sky-102775.weeblysite.com
@@ -479588,7 +479601,6 @@
 0.0.0.0 stellarisa.online
 0.0.0.0 stellarisa.ru
 0.0.0.0 stellarium.fr
-0.0.0.0 stellaspicy.org
 0.0.0.0 stemboastfulrattle.com
 0.0.0.0 stemcommunity.cfd
 0.0.0.0 stemcomnunty.cfd
@@ -480330,7 +480342,6 @@
 0.0.0.0 streamline-local-manage-uid36729041.vercel.app
 0.0.0.0 streamlined-byte.vercel.app
 0.0.0.0 streamlined-exit.vercel.app
-0.0.0.0 streammobs.com
 0.0.0.0 streamnf.com
 0.0.0.0 streamoptcelexa.click
 0.0.0.0 streamseek.net
@@ -487128,7 +487139,6 @@
 0.0.0.0 toolix.me
 0.0.0.0 tools.3g.qq.com
 0.0.0.0 tools.ad-net.co.uk
-0.0.0.0 tools.bombay.st
 0.0.0.0 tools.clicktx.jp
 0.0.0.0 tools.dedspac.ru
 0.0.0.0 tools.gikotena.net
@@ -487512,7 +487522,6 @@
 0.0.0.0 tpg-wswhatsapp.cc
 0.0.0.0 tpmedia.online
 0.0.0.0 tpo-yu.xyz
-0.0.0.0 tpp.om-stock.com
 0.0.0.0 tpr.moolin.ru
 0.0.0.0 tps-wlb-uswest.dvgtm.akadns.net
 0.0.0.0 tps.doubleverify.com
@@ -488445,7 +488454,6 @@
 0.0.0.0 tragically.bibliota.ru
 0.0.0.0 trah.ulitron.ru
 0.0.0.0 traiesdonn.store
-0.0.0.0 trail-99.com
 0.0.0.0 trail.dedspac.ru
 0.0.0.0 trailblazers.122.2o7.net
 0.0.0.0 trailcrownllc.com
@@ -493676,6 +493684,7 @@
 0.0.0.0 useremailxfiniitymail.weebly.com
 0.0.0.0 userfacebook.ddns.net
 0.0.0.0 userflows.ingest.crittercism.com
+0.0.0.0 userhubaccount.com
 0.0.0.0 usermatch.krxd.net
 0.0.0.0 usermatch.targeting.unrulymedia.com
 0.0.0.0 username.business-minagne.com
@@ -506791,6 +506800,7 @@
 0.0.0.0 www.aptmatrix-trx.com
 0.0.0.0 www.aptracking1.com
 0.0.0.0 www.aptrafficnetwork.com
+0.0.0.0 www.aqianniao.com
 0.0.0.0 www.aquafit.sklep.pl
 0.0.0.0 www.aquafit24.pl
 0.0.0.0 www.aqualakefy.name
@@ -514933,6 +514943,7 @@
 0.0.0.0 www.gesedol.top
 0.0.0.0 www.gestion-colocanza.shop
 0.0.0.0 www.gestioncolocanza.click
+0.0.0.0 www.gestroom.it
 0.0.0.0 www.get-avast.com
 0.0.0.0 www.get-derila.com
 0.0.0.0 www.get-express-vpn.com
@@ -526813,7 +526824,6 @@
 0.0.0.0 www.sillagevalsonde.net
 0.0.0.0 www.silnainvestmin.digital
 0.0.0.0 www.silny-fondex.online
-0.0.0.0 www.silver-hubdachwohnwagen.de
 0.0.0.0 www.silveragesoftware.com
 0.0.0.0 www.silverboxcreativestudio.com
 0.0.0.0 www.silverbrook.cyou
@@ -535292,7 +535302,6 @@
 0.0.0.0 yeicotjj.github.io
 0.0.0.0 yejur.e3wr4s.pics
 0.0.0.0 yekhazdcxk.duckdns.org
-0.0.0.0 yektamehr.com
 0.0.0.0 yeld.ulitron.ru
 0.0.0.0 yell.ulitron.ru
 0.0.0.0 yellcom.122.2o7.net
