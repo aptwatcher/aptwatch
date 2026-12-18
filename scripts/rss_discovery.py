@@ -318,6 +318,9 @@ HTML_META_RE = {
     "published": re.compile(r'(?:property|name)="(?:article:published_time|published_time|publish_date|date)"\s+content="([^"]+)"', re.I),
     "published_alt": re.compile(r'content="([^"]+)"\s+(?:property|name)="(?:article:published_time|published_time)"', re.I),
     "published_gcp": re.compile(r'name="track-metadata-page_first_published"\s+content="([^"]+)"', re.I),
+    # JSON-LD fallback (added 2026-12-15): Group-IB and Intel 471 articles carry no
+    # article:published_time meta, only a schema.org "datePublished".
+    "published_jsonld": re.compile(r'"datePublished"\s*:\s*"([^"]+)"'),
     "title": re.compile(r'(?:property|name)="og:title"\s+content="([^"]+)"', re.I),
     "title_alt": re.compile(r"<title[^>]*>([^<]+)</title>", re.I),
     "desc": re.compile(r'(?:property|name)="(?:og:description|description)"\s+content="([^"]+)"', re.I),
@@ -341,7 +344,8 @@ def parse_html_index(body: str, url_pattern: str, user_agent: str, max_articles:
         head = art[:600000]  # Google Cloud pages carry ~500 KB of inline script before the metas
         title = (HTML_META_RE["title"].search(head) or HTML_META_RE["title_alt"].search(head))
         pub = (HTML_META_RE["published"].search(head) or HTML_META_RE["published_alt"].search(head)
-               or HTML_META_RE["published_gcp"].search(head))
+               or HTML_META_RE["published_gcp"].search(head)
+               or HTML_META_RE["published_jsonld"].search(head))
         desc = HTML_META_RE["desc"].search(head)
         entries.append({
             "title": html.unescape(title.group(1).strip()) if title else u,
