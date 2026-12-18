@@ -1,7 +1,7 @@
 # Title: APT Watch — Full Domain Blocklist
 # Description: All threat domains — merged internal + external feeds
-# Generated: 2026-12-18 06:34:18
-# Entries: 538645
+# Generated: 2026-12-18 12:34:11
+# Entries: 538653
 # Homepage: https://aptwatch.org
 # Sources: APT Watch + StevenBlack (base) + URLhaus + Phishing.Database + CoinBlockerLists
 #
@@ -41071,7 +41071,6 @@
 0.0.0.0 a.smg-berntung.web.id
 0.0.0.0 a.sorawo.ru
 0.0.0.0 a.spolecznosci.net
-0.0.0.0 a.squareupmessaging.com
 0.0.0.0 a.ss34.on9mail.com
 0.0.0.0 a.sspl.com.au
 0.0.0.0 a.stat.xiaomi.com
@@ -47719,6 +47718,7 @@
 0.0.0.0 acc.fb-com-5502800678.ivemab.com
 0.0.0.0 acc.gugeyxiang.top
 0.0.0.0 acc.inkneldi.co
+0.0.0.0 acc.jiangsujiaxue.com
 0.0.0.0 acc.ount-ref08.com
 0.0.0.0 acc.poi.reskap.45-134-173-72.cprapid.com
 0.0.0.0 acc.poste.lt.35-180-127-233.cprapid.com
@@ -164506,6 +164506,7 @@
 0.0.0.0 c2.hostcon.st
 0.0.0.0 c2.hustorla.ru
 0.0.0.0 c2.l.qq.com
+0.0.0.0 c2.mc-live.online
 0.0.0.0 c2.outster.com
 0.0.0.0 c2.popads.net
 0.0.0.0 c2.qbk1.com
@@ -164513,6 +164514,7 @@
 0.0.0.0 c2.somalisounds.com
 0.0.0.0 c2.statcounter.com
 0.0.0.0 c2.taboola.com
+0.0.0.0 c2.taunahi.sbs
 0.0.0.0 c2.tentaculos.net
 0.0.0.0 c2.thecounter.de
 0.0.0.0 c2.tralalarkefe.com
@@ -166073,7 +166075,6 @@
 0.0.0.0 cambodiaharvest2.sovanntong.com
 0.0.0.0 cambodiakhmerpornvideo.vvipwww.com
 0.0.0.0 cambodiaporncinemakhmer.vvipwww.com
-0.0.0.0 cambodiatouristservice.com
 0.0.0.0 cambodiatraining.com
 0.0.0.0 cambojaporheranca.com.br
 0.0.0.0 cambonanza.com
@@ -170696,6 +170697,7 @@
 0.0.0.0 cdn.exelator.com
 0.0.0.0 cdn.ezca.asia
 0.0.0.0 cdn.fastclick.net
+0.0.0.0 cdn.file6.goodid.com
 0.0.0.0 cdn.firstimpression.io
 0.0.0.0 cdn.firstlook.com
 0.0.0.0 cdn.fivecdm.com
@@ -175502,6 +175504,7 @@
 0.0.0.0 chi.bortogat.ru
 0.0.0.0 chi.elitoras.ru
 0.0.0.0 chi.hilotras.ru
+0.0.0.0 chi.or.kr
 0.0.0.0 chi.outbrain.com
 0.0.0.0 chi.ulitron.ru
 0.0.0.0 chi.vadilops.ru
@@ -215566,6 +215569,7 @@
 0.0.0.0 download.htsoft.vn
 0.0.0.0 download.imtokenpro.net
 0.0.0.0 download.inboxace.com
+0.0.0.0 download.kaobeitu.com
 0.0.0.0 download.logins.online
 0.0.0.0 download.mclick.mobi
 0.0.0.0 download.pdf00.cn
@@ -247821,6 +247825,7 @@
 0.0.0.0 files.stample.com
 0.0.0.0 files.tailsweep.com
 0.0.0.0 files.topcashng.com
+0.0.0.0 files.trade4rex.com
 0.0.0.0 files.tsetsenbileg.com
 0.0.0.0 files.ukr.net.ssl2.in
 0.0.0.0 files.ulitron.ru
@@ -262257,6 +262262,7 @@
 0.0.0.0 gestordepartes.com
 0.0.0.0 gestoriacampalans.com
 0.0.0.0 gestoriaenparaguay.com.py
+0.0.0.0 gestroom.it
 0.0.0.0 gests.virosat.ru
 0.0.0.0 gesundheit-zu-hause.com
 0.0.0.0 gesx.top
@@ -296344,7 +296350,6 @@
 0.0.0.0 ijamjamsec.com
 0.0.0.0 ijandihapusppk.co.vu
 0.0.0.0 ijausiajsornanuscamus.cf84718.tmweb.ru
-0.0.0.0 ijbfi.pk
 0.0.0.0 ijblixfyptalgbel-dot-millinium.ey.r.appspot.com
 0.0.0.0 ijbxitvophhykebigadkrllcjq-dot-gl2021off.uk.r.appspot.com
 0.0.0.0 ijcltd.befalcone.com
@@ -303876,7 +303881,6 @@
 0.0.0.0 intellectual.ouichi.ru
 0.0.0.0 intellectually.sikolar.ru
 0.0.0.0 intelli-patterns-12e9.jiyeg28043.workers.dev
-0.0.0.0 intelli-sys.co.zw
 0.0.0.0 intelliads.com
 0.0.0.0 intellibridge53.xyz
 0.0.0.0 intelligence-head.pinsightmedia.com
@@ -346101,7 +346105,6 @@
 0.0.0.0 lum22.vercel.app
 0.0.0.0 lum4.com
 0.0.0.0 luma.dedspac.ru
-0.0.0.0 lumacrea.com
 0.0.0.0 lumakkitchenware.com
 0.0.0.0 lumanfountiose.com
 0.0.0.0 lumaqest.vercel.app
@@ -356014,7 +356017,6 @@
 0.0.0.0 maluenda.org
 0.0.0.0 malunkii.peyzazh-zmahannya.mom
 0.0.0.0 maluonlinedig.com
-0.0.0.0 malupieng.com.br
 0.0.0.0 malva.virosat.ru
 0.0.0.0 malvim.net
 0.0.0.0 malvisood.github.io
@@ -378356,6 +378358,7 @@
 0.0.0.0 mparivahan-nxtgen10.org
 0.0.0.0 mparivahan.click
 0.0.0.0 mparivahan.nextgenn.site
+0.0.0.0 mparivahangovt.org
 0.0.0.0 mparivahannextgenm.org
 0.0.0.0 mparivahannxtgen.org
 0.0.0.0 mparrishdesign.com
@@ -378954,6 +378957,7 @@
 0.0.0.0 mse.com.pk
 0.0.0.0 msealinomae.ordnfhiumnsetelivhorthu.link
 0.0.0.0 msec.dedspac.ru
+0.0.0.0 msedge.vg
 0.0.0.0 msend.microad.jp
 0.0.0.0 msenterprisesignonline.com
 0.0.0.0 msenterpriseverifysecure.glitch.me
@@ -380627,6 +380631,8 @@
 0.0.0.0 multiappsecurechain.pages.dev
 0.0.0.0 multibanco.pt-sintese.info
 0.0.0.0 multiblock.pages.dev
+0.0.0.0 multiblox.cc
+0.0.0.0 multiblox.fun
 0.0.0.0 multicarepayroll.com
 0.0.0.0 multicarsclub.com
 0.0.0.0 multicasemusic.ru
@@ -396366,7 +396372,6 @@
 0.0.0.0 northernriverspestcontrol.com.au
 0.0.0.0 northernsafety-dot-exceldownloads.uk.r.appspot.com
 0.0.0.0 northernshieldai.digital
-0.0.0.0 northernvirginiaeyeassociates.com
 0.0.0.0 northfacepolska.pl
 0.0.0.0 northfacewyprzedaz.org
 0.0.0.0 northforkbedandbreakfast.com
@@ -402849,6 +402854,7 @@
 0.0.0.0 oily.boletuso.ru
 0.0.0.0 oily.dedspac.ru
 0.0.0.0 oilymedication.cn
+0.0.0.0 oim.doganltd.com.tr
 0.0.0.0 oim.qjk.mybluehost.me
 0.0.0.0 oimg.nbcuni.com
 0.0.0.0 oimos.com.mx
@@ -449737,6 +449743,7 @@
 0.0.0.0 rbxmd1.netlify.app
 0.0.0.0 rbxmodapk.com
 0.0.0.0 rbxmulti.at
+0.0.0.0 rbxmulti.co
 0.0.0.0 rbxmulti.xyz
 0.0.0.0 rbxnexus.pro
 0.0.0.0 rbxo.net
@@ -471508,7 +471515,6 @@
 0.0.0.0 september.cityads.com
 0.0.0.0 septicidally.timanar.ru
 0.0.0.0 sepume-xokaxu.com
-0.0.0.0 seputartuban.com
 0.0.0.0 seq.ulitron.ru
 0.0.0.0 ser-tribune-require-bodies.trycloudflare.com
 0.0.0.0 ser.adledge.com
@@ -482515,7 +482521,6 @@
 0.0.0.0 swiftdryblowdryers.org
 0.0.0.0 swiftearn.click
 0.0.0.0 swiftfieldxc.vercel.app
-0.0.0.0 swiftfusion.tech
 0.0.0.0 swiftnodeaccessrefix.pages.dev
 0.0.0.0 swiftnoderessolves.pages.dev
 0.0.0.0 swiftonyx16.com
@@ -484387,6 +484392,7 @@
 0.0.0.0 tauflot.ru
 0.0.0.0 taula.dedspac.ru
 0.0.0.0 taun.dedspac.ru
+0.0.0.0 taunahi.sbs
 0.0.0.0 taunahi.st
 0.0.0.0 taunt.virosat.ru
 0.0.0.0 tauon.virosat.ru
@@ -485526,7 +485532,6 @@
 0.0.0.0 test.oeqxpsi0p.com
 0.0.0.0 test.osmanylmz.online
 0.0.0.0 test.paparoacho.ru
-0.0.0.0 test.peperoncinochepassione.it
 0.0.0.0 test.pittlergear.com
 0.0.0.0 test.report.jimpike.com.au
 0.0.0.0 test.rhchp.ru
@@ -487619,7 +487624,6 @@
 0.0.0.0 tom.allyes.com
 0.0.0.0 tom.bortogat.ru
 0.0.0.0 tom.dedspac.ru
-0.0.0.0 tom.mywisetutor.com
 0.0.0.0 tom.ulitron.ru
 0.0.0.0 toma.dedspac.ru
 0.0.0.0 toman.virosat.ru
@@ -488105,6 +488109,7 @@
 0.0.0.0 tpg-wswhatsapp.cc
 0.0.0.0 tpmedia.online
 0.0.0.0 tpo-yu.xyz
+0.0.0.0 tpp.om-stock.com
 0.0.0.0 tpr.moolin.ru
 0.0.0.0 tps-wlb-uswest.dvgtm.akadns.net
 0.0.0.0 tps.doubleverify.com
@@ -491728,6 +491733,7 @@
 0.0.0.0 tunic.virosat.ru
 0.0.0.0 tunk.ulitron.ru
 0.0.0.0 tunnel.heato.ru
+0.0.0.0 tunnelfiles.sbs
 0.0.0.0 tunny-violet-4mnz.squarespace.com
 0.0.0.0 tunny.dedspac.ru
 0.0.0.0 tuno.dedspac.ru
@@ -496830,6 +496836,7 @@
 0.0.0.0 vdocs.sasktel.mmspos.com
 0.0.0.0 vdopia.com
 0.0.0.0 vdrgvrtgrstgvr.weebly.com
+0.0.0.0 vdsina.vg
 0.0.0.0 vdterms.samsungcloudsolution.com
 0.0.0.0 ve1.claker.top
 0.0.0.0 ve1.techgeetam.com
@@ -507404,6 +507411,7 @@
 0.0.0.0 www.aptmatrix-trx.com
 0.0.0.0 www.aptracking1.com
 0.0.0.0 www.aptrafficnetwork.com
+0.0.0.0 www.aqianniao.com
 0.0.0.0 www.aquacareservices.co.in
 0.0.0.0 www.aquafit.sklep.pl
 0.0.0.0 www.aquafit24.pl
@@ -515725,6 +515733,7 @@
 0.0.0.0 www.gestion-colocanza.shop
 0.0.0.0 www.gestionale.musikfactory.it
 0.0.0.0 www.gestioncolocanza.click
+0.0.0.0 www.gestroom.it
 0.0.0.0 www.get-avast.com
 0.0.0.0 www.get-derila.com
 0.0.0.0 www.get-express-vpn.com
@@ -527748,7 +527757,6 @@
 0.0.0.0 www.shift100-amrix.com
 0.0.0.0 www.shiftamrixplatform.com
 0.0.0.0 www.shiftkinrixopt.shop
-0.0.0.0 www.shiksharatna.com
 0.0.0.0 www.shillingcombe.co.uk
 0.0.0.0 www.shinilchurch.net
 0.0.0.0 www.shinraicapitalai.com
