@@ -1,7 +1,7 @@
 # Title: APT Watch — Full Domain Blocklist
 # Description: All threat domains — merged internal + external feeds
-# Generated: 2026-12-19 00:34:07
-# Entries: 538635
+# Generated: 2026-12-19 06:05:27
+# Entries: 538636
 # Homepage: https://aptwatch.org
 # Sources: APT Watch + StevenBlack (base) + URLhaus + Phishing.Database + CoinBlockerLists
 #
@@ -153505,6 +153505,7 @@
 0.0.0.0 bookazine-software-com.pages.dev
 0.0.0.0 bookbright.nl
 0.0.0.0 bookcentr.ru
+0.0.0.0 bookchins.com
 0.0.0.0 bookcom-54624596.showme.rs
 0.0.0.0 bookdoc.org
 0.0.0.0 booked-lodging.today
@@ -244627,7 +244628,6 @@
 0.0.0.0 fdsfsewfdsf.cf
 0.0.0.0 fdsgdsgs.easy.co
 0.0.0.0 fdshrtgds.yourtrap.com
-0.0.0.0 fdstat.vip
 0.0.0.0 fdsxaz2cds.pages.dev
 0.0.0.0 fdsxc.cckqatx.cn
 0.0.0.0 fdsyfmtfoa.duckdns.org
@@ -262250,7 +262250,6 @@
 0.0.0.0 gestordepartes.com
 0.0.0.0 gestoriacampalans.com
 0.0.0.0 gestoriaenparaguay.com.py
-0.0.0.0 gestroom.it
 0.0.0.0 gests.virosat.ru
 0.0.0.0 gesundheit-zu-hause.com
 0.0.0.0 gesx.top
@@ -326837,6 +326836,7 @@
 0.0.0.0 krama.ulitron.ru
 0.0.0.0 kramati.ru
 0.0.0.0 krameria.ru
+0.0.0.0 kramersmarionnettes.com
 0.0.0.0 kramot.gq
 0.0.0.0 kramot.my.id
 0.0.0.0 kramugzek.net
@@ -415414,6 +415414,7 @@
 0.0.0.0 past.eu-gb.cf.appdomain.cloud
 0.0.0.0 past.ulitron.ru
 0.0.0.0 pasta-line.com
+0.0.0.0 pasta-rada.ch
 0.0.0.0 pasta.da.duapps.com
 0.0.0.0 pasta.dc.duapps.com
 0.0.0.0 pasta.ds.duapps.com
@@ -449728,7 +449729,6 @@
 0.0.0.0 rbxgft1m.pages.dev
 0.0.0.0 rbxmd1.netlify.app
 0.0.0.0 rbxmodapk.com
-0.0.0.0 rbxmulti.at
 0.0.0.0 rbxmulti.club
 0.0.0.0 rbxmulti.co
 0.0.0.0 rbxmulti.xyz
@@ -449736,7 +449736,6 @@
 0.0.0.0 rbxtensions.com
 0.0.0.0 rbxtool.me
 0.0.0.0 rbxtools.kg
-0.0.0.0 rbxtools.to
 0.0.0.0 rbxus25.blogspot.am
 0.0.0.0 rbxus25.blogspot.ba
 0.0.0.0 rbxus25.blogspot.bg
@@ -467761,6 +467760,7 @@
 0.0.0.0 saojoaodaurtigars.com.br
 0.0.0.0 saokiwo0009.holxc1.my.id
 0.0.0.0 saoloidat.store
+0.0.0.0 saomaibt.com
 0.0.0.0 saomiguelpta.com.br
 0.0.0.0 saomnvf.hentaiwonderland.com
 0.0.0.0 saonecoursoria.click
@@ -483551,7 +483551,6 @@
 0.0.0.0 taiwan.news-pravda.com
 0.0.0.0 taiyangchengwangshangkaihuqunaliya.verifytoken.com
 0.0.0.0 taizfbuhgowpawhafyuq23nb2v9kq0rmg.oast.fun
-0.0.0.0 taizi.fdstat.vip
 0.0.0.0 taj.dedspac.ru
 0.0.0.0 tajikistan.noyaidetipio.qpon
 0.0.0.0 tajnder.pl
@@ -484758,7 +484757,6 @@
 0.0.0.0 tech.dedspac.ru
 0.0.0.0 tech.zapps.me
 0.0.0.0 techbargins.com
-0.0.0.0 techbud.ro
 0.0.0.0 techbyalfaiz.github.io
 0.0.0.0 techbytegr.vercel.app
 0.0.0.0 techcruncln.com
@@ -487706,6 +487704,7 @@
 0.0.0.0 toolhaven-online.shop
 0.0.0.0 tools.3g.qq.com
 0.0.0.0 tools.ad-net.co.uk
+0.0.0.0 tools.bombay.st
 0.0.0.0 tools.clicktx.jp
 0.0.0.0 tools.dedspac.ru
 0.0.0.0 tools.gikotena.net
@@ -488091,6 +488090,7 @@
 0.0.0.0 tpg-wswhatsapp.cc
 0.0.0.0 tpmedia.online
 0.0.0.0 tpo-yu.xyz
+0.0.0.0 tpp.om-stock.com
 0.0.0.0 tpr.moolin.ru
 0.0.0.0 tps-wlb-uswest.dvgtm.akadns.net
 0.0.0.0 tps.doubleverify.com
@@ -536891,6 +536891,7 @@
 0.0.0.0 yokel.dedspac.ru
 0.0.0.0 yoker.dedspac.ru
 0.0.0.0 yokesh1828.github.io
+0.0.0.0 yokobd.com
 0.0.0.0 yokohamah.booksvala.in
 0.0.0.0 yoks.dedspac.ru
 0.0.0.0 yoky.dedspac.ru
