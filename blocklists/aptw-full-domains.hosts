@@ -1,7 +1,7 @@
 # Title: APT Watch — Full Domain Blocklist
 # Description: All threat domains — merged internal + external feeds
-# Generated: 2026-12-20 06:34:18
-# Entries: 538652
+# Generated: 2026-12-20 12:34:28
+# Entries: 538651
 # Homepage: https://aptwatch.org
 # Sources: APT Watch + StevenBlack (base) + URLhaus + Phishing.Database + CoinBlockerLists
 #
@@ -419984,7 +419984,6 @@
 0.0.0.0 perpetual-erratic-hollyhock.glitch.me
 0.0.0.0 perpetual-laser-box.glitch.me
 0.0.0.0 perpetuaproductions.co.nz
-0.0.0.0 perpika.com
 0.0.0.0 perpindahan-go.my.id
 0.0.0.0 perpindahan-link.my.id
 0.0.0.0 perplecity.ai
