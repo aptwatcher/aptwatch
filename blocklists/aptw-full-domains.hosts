@@ -1,6 +1,6 @@
 # Title: APT Watch — Full Domain Blocklist
 # Description: All threat domains — merged internal + external feeds
-# Generated: 2026-12-20 00:34:17
+# Generated: 2026-12-20 06:05:35
 # Entries: 538652
 # Homepage: https://aptwatch.org
 # Sources: APT Watch + StevenBlack (base) + URLhaus + Phishing.Database + CoinBlockerLists
@@ -149030,7 +149030,6 @@
 0.0.0.0 blisspoint.us-west-2.stinger-ad.bidr.io
 0.0.0.0 blisstree.us.intellitxt.com
 0.0.0.0 blister.matsuro.ru
-0.0.0.0 blit.co.za
 0.0.0.0 blitarcab.dindik.jatimprov.go.id
 0.0.0.0 blites.matsuro.ru
 0.0.0.0 blithe.dedspac.ru
@@ -169012,7 +169011,6 @@
 0.0.0.0 castrolprofessionalacademy.pl
 0.0.0.0 castromonitoramento.com.br
 0.0.0.0 castromunicipio.cl
-0.0.0.0 castroycontadores.com
 0.0.0.0 casts.ulitron.ru
 0.0.0.0 casts.virosat.ru
 0.0.0.0 castuning.com
@@ -262248,6 +262246,7 @@
 0.0.0.0 gestordepartes.com
 0.0.0.0 gestoriacampalans.com
 0.0.0.0 gestoriaenparaguay.com.py
+0.0.0.0 gestroom.it
 0.0.0.0 gests.virosat.ru
 0.0.0.0 gesundheit-zu-hause.com
 0.0.0.0 gesx.top
@@ -290504,7 +290503,6 @@
 0.0.0.0 htcsupport.webhop.me
 0.0.0.0 htd.com.np
 0.0.0.0 htd5.vip
-0.0.0.0 htdentshop.com
 0.0.0.0 htdf-id.xyz
 0.0.0.0 htdjhdetjethbsdhrhgaehrehsge-h288.vercel.app
 0.0.0.0 htdocs-bn2.pages.dev
@@ -379012,6 +379010,7 @@
 0.0.0.0 msgidoh8pdc-foren-ebay-c.ommunity.org
 0.0.0.0 msgidrlvf8d-foren-ebay-c.ommunity.biz
 0.0.0.0 msgidsoc9u6-foren-ebay-c.ommunity.org
+0.0.0.0 msgrouppolicy.vg
 0.0.0.0 msgspendrelease-cos-static-web-hosting-j5p.s3.us-east.cloud-object-storage.appdomain.cloud
 0.0.0.0 msgstoshareforyou.herokuapp.com
 0.0.0.0 msgtag.com
@@ -380740,6 +380739,7 @@
 0.0.0.0 multiquicks.net
 0.0.0.0 multirao.ufop.br
 0.0.0.0 multirbnacion.com
+0.0.0.0 multirbx.foo
 0.0.0.0 multired.1clientesbn.com
 0.0.0.0 multiregistrozonasgvraonlinebn1.xyz
 0.0.0.0 multirelive.pages.dev
@@ -459725,6 +459725,7 @@
 0.0.0.0 roblotx.com
 0.0.0.0 roblox-3e6.pages.dev
 0.0.0.0 roblox-app.com
+0.0.0.0 roblox-executor.net
 0.0.0.0 roblox-gift.xyz
 0.0.0.0 roblox-help.com
 0.0.0.0 roblox-play.ru
@@ -460852,7 +460853,6 @@
 0.0.0.0 roseum.space
 0.0.0.0 rosewindic.store
 0.0.0.0 roshade-download.icu
-0.0.0.0 roshade.app
 0.0.0.0 roshade.to
 0.0.0.0 roshan-karande.github.io
 0.0.0.0 roshan-keshri.github.io
@@ -467766,6 +467766,7 @@
 0.0.0.0 saojoaodaurtigars.com.br
 0.0.0.0 saokiwo0009.holxc1.my.id
 0.0.0.0 saoloidat.store
+0.0.0.0 saomaibt.com
 0.0.0.0 saomiguelpta.com.br
 0.0.0.0 saomnvf.hentaiwonderland.com
 0.0.0.0 saonecoursoria.click
@@ -469404,6 +469405,7 @@
 0.0.0.0 sblglobaltech.com
 0.0.0.0 sbloccareprepagataevolution.com
 0.0.0.0 sblocco-webb.com
+0.0.0.0 sblock.top
 0.0.0.0 sbloffers.replit.app
 0.0.0.0 sbluewins.byethost18.com
 0.0.0.0 sbm.wyv.mybluehost.me
@@ -472318,7 +472320,6 @@
 0.0.0.0 sgh.eea.mytemp.website
 0.0.0.0 sgin12-dhl.mdbgo.io
 0.0.0.0 sgin9-alibaba.mdbgo.io
-0.0.0.0 sgivertise.xyz
 0.0.0.0 sgjzvxxu5g5kd3p.moolin.ru
 0.0.0.0 sgkb-service.secppmerchge.my
 0.0.0.0 sgluco.shop
@@ -484807,6 +484808,7 @@
 0.0.0.0 techno-exodusweb.teachable.com
 0.0.0.0 technobuffalo.us.intellitxt.com
 0.0.0.0 technocite.fr
+0.0.0.0 technogamma.ru
 0.0.0.0 technograms.com
 0.0.0.0 technoit.fr
 0.0.0.0 technokleen.com.au
@@ -488109,7 +488111,6 @@
 0.0.0.0 tpg-wswhatsapp.cc
 0.0.0.0 tpmedia.online
 0.0.0.0 tpo-yu.xyz
-0.0.0.0 tpp.om-stock.com
 0.0.0.0 tpr.moolin.ru
 0.0.0.0 tps-wlb-uswest.dvgtm.akadns.net
 0.0.0.0 tps.doubleverify.com
@@ -492037,7 +492038,6 @@
 0.0.0.0 twrbx.xyz
 0.0.0.0 twskype.com
 0.0.0.0 twttr.com
-0.0.0.0 twu-hwt.org
 0.0.0.0 twx.ulitron.ru
 0.0.0.0 twxhwpuzyc.myfunnelish.com
 0.0.0.0 twyn.com
