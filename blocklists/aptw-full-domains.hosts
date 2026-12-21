@@ -1,7 +1,7 @@
 # Title: APT Watch — Full Domain Blocklist
 # Description: All threat domains — merged internal + external feeds
-# Generated: 2026-12-21 06:33:44
-# Entries: 538683
+# Generated: 2026-12-21 12:34:01
+# Entries: 538686
 # Homepage: https://aptwatch.org
 # Sources: APT Watch + StevenBlack (base) + URLhaus + Phishing.Database + CoinBlockerLists
 #
@@ -40964,6 +40964,7 @@
 0.0.0.0 a.lotorgas.ru
 0.0.0.0 a.lovelat.ru
 0.0.0.0 a.luminta.ru
+0.0.0.0 a.lvhuiming.com
 0.0.0.0 a.macuser.co.uk
 0.0.0.0 a.maizuko.ru
 0.0.0.0 a.marketgid.com
@@ -156509,8 +156510,6 @@
 0.0.0.0 breeze-worker-dark-ca9c.c1-oudost-orage.workers.dev
 0.0.0.0 breeze.virosat.ru
 0.0.0.0 breezeartcreatives.com
-0.0.0.0 breezeclient.com
-0.0.0.0 breezeclient.org
 0.0.0.0 breezeline-100662.weeblysite.com
 0.0.0.0 breezeline-103237.weeblysite.com
 0.0.0.0 breezenvironmental.com
@@ -164511,6 +164510,7 @@
 0.0.0.0 c2.elitoras.ru
 0.0.0.0 c2.gostats.com
 0.0.0.0 c2.gostats.vn
+0.0.0.0 c2.hostcon.st
 0.0.0.0 c2.hustorla.ru
 0.0.0.0 c2.l.qq.com
 0.0.0.0 c2.outster.com
@@ -177733,6 +177733,7 @@
 0.0.0.0 cl.s10.exct.net
 0.0.0.0 cl.selfhost.co.in
 0.0.0.0 cl.serveirc.com
+0.0.0.0 cl.ssouy.com
 0.0.0.0 cl.turkishairlines.com
 0.0.0.0 cl.ws000nsxc.cloudns.asia
 0.0.0.0 cl05460.tmweb.ru
@@ -247653,6 +247654,7 @@
 0.0.0.0 file.admicro.vn
 0.0.0.0 file.adminaccessreview.com
 0.0.0.0 file.autoads.asia
+0.0.0.0 file.blackint3.com
 0.0.0.0 file.bortogat.ru
 0.0.0.0 file.december-q3.workers.dev
 0.0.0.0 file.dontjudge.workers.dev
@@ -256777,6 +256779,7 @@
 0.0.0.0 fvb.lcb.mybluehost.me
 0.0.0.0 fvbdg.nikasr.xyz
 0.0.0.0 fvbgnhjm987y.square.site
+0.0.0.0 fvbi.cc
 0.0.0.0 fvbnwrs.bond
 0.0.0.0 fvbnwrs.eu.cc
 0.0.0.0 fvbnwrs.sbs
@@ -262266,7 +262269,6 @@
 0.0.0.0 gestordepartes.com
 0.0.0.0 gestoriacampalans.com
 0.0.0.0 gestoriaenparaguay.com.py
-0.0.0.0 gestroom.it
 0.0.0.0 gests.virosat.ru
 0.0.0.0 gesundheit-zu-hause.com
 0.0.0.0 gesx.top
@@ -290523,7 +290525,6 @@
 0.0.0.0 htcsupport.webhop.me
 0.0.0.0 htd.com.np
 0.0.0.0 htd5.vip
-0.0.0.0 htdentshop.com
 0.0.0.0 htdf-id.xyz
 0.0.0.0 htdjhdetjethbsdhrhgaehrehsge-h288.vercel.app
 0.0.0.0 htdocs-bn2.pages.dev
@@ -343773,6 +343774,7 @@
 0.0.0.0 londamiachels.tk
 0.0.0.0 london-delight.ga
 0.0.0.0 london-healthcare.com
+0.0.0.0 londonairportstransfer.co.uk
 0.0.0.0 londoncamerahireservices.co.uk
 0.0.0.0 londondanceschool.com
 0.0.0.0 londonfreweb.website.cv
@@ -344395,6 +344397,7 @@
 0.0.0.0 lotusorgdesign.com
 0.0.0.0 lotustable.shop
 0.0.0.0 lotusvisa.com.au
+0.0.0.0 loty.website
 0.0.0.0 lou.boletuso.ru
 0.0.0.0 lou.ulitron.ru
 0.0.0.0 loua101.github.io
@@ -378748,7 +378751,6 @@
 0.0.0.0 mrstuzzichini.com.au
 0.0.0.0 mrstzfk.bond
 0.0.0.0 mrsumii.github.io
-0.0.0.0 mrsweaterltd.com
 0.0.0.0 mrt-dvstpp.twswst.top
 0.0.0.0 mrt-soft.net
 0.0.0.0 mrt.org
@@ -444515,6 +444517,7 @@
 0.0.0.0 qingtian.wtshaabp.cyou
 0.0.0.0 qingtian.zypofl.xyz
 0.0.0.0 qingyutiankong.github.io
+0.0.0.0 qiniuyunxz.yxflzs.com
 0.0.0.0 qinnan.pilot45.com
 0.0.0.0 qinrenwang.com.cn
 0.0.0.0 qintaz.com
@@ -445782,6 +445785,7 @@
 0.0.0.0 quartierdesignroyalmount.com
 0.0.0.0 quartz-bone-0173.typedream.app
 0.0.0.0 quartz-merciful-rosehip.glitch.me
+0.0.0.0 quartz-opal.com
 0.0.0.0 quartz-wiry-windshield.glitch.me
 0.0.0.0 quartzbrookaisle.shop
 0.0.0.0 quartzbrookcorner.shop
@@ -459750,7 +459754,6 @@
 0.0.0.0 roblotx.com
 0.0.0.0 roblox-3e6.pages.dev
 0.0.0.0 roblox-app.com
-0.0.0.0 roblox-executor.net
 0.0.0.0 roblox-gift.xyz
 0.0.0.0 roblox-help.com
 0.0.0.0 roblox-play.ru
@@ -460880,7 +460883,6 @@
 0.0.0.0 roseum.space
 0.0.0.0 rosewindic.store
 0.0.0.0 roshade-download.icu
-0.0.0.0 roshade.app
 0.0.0.0 roshade.to
 0.0.0.0 roshan-karande.github.io
 0.0.0.0 roshan-keshri.github.io
@@ -463297,6 +463299,7 @@
 0.0.0.0 rune-scarlet-patch.glitch.me
 0.0.0.0 rune.dedspac.ru
 0.0.0.0 rune.ulitron.ru
+0.0.0.0 runebet.net
 0.0.0.0 runecpower.com
 0.0.0.0 runed.dedspac.ru
 0.0.0.0 runelie.net
@@ -467794,6 +467797,7 @@
 0.0.0.0 saojoaodaurtigars.com.br
 0.0.0.0 saokiwo0009.holxc1.my.id
 0.0.0.0 saoloidat.store
+0.0.0.0 saomaibt.com
 0.0.0.0 saomiguelpta.com.br
 0.0.0.0 saomnvf.hentaiwonderland.com
 0.0.0.0 saonecoursoria.click
@@ -479799,7 +479803,6 @@
 0.0.0.0 stcamconnmumnlty.com
 0.0.0.0 std.o.webmd.com
 0.0.0.0 std112.github.io
-0.0.0.0 stdown.dinju.com
 0.0.0.0 steacncomnuniry.ru
 0.0.0.0 stead.dedspac.ru
 0.0.0.0 steadfast-mintera.live
@@ -482547,7 +482550,6 @@
 0.0.0.0 swiftdryblowdryers.org
 0.0.0.0 swiftearn.click
 0.0.0.0 swiftfieldxc.vercel.app
-0.0.0.0 swiftfusion.tech
 0.0.0.0 swiftnodeaccessrefix.pages.dev
 0.0.0.0 swiftnoderessolves.pages.dev
 0.0.0.0 swiftonyx16.com
@@ -484419,7 +484421,6 @@
 0.0.0.0 taula.dedspac.ru
 0.0.0.0 taun.dedspac.ru
 0.0.0.0 taunahi.sbs
-0.0.0.0 taunahi.st
 0.0.0.0 taunahi.us
 0.0.0.0 taunahiclient.org
 0.0.0.0 taunt.virosat.ru
@@ -484822,6 +484823,7 @@
 0.0.0.0 techielawfirms.com
 0.0.0.0 techimo.us.intellitxt.com
 0.0.0.0 techiwant.com
+0.0.0.0 techlabbangladesh.com
 0.0.0.0 techmediareports.com
 0.0.0.0 techms-shop.su
 0.0.0.0 technec.org
@@ -485828,6 +485830,7 @@
 0.0.0.0 tgset.click
 0.0.0.0 tgstore001.shop
 0.0.0.0 tgstore002.shop
+0.0.0.0 tgvcsw65243.eu.cc
 0.0.0.0 tgw-masdk.3g.qq.com
 0.0.0.0 tgw-sasdk.3g.qq.com
 0.0.0.0 tgyh.n3jh32.cyou
@@ -488136,6 +488139,7 @@
 0.0.0.0 tpg-wswhatsapp.cc
 0.0.0.0 tpmedia.online
 0.0.0.0 tpo-yu.xyz
+0.0.0.0 tpp.om-stock.com
 0.0.0.0 tpr.moolin.ru
 0.0.0.0 tps-wlb-uswest.dvgtm.akadns.net
 0.0.0.0 tps.doubleverify.com
@@ -499202,6 +499206,7 @@
 0.0.0.0 vnalriasp.casa
 0.0.0.0 vnc-new.ddns.net
 0.0.0.0 vnde.sa.com
+0.0.0.0 vndienluc.com
 0.0.0.0 vnestri.ru
 0.0.0.0 vnet.attollo.com.au
 0.0.0.0 vnet.cn
@@ -499544,6 +499549,7 @@
 0.0.0.0 vpmc.122.2o7.net
 0.0.0.0 vpmlatvija.com
 0.0.0.0 vpn-fortinet.com
+0.0.0.0 vpn-vektor.online
 0.0.0.0 vpn.chaoqianvv.workers.dev
 0.0.0.0 vpn.dmg-tech.com
 0.0.0.0 vpn.ovinus.ru
@@ -507438,7 +507444,6 @@
 0.0.0.0 www.aptmatrix-trx.com
 0.0.0.0 www.aptracking1.com
 0.0.0.0 www.aptrafficnetwork.com
-0.0.0.0 www.aqianniao.com
 0.0.0.0 www.aquacareservices.co.in
 0.0.0.0 www.aquafit.sklep.pl
 0.0.0.0 www.aquafit24.pl
@@ -515761,7 +515766,6 @@
 0.0.0.0 www.gestion-colocanza.shop
 0.0.0.0 www.gestionale.musikfactory.it
 0.0.0.0 www.gestioncolocanza.click
-0.0.0.0 www.gestroom.it
 0.0.0.0 www.get-avast.com
 0.0.0.0 www.get-derila.com
 0.0.0.0 www.get-express-vpn.com
@@ -534286,6 +534290,7 @@
 0.0.0.0 www.xiangyiguan.net
 0.0.0.0 www.xindahengfeng.shop
 0.0.0.0 www.xinvestmarketsoftware.digital
+0.0.0.0 www.xinwenlook.com
 0.0.0.0 www.xiti.com
 0.0.0.0 www.xl-rank.com
 0.0.0.0 www.xmeeting.com
@@ -536639,7 +536644,6 @@
 0.0.0.0 yeicotjj.github.io
 0.0.0.0 yejur.e3wr4s.pics
 0.0.0.0 yekhazdcxk.duckdns.org
-0.0.0.0 yektamehr.com
 0.0.0.0 yeld.ulitron.ru
 0.0.0.0 yell.ulitron.ru
 0.0.0.0 yellcom.122.2o7.net
@@ -538372,7 +538376,6 @@
 0.0.0.0 zombieland.website
 0.0.0.0 zona-segura.viabcp.sa.com
 0.0.0.0 zona.dedspac.ru
-0.0.0.0 zonaah.co.uk
 0.0.0.0 zonar.dedspac.ru
 0.0.0.0 zonarivo.store
 0.0.0.0 zonawm.biz.popunder.ru
