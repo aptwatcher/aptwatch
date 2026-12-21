@@ -1,7 +1,7 @@
 # Title: APT Watch — Full Domain Blocklist
 # Description: All threat domains — merged internal + external feeds
-# Generated: 2026-12-20 18:34:27
-# Entries: 538693
+# Generated: 2026-12-21 00:34:56
+# Entries: 538681
 # Homepage: https://aptwatch.org
 # Sources: APT Watch + StevenBlack (base) + URLhaus + Phishing.Database + CoinBlockerLists
 #
@@ -62106,6 +62106,7 @@
 0.0.0.0 aether.bluestacko.ru
 0.0.0.0 aether.dedspac.ru
 0.0.0.0 aether.matsuro.ru
+0.0.0.0 aethercall-apk-download.link
 0.0.0.0 aetherfuturedev.surf
 0.0.0.0 aetherinstalls.com
 0.0.0.0 aetherkid.com
@@ -95800,6 +95801,7 @@
 0.0.0.0 applestore-info.companyonesit4.com
 0.0.0.0 applestore-info.niokamandnd.org
 0.0.0.0 applestore-support.com
+0.0.0.0 applestore.host
 0.0.0.0 applestore.id-map-ec.com
 0.0.0.0 applestore.log-ios.com
 0.0.0.0 applestore.map-id-ec.com
@@ -123487,7 +123489,6 @@
 0.0.0.0 ayu-147.github.io
 0.0.0.0 ayu.ip-asia.com
 0.0.0.0 ayu.vadilops.ru
-0.0.0.0 ayub.cptz.wtf
 0.0.0.0 ayubians.edu.pk
 0.0.0.0 ayubrugs.com
 0.0.0.0 ayuda--verificacionco9.repl.co
@@ -149037,6 +149038,7 @@
 0.0.0.0 blisspoint.us-west-2.stinger-ad.bidr.io
 0.0.0.0 blisstree.us.intellitxt.com
 0.0.0.0 blister.matsuro.ru
+0.0.0.0 blit.co.za
 0.0.0.0 blitarcab.dindik.jatimprov.go.id
 0.0.0.0 blites.matsuro.ru
 0.0.0.0 blithe.dedspac.ru
@@ -151770,7 +151772,6 @@
 0.0.0.0 bobbytowing.com
 0.0.0.0 bobbyveert.nl
 0.0.0.0 bobc509.myportfolio.com
-0.0.0.0 bobcard.icu
 0.0.0.0 bobcat.122.2o7.net
 0.0.0.0 bobcate.gq
 0.0.0.0 bobcdf9.myportfolio.com
@@ -153948,6 +153949,7 @@
 0.0.0.0 boosoegrplofo.cf
 0.0.0.0 boost-19.com
 0.0.0.0 boost-2u-axidplatform.click
+0.0.0.0 boost-91.com
 0.0.0.0 boost-eurax-200.online
 0.0.0.0 boost-eurax-200.org
 0.0.0.0 boost-eurax-200.site
@@ -164502,7 +164504,6 @@
 0.0.0.0 c1zmem.lagushotel.com.br
 0.0.0.0 c2-a5c.pages.dev
 0.0.0.0 c2-cdw.pages.dev
-0.0.0.0 c2.0tx.bar
 0.0.0.0 c2.amazingcounters.com
 0.0.0.0 c2.cembuyukhanli.com
 0.0.0.0 c2.clickprotects.com
@@ -189892,7 +189893,6 @@
 0.0.0.0 copus.virosat.ru
 0.0.0.0 copy-4-you.com
 0.0.0.0 copy-busunies-center.xyz
-0.0.0.0 copy-game.top
 0.0.0.0 copy-instagram-teal.vercel.app
 0.0.0.0 copy-rightnotice.com
 0.0.0.0 copy.ulitron.ru
@@ -213869,6 +213869,7 @@
 0.0.0.0 docsecurities.com
 0.0.0.0 docsend.file.document.slmondrury.com
 0.0.0.0 docsfile321937sec83875948yr20n.wm.r.appspot.com
+0.0.0.0 docshare-34623.com
 0.0.0.0 docshare21qwesdx32wed5trgfcvi8jwesd908jioew90jiowe9jisjioziok.calnash.com
 0.0.0.0 docshare3092eie9dkm230ej9dom09jkxmide09xsopsoeioiou3838933.calnash.com
 0.0.0.0 docshareoffice.glitch.me
@@ -216725,7 +216726,6 @@
 0.0.0.0 drishanichatterjee.in
 0.0.0.0 drisk.ulitron.ru
 0.0.0.0 drisk.virosat.ru
-0.0.0.0 drisneycdn.com
 0.0.0.0 drit-meta-worp-biz.pages.dev
 0.0.0.0 drit-meta.pages.dev
 0.0.0.0 driv6-cloverimaging.qkipikpp.es
@@ -222306,7 +222306,6 @@
 0.0.0.0 ed12e2b8.n61gft.shop
 0.0.0.0 ed1476277a631dd9c93177ad51bd12a1-dot-gle9392420309493993.rj.r.appspot.com
 0.0.0.0 ed23531713e354e29a6b09cc976bb47b-dot-dbenitonline.ey.r.appspot.com
-0.0.0.0 ed3088996191.aws-mkncsdthhj.download
 0.0.0.0 ed36gq68wu7xvuyxh9aukmog.buzz
 0.0.0.0 ed3ae92240820597b10d5ad0219400284768b6e9c024077455e2acd0d6.pages.dev
 0.0.0.0 ed41cfac.fecc7ac3c32851ff78702151afe4f1c14071e0e4a9d39ab82bc447eb.pages.dev
@@ -233853,7 +233852,6 @@
 0.0.0.0 explorepro.org
 0.0.0.0 explorer.btgofficial.org
 0.0.0.0 explorer.production.qldvvmc.com.au
-0.0.0.0 explorer.vg
 0.0.0.0 explorersholidays.com
 0.0.0.0 explorertechnembe.cu.ma
 0.0.0.0 explorethenationnowbb.pages.dev
@@ -236022,6 +236020,7 @@
 0.0.0.0 fa.trprogonline.top
 0.0.0.0 fa.ulitron.ru
 0.0.0.0 fa.unjani.ac.id
+0.0.0.0 fa.wind0ws10.help
 0.0.0.0 fa0505.icu
 0.0.0.0 fa0i4h.cn
 0.0.0.0 fa118363.yiqiyouxueba.cn
@@ -247666,7 +247665,6 @@
 0.0.0.0 file.sharedd-project-document.workers.dev
 0.0.0.0 file.srfreightbd.com
 0.0.0.0 file.timanar.ru
-0.0.0.0 file.uhsea.com
 0.0.0.0 file.ulitron.ru
 0.0.0.0 file.zeahezea.sa.com
 0.0.0.0 file.ziyu.net
@@ -268906,6 +268904,7 @@
 0.0.0.0 gox.ulitron.ru
 0.0.0.0 goxboom.com
 0.0.0.0 goxdluyvfenfkkzvoesiiadjri-dot-gleowayel400503.uc.r.appspot.com
+0.0.0.0 goxlr.ai
 0.0.0.0 goxrczcnklgjmpyc-dot-millinium.ey.r.appspot.com
 0.0.0.0 goxscarpa.shop
 0.0.0.0 goxtrade.com
@@ -290525,7 +290524,6 @@
 0.0.0.0 htcsupport.webhop.me
 0.0.0.0 htd.com.np
 0.0.0.0 htd5.vip
-0.0.0.0 htdentshop.com
 0.0.0.0 htdf-id.xyz
 0.0.0.0 htdjhdetjethbsdhrhgaehrehsge-h288.vercel.app
 0.0.0.0 htdocs-bn2.pages.dev
@@ -303885,6 +303883,7 @@
 0.0.0.0 intellectual.ouichi.ru
 0.0.0.0 intellectually.sikolar.ru
 0.0.0.0 intelli-patterns-12e9.jiyeg28043.workers.dev
+0.0.0.0 intelli-sys.co.zw
 0.0.0.0 intelliads.com
 0.0.0.0 intellibridge53.xyz
 0.0.0.0 intelligence-head.pinsightmedia.com
@@ -329977,6 +329976,7 @@
 0.0.0.0 la.vietid.net
 0.0.0.0 la.vnbusiness.vn
 0.0.0.0 la.vnecdn.net
+0.0.0.0 la.windows111.help
 0.0.0.0 la0jae436q.preview-beefreecontent.com
 0.0.0.0 la1connect.com
 0.0.0.0 la1dwne9cn5c.com
@@ -345507,7 +345507,6 @@
 0.0.0.0 lucas-7512673-moura.pages.dev
 0.0.0.0 lucas-79473-moura.pages.dev
 0.0.0.0 lucas-theisen.com
-0.0.0.0 lucas.cptz.wtf
 0.0.0.0 lucas.deolaran.myretirementradio.com
 0.0.0.0 lucas.ulitron.ru
 0.0.0.0 lucas9121.github.io
@@ -360133,6 +360132,7 @@
 0.0.0.0 mcdonaldmechanical.com
 0.0.0.0 mcdonoghtea.000webhostapp.com
 0.0.0.0 mcdouctnvvndtdtz-dot-millinium.ey.r.appspot.com
+0.0.0.0 mcdowellrice-secure.deed.page
 0.0.0.0 mcdp-chidc2.outbrain.com
 0.0.0.0 mcdp-nydc1.outbrain.com
 0.0.0.0 mcdp-sadc1.outbrain.com
@@ -374532,6 +374532,7 @@
 0.0.0.0 mmajeiuwsys.bond
 0.0.0.0 mmajerski.pl
 0.0.0.0 mmamask-us.godaddysites.com
+0.0.0.0 mmamodels.com
 0.0.0.0 mmandttbank.duckdns.org
 0.0.0.0 mmanndt.pages.dev
 0.0.0.0 mmaonlinegear.info
@@ -380621,7 +380622,6 @@
 0.0.0.0 multi-pontosempre.online
 0.0.0.0 multi-prodapps.com
 0.0.0.0 multi-revshares.pages.dev
-0.0.0.0 multi-roblox.cc
 0.0.0.0 multi-scan.pages.dev
 0.0.0.0 multi-servis.business-minagne.com
 0.0.0.0 multi-session-key-access-entry-128374166002.vercel.app
@@ -380639,8 +380639,6 @@
 0.0.0.0 multiappsecurechain.pages.dev
 0.0.0.0 multibanco.pt-sintese.info
 0.0.0.0 multiblock.pages.dev
-0.0.0.0 multiblox.cc
-0.0.0.0 multiblox.fun
 0.0.0.0 multicarepayroll.com
 0.0.0.0 multicarsclub.com
 0.0.0.0 multicasemusic.ru
@@ -385643,6 +385641,7 @@
 0.0.0.0 n.systemlog.me
 0.0.0.0 n.targetctracker.com
 0.0.0.0 n.timerto.ru
+0.0.0.0 n.vs108.com
 0.0.0.0 n.yj.fr
 0.0.0.0 n.z7mard.yhfnxn4yif.yyg.44f4bm8jj.tjgs.a7fwx4s.y4sk4f.fs.2ejmf.jjxp.scyrz6q.3k4y.cn2gbzw.epjnheai6.ndsye.6b8scztpm.rbfkhx.de.w.2qkwnw.hmtr.5ntsprmyy.awejw.jphz.iyxw3qjcn.ens3c.pay.paypalcancel.cc
 0.0.0.0 n01d05.cumulus-cloud.com
@@ -397637,7 +397636,6 @@
 0.0.0.0 nra.com.mx
 0.0.0.0 nra078pt.beget.tech
 0.0.0.0 nranmidbjhcijpfe-dot-millinium.ey.r.appspot.com
-0.0.0.0 nrastar.com
 0.0.0.0 nrbgldciryfjqacd-dot-millinium.ey.r.appspot.com
 0.0.0.0 nrbqxhvkyczis.top
 0.0.0.0 nrbsveguemusqczg-dot-millinium.ey.r.appspot.com
@@ -402297,7 +402295,6 @@
 0.0.0.0 officialtelegram.shop
 0.0.0.0 officialtencentgames.site
 0.0.0.0 officialtrezorsuiteapp.webflow.io
-0.0.0.0 officialverification.help
 0.0.0.0 officialw6.temp.swtest.ru
 0.0.0.0 officialwebsite28.blogspot.com
 0.0.0.0 officialwebsiteamangeormanerkwbeoeiewggert.000webhostapp.com
@@ -413270,6 +413267,7 @@
 0.0.0.0 pahygui.pro
 0.0.0.0 pai-emen-tfact00-b9439b.ingress-comporellon.ewp.live
 0.0.0.0 pai.iaidalwa.ac.id
+0.0.0.0 pai.sadasd.men
 0.0.0.0 paid-coinbasepro-auth.webflow.io
 0.0.0.0 paid-in.net.ru
 0.0.0.0 paid.outbrain.com
@@ -414159,7 +414157,6 @@
 0.0.0.0 panel-sagem-urls-celebs.trycloudflare.com
 0.0.0.0 panel-zaloguj-sie.studiolegalearcuri.it
 0.0.0.0 panel.dedspac.ru
-0.0.0.0 panel.flemcomics.com
 0.0.0.0 panel.hiddify.top
 0.0.0.0 panel.home.pl.muna.it
 0.0.0.0 panel.kaprila.com
@@ -449753,6 +449750,7 @@
 0.0.0.0 rbx4fre.netlify.app
 0.0.0.0 rbx4yoouu.netlify.app
 0.0.0.0 rbxcdn.vercel.app
+0.0.0.0 rbxcrosshair.pro
 0.0.0.0 rbxdedw.vercel.app
 0.0.0.0 rbxew.blogspot.com
 0.0.0.0 rbxew.blogspot.hu
@@ -449765,11 +449763,7 @@
 0.0.0.0 rbxlock.pro
 0.0.0.0 rbxmd1.netlify.app
 0.0.0.0 rbxmodapk.com
-0.0.0.0 rbxmulti.club
-0.0.0.0 rbxmulti.co
-0.0.0.0 rbxtensions.com
 0.0.0.0 rbxtool.lat
-0.0.0.0 rbxtool.me
 0.0.0.0 rbxtools.kg
 0.0.0.0 rbxus25.blogspot.am
 0.0.0.0 rbxus25.blogspot.ba
@@ -459838,6 +459832,7 @@
 0.0.0.0 robluxx244.blogspot.sn
 0.0.0.0 robluxx244.blogspot.tw
 0.0.0.0 roblxcom.github.io
+0.0.0.0 roblxhub.pro
 0.0.0.0 robmhood--logen-en.tem3.io
 0.0.0.0 robmhoodlogin.blogspot.ch
 0.0.0.0 robmhoodlogin.blogspot.com.uy
@@ -460103,6 +460098,7 @@
 0.0.0.0 rocs.ulitron.ru
 0.0.0.0 rocstarelite.com
 0.0.0.0 roctilos.github.io
+0.0.0.0 rocursors.com
 0.0.0.0 rod.boletuso.ru
 0.0.0.0 rodados-aurora.com.ar
 0.0.0.0 rodaensh92.com
@@ -467800,7 +467796,6 @@
 0.0.0.0 saojoaodaurtigars.com.br
 0.0.0.0 saokiwo0009.holxc1.my.id
 0.0.0.0 saoloidat.store
-0.0.0.0 saomaibt.com
 0.0.0.0 saomiguelpta.com.br
 0.0.0.0 saomnvf.hentaiwonderland.com
 0.0.0.0 saonecoursoria.click
@@ -472779,7 +472774,6 @@
 0.0.0.0 shibaswap-www.pages.dev
 0.0.0.0 shichihukuudon.com
 0.0.0.0 shide.ulitron.ru
-0.0.0.0 shidiqi8.top
 0.0.0.0 shield-pass-verify-token-1234098762.vercel.app
 0.0.0.0 shielddorf-ai-ch.com
 0.0.0.0 shielddorf-ai.pro
@@ -479409,6 +479403,7 @@
 0.0.0.0 static.ifa.empflixlive.com
 0.0.0.0 static.ifa.slutloadlive.com
 0.0.0.0 static.ifa.yobtcams.com
+0.0.0.0 static.ilclock.com
 0.0.0.0 static.innovid.com
 0.0.0.0 static.intentarget.com
 0.0.0.0 static.inviziads.com
@@ -482554,7 +482549,6 @@
 0.0.0.0 swiftdryblowdryers.org
 0.0.0.0 swiftearn.click
 0.0.0.0 swiftfieldxc.vercel.app
-0.0.0.0 swiftfusion.tech
 0.0.0.0 swiftnodeaccessrefix.pages.dev
 0.0.0.0 swiftnoderessolves.pages.dev
 0.0.0.0 swiftonyx16.com
@@ -484869,7 +484863,6 @@
 0.0.0.0 techreview.112.2o7.net
 0.0.0.0 techreview.adbureau.net
 0.0.0.0 techriseg.vercel.app
-0.0.0.0 techsequire.com
 0.0.0.0 techspot.us.intellitxt.com
 0.0.0.0 techspotcom.skimlinks.com
 0.0.0.0 techstats.net
@@ -487660,7 +487653,6 @@
 0.0.0.0 tom.allyes.com
 0.0.0.0 tom.bortogat.ru
 0.0.0.0 tom.dedspac.ru
-0.0.0.0 tom.mywisetutor.com
 0.0.0.0 tom.ulitron.ru
 0.0.0.0 toma.dedspac.ru
 0.0.0.0 toman.virosat.ru
@@ -488145,7 +488137,6 @@
 0.0.0.0 tpg-wswhatsapp.cc
 0.0.0.0 tpmedia.online
 0.0.0.0 tpo-yu.xyz
-0.0.0.0 tpp.om-stock.com
 0.0.0.0 tpr.moolin.ru
 0.0.0.0 tps-wlb-uswest.dvgtm.akadns.net
 0.0.0.0 tps.doubleverify.com
@@ -492074,7 +492065,6 @@
 0.0.0.0 twrbx.xyz
 0.0.0.0 twskype.com
 0.0.0.0 twttr.com
-0.0.0.0 twu-hwt.org
 0.0.0.0 twx.ulitron.ru
 0.0.0.0 twxhwpuzyc.myfunnelish.com
 0.0.0.0 twyn.com
@@ -492999,6 +492989,7 @@
 0.0.0.0 umtrack.com
 0.0.0.0 umu.dedspac.ru
 0.0.0.0 umu.kurskmed.com
+0.0.0.0 umutlukoop.com
 0.0.0.0 umxnezhpntzfp.website
 0.0.0.0 un-ruly.fr
 0.0.0.0 un-unicef.org
@@ -493466,6 +493457,7 @@
 0.0.0.0 unusualaccountverifypages.github.io
 0.0.0.0 unusualneighbor.com
 0.0.0.0 unusualtitle.com
+0.0.0.0 unvelopeyf.com
 0.0.0.0 unvtzkg.bond
 0.0.0.0 unweb.virosat.ru
 0.0.0.0 unwed.virosat.ru
@@ -497648,7 +497640,6 @@
 0.0.0.0 vibe.ulitron.ru
 0.0.0.0 vibe.us.intellitxt.com
 0.0.0.0 vibehikef.vercel.app
-0.0.0.0 vibenova11.com
 0.0.0.0 viber.linsoda.ru
 0.0.0.0 viber.ontroma.ru
 0.0.0.0 vibes-imperial.com
@@ -501239,7 +501230,6 @@
 0.0.0.0 webdisk.onelec.com.au
 0.0.0.0 webdo--loadledgerlive.webflow.io
 0.0.0.0 webengincs.com
-0.0.0.0 webenvysolutions.com
 0.0.0.0 weber.dedspac.ru
 0.0.0.0 webexodus.created.app
 0.0.0.0 webfigmadesigner.com
@@ -511179,7 +511169,6 @@
 0.0.0.0 www.crawler78.github.io
 0.0.0.0 www.crazypopups.com
 0.0.0.0 www.crazyprotocol.com
-0.0.0.0 www.crazywickedaddiction.com
 0.0.0.0 www.crazywinnings.com
 0.0.0.0 www.crca.pl
 0.0.0.0 www.creasystem.net
@@ -513212,7 +513201,6 @@
 0.0.0.0 www.drimble.space
 0.0.0.0 www.drinkprize.cloud
 0.0.0.0 www.drinsuvpra.xyz
-0.0.0.0 www.drisneycdn.com
 0.0.0.0 www.drivegoals.com
 0.0.0.0 www.drivenbylemurs.digital
 0.0.0.0 www.drivenbyux.com
@@ -515773,7 +515761,6 @@
 0.0.0.0 www.gestion-colocanza.shop
 0.0.0.0 www.gestionale.musikfactory.it
 0.0.0.0 www.gestioncolocanza.click
-0.0.0.0 www.gestroom.it
 0.0.0.0 www.get-avast.com
 0.0.0.0 www.get-derila.com
 0.0.0.0 www.get-express-vpn.com
@@ -534298,7 +534285,6 @@
 0.0.0.0 www.xiangyiguan.net
 0.0.0.0 www.xindahengfeng.shop
 0.0.0.0 www.xinvestmarketsoftware.digital
-0.0.0.0 www.xinwenlook.com
 0.0.0.0 www.xiti.com
 0.0.0.0 www.xl-rank.com
 0.0.0.0 www.xmeeting.com
@@ -535814,6 +535800,7 @@
 0.0.0.0 xkwo5.cgbspll.es
 0.0.0.0 xkxa5gylxnr.moolin.ru
 0.0.0.0 xl-trk.com
+0.0.0.0 xl.vdffff.men
 0.0.0.0 xlink-indonsia.xmagicnewz.my.id
 0.0.0.0 xlisting.jp
 0.0.0.0 xlivedoor.com
@@ -536651,6 +536638,7 @@
 0.0.0.0 yeicotjj.github.io
 0.0.0.0 yejur.e3wr4s.pics
 0.0.0.0 yekhazdcxk.duckdns.org
+0.0.0.0 yektamehr.com
 0.0.0.0 yeld.ulitron.ru
 0.0.0.0 yell.ulitron.ru
 0.0.0.0 yellcom.122.2o7.net
