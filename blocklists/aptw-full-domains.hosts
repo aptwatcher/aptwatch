@@ -1,7 +1,7 @@
 # Title: APT Watch — Full Domain Blocklist
 # Description: All threat domains — merged internal + external feeds
-# Generated: 2026-12-21 00:34:56
-# Entries: 538681
+# Generated: 2026-12-21 06:05:32
+# Entries: 538683
 # Homepage: https://aptwatch.org
 # Sources: APT Watch + StevenBlack (base) + URLhaus + Phishing.Database + CoinBlockerLists
 #
@@ -149038,7 +149038,6 @@
 0.0.0.0 blisspoint.us-west-2.stinger-ad.bidr.io
 0.0.0.0 blisstree.us.intellitxt.com
 0.0.0.0 blister.matsuro.ru
-0.0.0.0 blit.co.za
 0.0.0.0 blitarcab.dindik.jatimprov.go.id
 0.0.0.0 blites.matsuro.ru
 0.0.0.0 blithe.dedspac.ru
@@ -153513,6 +153512,7 @@
 0.0.0.0 bookazine-software-com.pages.dev
 0.0.0.0 bookbright.nl
 0.0.0.0 bookcentr.ru
+0.0.0.0 bookchins.com
 0.0.0.0 bookcom-54624596.showme.rs
 0.0.0.0 bookdoc.org
 0.0.0.0 booked-lodging.today
@@ -164511,7 +164511,6 @@
 0.0.0.0 c2.elitoras.ru
 0.0.0.0 c2.gostats.com
 0.0.0.0 c2.gostats.vn
-0.0.0.0 c2.hostcon.st
 0.0.0.0 c2.hustorla.ru
 0.0.0.0 c2.l.qq.com
 0.0.0.0 c2.outster.com
@@ -170704,7 +170703,6 @@
 0.0.0.0 cdn.exelator.com
 0.0.0.0 cdn.ezca.asia
 0.0.0.0 cdn.fastclick.net
-0.0.0.0 cdn.file6.goodid.com
 0.0.0.0 cdn.firstimpression.io
 0.0.0.0 cdn.firstlook.com
 0.0.0.0 cdn.fivecdm.com
@@ -175510,6 +175508,7 @@
 0.0.0.0 chi.bortogat.ru
 0.0.0.0 chi.elitoras.ru
 0.0.0.0 chi.hilotras.ru
+0.0.0.0 chi.or.kr
 0.0.0.0 chi.outbrain.com
 0.0.0.0 chi.ulitron.ru
 0.0.0.0 chi.vadilops.ru
@@ -247665,6 +247664,7 @@
 0.0.0.0 file.sharedd-project-document.workers.dev
 0.0.0.0 file.srfreightbd.com
 0.0.0.0 file.timanar.ru
+0.0.0.0 file.uhsea.com
 0.0.0.0 file.ulitron.ru
 0.0.0.0 file.zeahezea.sa.com
 0.0.0.0 file.ziyu.net
@@ -262266,6 +262266,7 @@
 0.0.0.0 gestordepartes.com
 0.0.0.0 gestoriacampalans.com
 0.0.0.0 gestoriaenparaguay.com.py
+0.0.0.0 gestroom.it
 0.0.0.0 gests.virosat.ru
 0.0.0.0 gesundheit-zu-hause.com
 0.0.0.0 gesx.top
@@ -262496,7 +262497,6 @@
 0.0.0.0 get-your-file.tiewbrothers.repl.co
 0.0.0.0 get-your-free-badge0.vercel.app
 0.0.0.0 get-your-free-verified-badge-nine.vercel.app
-0.0.0.0 get.activiated.win
 0.0.0.0 get.adolf.tv
 0.0.0.0 get.amaniwa.ru
 0.0.0.0 get.aquariuso.ru
@@ -277882,7 +277882,6 @@
 0.0.0.0 haithang.vn
 0.0.0.0 haitirapfest.com
 0.0.0.0 haiulo.ai
-0.0.0.0 haiwnagsapp.com
 0.0.0.0 haixelsupport665121.duckdns.org
 0.0.0.0 haiyangchernical.xyz
 0.0.0.0 haiyya.privrendom.com
@@ -290524,6 +290523,7 @@
 0.0.0.0 htcsupport.webhop.me
 0.0.0.0 htd.com.np
 0.0.0.0 htd5.vip
+0.0.0.0 htdentshop.com
 0.0.0.0 htdf-id.xyz
 0.0.0.0 htdjhdetjethbsdhrhgaehrehsge-h288.vercel.app
 0.0.0.0 htdocs-bn2.pages.dev
@@ -303883,7 +303883,6 @@
 0.0.0.0 intellectual.ouichi.ru
 0.0.0.0 intellectually.sikolar.ru
 0.0.0.0 intelli-patterns-12e9.jiyeg28043.workers.dev
-0.0.0.0 intelli-sys.co.zw
 0.0.0.0 intelliads.com
 0.0.0.0 intellibridge53.xyz
 0.0.0.0 intelligence-head.pinsightmedia.com
@@ -343774,7 +343773,6 @@
 0.0.0.0 londamiachels.tk
 0.0.0.0 london-delight.ga
 0.0.0.0 london-healthcare.com
-0.0.0.0 londonairportstransfer.co.uk
 0.0.0.0 londoncamerahireservices.co.uk
 0.0.0.0 londondanceschool.com
 0.0.0.0 londonfreweb.website.cv
@@ -402295,6 +402293,7 @@
 0.0.0.0 officialtelegram.shop
 0.0.0.0 officialtencentgames.site
 0.0.0.0 officialtrezorsuiteapp.webflow.io
+0.0.0.0 officialverification.help
 0.0.0.0 officialw6.temp.swtest.ru
 0.0.0.0 officialwebsite28.blogspot.com
 0.0.0.0 officialwebsiteamangeormanerkwbeoeiewggert.000webhostapp.com
@@ -444516,7 +444515,6 @@
 0.0.0.0 qingtian.wtshaabp.cyou
 0.0.0.0 qingtian.zypofl.xyz
 0.0.0.0 qingyutiankong.github.io
-0.0.0.0 qiniuyunxz.yxflzs.com
 0.0.0.0 qinnan.pilot45.com
 0.0.0.0 qinrenwang.com.cn
 0.0.0.0 qintaz.com
@@ -482549,6 +482547,7 @@
 0.0.0.0 swiftdryblowdryers.org
 0.0.0.0 swiftearn.click
 0.0.0.0 swiftfieldxc.vercel.app
+0.0.0.0 swiftfusion.tech
 0.0.0.0 swiftnodeaccessrefix.pages.dev
 0.0.0.0 swiftnoderessolves.pages.dev
 0.0.0.0 swiftonyx16.com
@@ -492065,6 +492064,7 @@
 0.0.0.0 twrbx.xyz
 0.0.0.0 twskype.com
 0.0.0.0 twttr.com
+0.0.0.0 twu-hwt.org
 0.0.0.0 twx.ulitron.ru
 0.0.0.0 twxhwpuzyc.myfunnelish.com
 0.0.0.0 twyn.com
@@ -492989,7 +492989,6 @@
 0.0.0.0 umtrack.com
 0.0.0.0 umu.dedspac.ru
 0.0.0.0 umu.kurskmed.com
-0.0.0.0 umutlukoop.com
 0.0.0.0 umxnezhpntzfp.website
 0.0.0.0 un-ruly.fr
 0.0.0.0 un-unicef.org
@@ -511169,6 +511168,7 @@
 0.0.0.0 www.crawler78.github.io
 0.0.0.0 www.crazypopups.com
 0.0.0.0 www.crazyprotocol.com
+0.0.0.0 www.crazywickedaddiction.com
 0.0.0.0 www.crazywinnings.com
 0.0.0.0 www.crca.pl
 0.0.0.0 www.creasystem.net
@@ -515761,6 +515761,7 @@
 0.0.0.0 www.gestion-colocanza.shop
 0.0.0.0 www.gestionale.musikfactory.it
 0.0.0.0 www.gestioncolocanza.click
+0.0.0.0 www.gestroom.it
 0.0.0.0 www.get-avast.com
 0.0.0.0 www.get-derila.com
 0.0.0.0 www.get-express-vpn.com
@@ -538371,6 +538372,7 @@
 0.0.0.0 zombieland.website
 0.0.0.0 zona-segura.viabcp.sa.com
 0.0.0.0 zona.dedspac.ru
+0.0.0.0 zonaah.co.uk
 0.0.0.0 zonar.dedspac.ru
 0.0.0.0 zonarivo.store
 0.0.0.0 zonawm.biz.popunder.ru
