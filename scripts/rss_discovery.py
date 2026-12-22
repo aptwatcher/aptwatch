@@ -209,7 +209,9 @@ IN_SCOPE_ACTORS = [
     "storm-2754", "frostarmada",                                         # APT28 SOHO DNS hijack subgroup
     "curly comrades", "curlycomrades",
     "greyvibe", "legionrelay", "uac-0247", "eviltokens",                 # UAC-0247 = CERT-UA name for GREYVIBE (2026-10-20)
+    "uac-0244", "silentloop", "agingfly", "camelspy",                    # UAC-0247 merged into UAC-0244 by CERT-UA (#6288271); tooling names (backfill 2026-12-18)
     "uac-0063", "tag-110",
+    "kongtuke", "woodgnat", "modelorat", "suomirat",                     # campaign #113 Woodgnat / KongTuke IAB; SUOMIRAT = Elastic REF1732 (backfill 2026-12-19)
     "uac-0099", "matchboil",
     "storm-1516", "copycop", "portal kombat", "pravda network",          # influence ops
     "vanilla tempest", "vice society", "rhysida", "inc ransom",
