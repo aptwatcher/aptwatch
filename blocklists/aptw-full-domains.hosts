@@ -1,7 +1,7 @@
 # Title: APT Watch — Full Domain Blocklist
 # Description: All threat domains — merged internal + external feeds
-# Generated: 2026-12-22 00:34:27
-# Entries: 538715
+# Generated: 2026-12-22 06:05:19
+# Entries: 538716
 # Homepage: https://aptwatch.org
 # Sources: APT Watch + StevenBlack (base) + URLhaus + Phishing.Database + CoinBlockerLists
 #
@@ -86649,6 +86649,7 @@
 0.0.0.0 anubhavbaghel.github.io
 0.0.0.0 anubhavbhardwaj2004-sketch.github.io
 0.0.0.0 anubhutitewari.github.io
+0.0.0.0 anubis-client.net
 0.0.0.0 anubis.matsuro.ru
 0.0.0.0 anuevadelpa.com
 0.0.0.0 anugerahbestari.com
@@ -92482,6 +92483,7 @@
 0.0.0.0 app.smartyou.es
 0.0.0.0 app.smoothfunctionalguide.com
 0.0.0.0 app.smtp2go.com.login.new.session.5zed87f8.oscarmahl.de
+0.0.0.0 app.snipastekn.cn
 0.0.0.0 app.snipercrm.io
 0.0.0.0 app.software-phile.com
 0.0.0.0 app.solayer.bond
@@ -171937,7 +171939,6 @@
 0.0.0.0 ceramic.sikolar.ru
 0.0.0.0 ceramicacano.es
 0.0.0.0 ceramicasalinas.com
-0.0.0.0 ceramicasaosebastiao.com.br
 0.0.0.0 ceramide.bortogat.ru
 0.0.0.0 ceramide.timanar.ru
 0.0.0.0 ceramikaczary.pl
@@ -247854,6 +247855,7 @@
 0.0.0.0 files.ukr.net.ssl2.in
 0.0.0.0 files.ulitron.ru
 0.0.0.0 files.webaccess-email.org
+0.0.0.0 files.zeroday.st
 0.0.0.0 files10th6ewdb1imwx90u3udztes8hlv6dm8jt.jpo7ttak9k0n.workers.dev
 0.0.0.0 files123.bounceme.net
 0.0.0.0 filesage-excel.netlify.app
@@ -262291,7 +262293,6 @@
 0.0.0.0 gestordepartes.com
 0.0.0.0 gestoriacampalans.com
 0.0.0.0 gestoriaenparaguay.com.py
-0.0.0.0 gestroom.it
 0.0.0.0 gests.virosat.ru
 0.0.0.0 gesundheit-zu-hause.com
 0.0.0.0 gesx.top
@@ -286954,7 +286955,6 @@
 0.0.0.0 hobo.dedspac.ru
 0.0.0.0 hobo.ulitron.ru
 0.0.0.0 hoboauvitrznpoer-dot-millinium.ey.r.appspot.com
-0.0.0.0 hobobot.net
 0.0.0.0 hobokenpetz.com
 0.0.0.0 hobos.ulitron.ru
 0.0.0.0 hobs.amaniwa.ru
@@ -290548,7 +290548,6 @@
 0.0.0.0 htcsupport.webhop.me
 0.0.0.0 htd.com.np
 0.0.0.0 htd5.vip
-0.0.0.0 htdentshop.com
 0.0.0.0 htdf-id.xyz
 0.0.0.0 htdjhdetjethbsdhrhgaehrehsge-h288.vercel.app
 0.0.0.0 htdocs-bn2.pages.dev
@@ -301081,6 +301080,7 @@
 0.0.0.0 infrmationsecureapp.duckdns.org
 0.0.0.0 infrodsec.store
 0.0.0.0 infrrehfyms112.pages.dev
+0.0.0.0 infrwin.ink
 0.0.0.0 infuentes.com
 0.0.0.0 infura-ipfs.io
 0.0.0.0 infuriated-purchase.000webhostapp.com
@@ -402895,6 +402895,7 @@
 0.0.0.0 oily.boletuso.ru
 0.0.0.0 oily.dedspac.ru
 0.0.0.0 oilymedication.cn
+0.0.0.0 oim.doganltd.com.tr
 0.0.0.0 oim.qjk.mybluehost.me
 0.0.0.0 oimg.nbcuni.com
 0.0.0.0 oimos.com.mx
@@ -404691,7 +404692,6 @@
 0.0.0.0 omnipresente.org
 0.0.0.0 omniqsolutions.com.au
 0.0.0.0 omnirapro.com.mx
-0.0.0.0 omnirbx.cc
 0.0.0.0 omniscbt.112.2o7.net
 0.0.0.0 omniscient-brindle-roar-rytuhjlnlkojkhj.glitch.me
 0.0.0.0 omniscient-cap.surge.sh
@@ -449793,6 +449793,7 @@
 0.0.0.0 rbxmd1.netlify.app
 0.0.0.0 rbxmodapk.com
 0.0.0.0 rbxtools.kg
+0.0.0.0 rbxtools.to
 0.0.0.0 rbxus25.blogspot.am
 0.0.0.0 rbxus25.blogspot.ba
 0.0.0.0 rbxus25.blogspot.bg
@@ -459823,6 +459824,7 @@
 0.0.0.0 robloxi.com.es
 0.0.0.0 robloxii.com
 0.0.0.0 robloxs.com.es
+0.0.0.0 robloxtools.online
 0.0.0.0 robloxtrenches.com
 0.0.0.0 robloxtutorial.com
 0.0.0.0 robloxw.com.es
@@ -474383,6 +474385,7 @@
 0.0.0.0 skyclo.shop
 0.0.0.0 skye.amaniwa.ru
 0.0.0.0 skyera-hk.com
+0.0.0.0 skyhanni.dev
 0.0.0.0 skyhanni.me
 0.0.0.0 skyhanni.st
 0.0.0.0 skyhighcraft.com
@@ -479419,7 +479422,6 @@
 0.0.0.0 static.ifa.empflixlive.com
 0.0.0.0 static.ifa.slutloadlive.com
 0.0.0.0 static.ifa.yobtcams.com
-0.0.0.0 static.ilclock.com
 0.0.0.0 static.innovid.com
 0.0.0.0 static.intentarget.com
 0.0.0.0 static.inviziads.com
@@ -484852,6 +484854,7 @@
 0.0.0.0 techno-exodusweb.teachable.com
 0.0.0.0 technobuffalo.us.intellitxt.com
 0.0.0.0 technocite.fr
+0.0.0.0 technogamma.ru
 0.0.0.0 technograms.com
 0.0.0.0 technoit.fr
 0.0.0.0 technokleen.com.au
@@ -500111,7 +500114,6 @@
 0.0.0.0 w5hni7cpkmpj.id.wasmer.app
 0.0.0.0 w5n3k8rj.gfjnp.com
 0.0.0.0 w5n7rl.ezbuyfast.com
-0.0.0.0 w5q.eu
 0.0.0.0 w5tm9z4am4.onrocket.site
 0.0.0.0 w6.hitbox.com
 0.0.0.0 w61.1piecemanga.com
@@ -500828,7 +500830,6 @@
 0.0.0.0 wearehivemind.com
 0.0.0.0 wearelovelive.com
 0.0.0.0 wearmedicine.store
-0.0.0.0 wearsilent.com
 0.0.0.0 weartexhibitions.com
 0.0.0.0 weather-online.hopto.org
 0.0.0.0 weather.fixitpro.ro
@@ -517481,6 +517482,7 @@
 0.0.0.0 www.intela.com
 0.0.0.0 www.intellasixnx.live
 0.0.0.0 www.intelli-direct.com
+0.0.0.0 www.intelligradeeducation.vicentecisnerospub.com
 0.0.0.0 www.intellisuggest.com
 0.0.0.0 www.intellitxt.com
 0.0.0.0 www.intencc.com
@@ -527122,7 +527124,6 @@
 0.0.0.0 www.run-germany.com
 0.0.0.0 www.runaddict.pl
 0.0.0.0 www.rundevexassets.com
-0.0.0.0 www.runeliteplus.net
 0.0.0.0 www.rungkimloc.store
 0.0.0.0 www.rungtailac.digital
 0.0.0.0 www.ruscetrans.casa
