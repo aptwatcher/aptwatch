@@ -1,5 +1,5 @@
 # APT Watch — Domain IOCs (cleaned)
-# Count: 1300948
+# Count: 1300949
 # Cleaned: mining pools, email providers, cloud/CDN, invalid entries removed
 # Mining pools extracted to: mining_domains.txt
 #
@@ -1300960,3 +1300960,4 @@ indicator.style.top
 t.style.top
 q.prototype.ua
 x.prototype.ua
+eu-north-1.regeringskansliet-se.cloud
