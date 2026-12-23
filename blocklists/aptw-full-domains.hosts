@@ -1,7 +1,7 @@
 # Title: APT Watch — Full Domain Blocklist
 # Description: All threat domains — merged internal + external feeds
-# Generated: 2026-12-23 06:05:17
-# Entries: 538799
+# Generated: 2026-12-23 06:34:32
+# Entries: 538798
 # Homepage: https://aptwatch.org
 # Sources: APT Watch + StevenBlack (base) + URLhaus + Phishing.Database + CoinBlockerLists
 #
@@ -474071,7 +474071,6 @@
 0.0.0.0 site.falconbucks.com
 0.0.0.0 site.great-restaurant-deals.com
 0.0.0.0 site.hazari.ru
-0.0.0.0 site.hfgjjkrewjk.com
 0.0.0.0 site.johnlewis.com
 0.0.0.0 site.tiktok-ads.cc
 0.0.0.0 site.ulitron.ru
