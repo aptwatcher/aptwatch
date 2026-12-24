@@ -1,7 +1,7 @@
 # Title: APT Watch — Full Domain Blocklist
 # Description: All threat domains — merged internal + external feeds
-# Generated: 2026-12-24 00:34:36
-# Entries: 538785
+# Generated: 2026-12-24 06:05:37
+# Entries: 538775
 # Homepage: https://aptwatch.org
 # Sources: APT Watch + StevenBlack (base) + URLhaus + Phishing.Database + CoinBlockerLists
 #
@@ -60253,7 +60253,6 @@
 0.0.0.0 adsurfr.com
 0.0.0.0 adsv2.autodaily.vn
 0.0.0.0 adsvert.com
-0.0.0.0 adsvertcheckcl.com
 0.0.0.0 adsvertesing-recovery-page-securee.000webhostapp.com
 0.0.0.0 adsvideo1.addealsnetwork.com
 0.0.0.0 adsvids.com
@@ -177757,7 +177756,6 @@
 0.0.0.0 cl.s10.exct.net
 0.0.0.0 cl.selfhost.co.in
 0.0.0.0 cl.serveirc.com
-0.0.0.0 cl.ssouy.com
 0.0.0.0 cl.turkishairlines.com
 0.0.0.0 cl.ws000nsxc.cloudns.asia
 0.0.0.0 cl05460.tmweb.ru
@@ -215531,7 +215529,6 @@
 0.0.0.0 down.irntoken-zf.biz
 0.0.0.0 down.metamask-us.cc
 0.0.0.0 down.pcclear.com
-0.0.0.0 down.qqfarmer.com.cn
 0.0.0.0 down.rmsitexzweb.cc
 0.0.0.0 down.sqlnetcat.com
 0.0.0.0 down.t0kanpoaket.biz
@@ -290575,7 +290572,6 @@
 0.0.0.0 htcsupport.webhop.me
 0.0.0.0 htd.com.np
 0.0.0.0 htd5.vip
-0.0.0.0 htdentshop.com
 0.0.0.0 htdf-id.xyz
 0.0.0.0 htdjhdetjethbsdhrhgaehrehsge-h288.vercel.app
 0.0.0.0 htdocs-bn2.pages.dev
@@ -338988,7 +338984,6 @@
 0.0.0.0 livingemeraldjayne.com
 0.0.0.0 livingfreeintl.com
 0.0.0.0 livinginjupfl.com
-0.0.0.0 livinginpurpose.co.za
 0.0.0.0 livinglawsociety.org
 0.0.0.0 livinglocal.homes
 0.0.0.0 livingmybosslifeacademy.com
@@ -343835,7 +343830,6 @@
 0.0.0.0 londamiachels.tk
 0.0.0.0 london-delight.ga
 0.0.0.0 london-healthcare.com
-0.0.0.0 londonairportstransfer.co.uk
 0.0.0.0 londoncamerahireservices.co.uk
 0.0.0.0 londondanceschool.com
 0.0.0.0 londonfreweb.website.cv
@@ -346289,7 +346283,6 @@
 0.0.0.0 luminous-overjoyed-water.glitch.me
 0.0.0.0 luminous-sulfuric-diagram.glitch.me
 0.0.0.0 luminous-twilight-b0e05a.netlify.app
-0.0.0.0 luminouspower.com.pk
 0.0.0.0 luminoussilkydatabase--alfakhan.repl.co
 0.0.0.0 luminta.ru
 0.0.0.0 luminvestry.com
@@ -480975,7 +480968,6 @@
 0.0.0.0 streamline-local-manage-uid36729041.vercel.app
 0.0.0.0 streamlined-byte.vercel.app
 0.0.0.0 streamlined-exit.vercel.app
-0.0.0.0 streammobs.com
 0.0.0.0 streamnf.com
 0.0.0.0 streamoptcelexa.click
 0.0.0.0 streamseek.net
@@ -515860,7 +515852,6 @@
 0.0.0.0 www.gestion-colocanza.shop
 0.0.0.0 www.gestionale.musikfactory.it
 0.0.0.0 www.gestioncolocanza.click
-0.0.0.0 www.gestroom.it
 0.0.0.0 www.get-avast.com
 0.0.0.0 www.get-derila.com
 0.0.0.0 www.get-express-vpn.com
@@ -533845,7 +533836,6 @@
 0.0.0.0 www.webservis.gen.tr
 0.0.0.0 www.website-abcfa511.continentalcleaners.org
 0.0.0.0 www.website-hit-counters.com
-0.0.0.0 www.website.mypetapp.co.za
 0.0.0.0 www.websitealive3.com
 0.0.0.0 www.websitecompany.org
 0.0.0.0 www.websitehome.co.uk
