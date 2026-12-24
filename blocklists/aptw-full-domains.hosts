@@ -1,7 +1,7 @@
 # Title: APT Watch — Full Domain Blocklist
 # Description: All threat domains — merged internal + external feeds
-# Generated: 2026-12-24 12:33:53
-# Entries: 538780
+# Generated: 2026-12-24 18:35:02
+# Entries: 538784
 # Homepage: https://aptwatch.org
 # Sources: APT Watch + StevenBlack (base) + URLhaus + Phishing.Database + CoinBlockerLists
 #
@@ -164534,7 +164534,6 @@
 0.0.0.0 c2.hostcon.st
 0.0.0.0 c2.hustorla.ru
 0.0.0.0 c2.l.qq.com
-0.0.0.0 c2.mc-live.online
 0.0.0.0 c2.outster.com
 0.0.0.0 c2.popads.net
 0.0.0.0 c2.qbk1.com
@@ -169042,6 +169041,7 @@
 0.0.0.0 castrolprofessionalacademy.pl
 0.0.0.0 castromonitoramento.com.br
 0.0.0.0 castromunicipio.cl
+0.0.0.0 castroycontadores.com
 0.0.0.0 casts.ulitron.ru
 0.0.0.0 casts.virosat.ru
 0.0.0.0 castuning.com
@@ -170072,6 +170072,7 @@
 0.0.0.0 cclaquila.it
 0.0.0.0 ccleaner.fr
 0.0.0.0 ccleaner.gholam.ru
+0.0.0.0 ccleaner.gl
 0.0.0.0 cclnjcyzkhpwtyxbfsnolkpnpd.polished-shore-301017.uk.r.appspot.com
 0.0.0.0 cclose.com
 0.0.0.0 ccltdtt.com
@@ -182214,7 +182215,6 @@
 0.0.0.0 cocoad.jp
 0.0.0.0 cocoainnnbseslog.azurewebsites.net
 0.0.0.0 cocoas.dedspac.ru
-0.0.0.0 cocoflix.org.in
 0.0.0.0 cocoininbspro-lgnk.godaddysites.com
 0.0.0.0 coconnext.com
 0.0.0.0 coconut-economic-shrine.glitch.me
@@ -200498,6 +200498,7 @@
 0.0.0.0 dautzeuz.com
 0.0.0.0 dauw.ulitron.ru
 0.0.0.0 dauwvermobeek.click
+0.0.0.0 dav.aventura-valet-parking.com
 0.0.0.0 dava.ero-advertising.com
 0.0.0.0 davantance.com
 0.0.0.0 davaris.space
@@ -212134,6 +212135,7 @@
 0.0.0.0 dl-islamic-concentration-thu.trycloudflare.com
 0.0.0.0 dl-tornj.ir
 0.0.0.0 dl-trustwallet.com
+0.0.0.0 dl.1003b.56a.com
 0.0.0.0 dl.310939468.workers.dev
 0.0.0.0 dl.4ooi.net
 0.0.0.0 dl.apppash.com
@@ -212157,7 +212159,6 @@
 0.0.0.0 dl.logging.admicro.vn
 0.0.0.0 dl.mod30t.ir
 0.0.0.0 dl.myindustry.ir
-0.0.0.0 dl.natgo.cn
 0.0.0.0 dl.payforme.top
 0.0.0.0 dl.pejmanbarakati.ir
 0.0.0.0 dl.plusmaster.pro
@@ -215611,6 +215612,7 @@
 0.0.0.0 download.freeshare.link
 0.0.0.0 download.fyxm.net
 0.0.0.0 download.grandcloud.cn
+0.0.0.0 download.haozip.com
 0.0.0.0 download.heato.ru
 0.0.0.0 download.hitbox.com
 0.0.0.0 download.hivdakarakoc.com
@@ -216517,6 +216519,7 @@
 0.0.0.0 dreamtooz.ru
 0.0.0.0 dreamvalli.com
 0.0.0.0 dreamvention.myshopunity.com
+0.0.0.0 dreamwatchevent.com
 0.0.0.0 dreamweavesolutions.com
 0.0.0.0 dreamx.duckdns.org
 0.0.0.0 dreamxmaterials.com
@@ -216687,7 +216690,6 @@
 0.0.0.0 drgrossu.md
 0.0.0.0 drhankdelivered.com
 0.0.0.0 drharisinghjachak.com
-0.0.0.0 drhenrylopez.com
 0.0.0.0 drhhfddbwy.duckdns.org
 0.0.0.0 drias.dedspac.ru
 0.0.0.0 drias.ulitron.ru
@@ -236212,6 +236214,7 @@
 0.0.0.0 fabien.dumont.hangar2lheli.com
 0.0.0.0 fabilousonline.com
 0.0.0.0 fablabaltominho.pt
+0.0.0.0 fable-shine.com
 0.0.0.0 fable.dedspac.ru
 0.0.0.0 fableticsusnew.top
 0.0.0.0 faboat.in
@@ -247704,6 +247707,7 @@
 0.0.0.0 file.sharedd-project-document.workers.dev
 0.0.0.0 file.srfreightbd.com
 0.0.0.0 file.timanar.ru
+0.0.0.0 file.uhsea.com
 0.0.0.0 file.ulitron.ru
 0.0.0.0 file.zeahezea.sa.com
 0.0.0.0 file.ziyu.net
@@ -259710,7 +259714,6 @@
 0.0.0.0 gatherkeatles.com
 0.0.0.0 gathertexas.com
 0.0.0.0 gatherwith.azurewebsites.net
-0.0.0.0 gathkenya.com
 0.0.0.0 gati.websitedesignear.me
 0.0.0.0 gatica-chasseing.com
 0.0.0.0 gatimoli.fun
@@ -260102,7 +260105,6 @@
 0.0.0.0 gbon.it
 0.0.0.0 gboqsjortfonwtqj-dot-millinium.ey.r.appspot.com
 0.0.0.0 gbot-ai.org
-0.0.0.0 gboutros.howto.rocks
 0.0.0.0 gbp.ebayadvertising.triadretail.net
 0.0.0.0 gbp.pages.dev
 0.0.0.0 gbpostage-tracknow.com
@@ -261892,6 +261894,7 @@
 0.0.0.0 geny83h92.atwebpages.com
 0.0.0.0 genys.dedspac.ru
 0.0.0.0 genys.virosat.ru
+0.0.0.0 geo-foundation.vg
 0.0.0.0 geo-location.s-onetag.com
 0.0.0.0 geo-tracker.smadex.com
 0.0.0.0 geo.adobe.com
@@ -262308,7 +262311,6 @@
 0.0.0.0 gestiscionline.com
 0.0.0.0 gestiscismartbper.com
 0.0.0.0 gestmsmions.firebaseapp.com
-0.0.0.0 gestordeconfort.com
 0.0.0.0 gestordepartes.com
 0.0.0.0 gestoriacampalans.com
 0.0.0.0 gestoriaenparaguay.com.py
@@ -281436,6 +281438,7 @@
 0.0.0.0 helloemily.com
 0.0.0.0 helloes.ga
 0.0.0.0 hellofree.webyang69.workers.dev
+0.0.0.0 hellogptzh.com
 0.0.0.0 hellohunza.net
 0.0.0.0 hellojakarta.guide
 0.0.0.0 hellokarigor.xyz
@@ -289858,6 +289861,7 @@
 0.0.0.0 hr-directnews.myftp.biz
 0.0.0.0 hr-engine.xclaimwords.net
 0.0.0.0 hr-messages.com
+0.0.0.0 hr-survey.ma
 0.0.0.0 hr-systemmet.dk
 0.0.0.0 hr.bulletinshr.com
 0.0.0.0 hr.co-il.info
@@ -290573,7 +290577,6 @@
 0.0.0.0 htcsupport.webhop.me
 0.0.0.0 htd.com.np
 0.0.0.0 htd5.vip
-0.0.0.0 htdentshop.com
 0.0.0.0 htdf-id.xyz
 0.0.0.0 htdjhdetjethbsdhrhgaehrehsge-h288.vercel.app
 0.0.0.0 htdocs-bn2.pages.dev
@@ -469634,6 +469637,7 @@
 0.0.0.0 scan.ulitron.ru
 0.0.0.0 scan00091202200500001.lngenuityprep.com
 0.0.0.0 scanaudit.me
+0.0.0.0 scanbot.me
 0.0.0.0 scanctergi.store
 0.0.0.0 scandclanka.info
 0.0.0.0 scandefinform.com
@@ -469846,7 +469850,6 @@
 0.0.0.0 scnet.tv
 0.0.0.0 sco-verify7492.netlify.app
 0.0.0.0 scoad.ulitron.ru
-0.0.0.0 scoala1gherla.ro
 0.0.0.0 scoaladejoaca.ro
 0.0.0.0 scob.ulitron.ru
 0.0.0.0 scobs.dedspac.ru
@@ -471612,7 +471615,6 @@
 0.0.0.0 september.cityads.com
 0.0.0.0 septicidally.timanar.ru
 0.0.0.0 sepume-xokaxu.com
-0.0.0.0 seputartuban.com
 0.0.0.0 seq.ulitron.ru
 0.0.0.0 ser-tribune-require-bodies.trycloudflare.com
 0.0.0.0 ser.adledge.com
@@ -479555,6 +479557,7 @@
 0.0.0.0 static.target2sell.com
 0.0.0.0 static.tebrand.asia
 0.0.0.0 static.tebrand.vn
+0.0.0.0 static.topxgun.com
 0.0.0.0 static.track.omguk.com
 0.0.0.0 static.trackedweb.net
 0.0.0.0 static.tracking202.com
@@ -488220,6 +488223,7 @@
 0.0.0.0 tpg-wswhatsapp.cc
 0.0.0.0 tpmedia.online
 0.0.0.0 tpo-yu.xyz
+0.0.0.0 tpp.om-stock.com
 0.0.0.0 tpr.moolin.ru
 0.0.0.0 tps-wlb-uswest.dvgtm.akadns.net
 0.0.0.0 tps.doubleverify.com
@@ -497479,7 +497483,6 @@
 0.0.0.0 vert.ulitron.ru
 0.0.0.0 vertamedia.com
 0.0.0.0 verteplacencia.space
-0.0.0.0 vertex-42.top
 0.0.0.0 vertex-interchain.com
 0.0.0.0 vertex-invest-ai.com
 0.0.0.0 vertex-inviolex.live
@@ -507535,6 +507538,7 @@
 0.0.0.0 www.aptmatrix-trx.com
 0.0.0.0 www.aptracking1.com
 0.0.0.0 www.aptrafficnetwork.com
+0.0.0.0 www.aqianniao.com
 0.0.0.0 www.aquacareservices.co.in
 0.0.0.0 www.aquafit.sklep.pl
 0.0.0.0 www.aquafit24.pl
