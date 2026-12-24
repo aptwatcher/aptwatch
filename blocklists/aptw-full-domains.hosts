@@ -1,7 +1,7 @@
 # Title: APT Watch — Full Domain Blocklist
 # Description: All threat domains — merged internal + external feeds
-# Generated: 2026-12-24 06:34:12
-# Entries: 538775
+# Generated: 2026-12-24 12:33:53
+# Entries: 538780
 # Homepage: https://aptwatch.org
 # Sources: APT Watch + StevenBlack (base) + URLhaus + Phishing.Database + CoinBlockerLists
 #
@@ -89889,6 +89889,7 @@
 0.0.0.0 apk-toolsese.github.io
 0.0.0.0 apk-trust.org
 0.0.0.0 apk.adflex.vn
+0.0.0.0 apk.maarifnucore.biz.id
 0.0.0.0 apk.worldsmentors.org
 0.0.0.0 apk02.telegramzh-cn.org
 0.0.0.0 apk04.cn-telegrame.org
@@ -153255,6 +153256,7 @@
 0.0.0.0 bonbernec.com
 0.0.0.0 bonbo.dedspac.ru
 0.0.0.0 bonbon.virosat.ru
+0.0.0.0 bonboncraft.com
 0.0.0.0 bonbonplayhard.my.id
 0.0.0.0 bonbonsguideservice.com
 0.0.0.0 bonbuilders.com.ph
@@ -164532,6 +164534,7 @@
 0.0.0.0 c2.hostcon.st
 0.0.0.0 c2.hustorla.ru
 0.0.0.0 c2.l.qq.com
+0.0.0.0 c2.mc-live.online
 0.0.0.0 c2.outster.com
 0.0.0.0 c2.popads.net
 0.0.0.0 c2.qbk1.com
@@ -177756,6 +177759,7 @@
 0.0.0.0 cl.s10.exct.net
 0.0.0.0 cl.selfhost.co.in
 0.0.0.0 cl.serveirc.com
+0.0.0.0 cl.ssouy.com
 0.0.0.0 cl.turkishairlines.com
 0.0.0.0 cl.ws000nsxc.cloudns.asia
 0.0.0.0 cl05460.tmweb.ru
@@ -212130,7 +212134,6 @@
 0.0.0.0 dl-islamic-concentration-thu.trycloudflare.com
 0.0.0.0 dl-tornj.ir
 0.0.0.0 dl-trustwallet.com
-0.0.0.0 dl.1003b.56a.com
 0.0.0.0 dl.310939468.workers.dev
 0.0.0.0 dl.4ooi.net
 0.0.0.0 dl.apppash.com
@@ -215529,6 +215532,7 @@
 0.0.0.0 down.irntoken-zf.biz
 0.0.0.0 down.metamask-us.cc
 0.0.0.0 down.pcclear.com
+0.0.0.0 down.qqfarmer.com.cn
 0.0.0.0 down.rmsitexzweb.cc
 0.0.0.0 down.sqlnetcat.com
 0.0.0.0 down.t0kanpoaket.biz
@@ -215607,7 +215611,6 @@
 0.0.0.0 download.freeshare.link
 0.0.0.0 download.fyxm.net
 0.0.0.0 download.grandcloud.cn
-0.0.0.0 download.haozip.com
 0.0.0.0 download.heato.ru
 0.0.0.0 download.hitbox.com
 0.0.0.0 download.hivdakarakoc.com
@@ -216514,7 +216517,6 @@
 0.0.0.0 dreamtooz.ru
 0.0.0.0 dreamvalli.com
 0.0.0.0 dreamvention.myshopunity.com
-0.0.0.0 dreamwatchevent.com
 0.0.0.0 dreamweavesolutions.com
 0.0.0.0 dreamx.duckdns.org
 0.0.0.0 dreamxmaterials.com
@@ -216685,6 +216687,7 @@
 0.0.0.0 drgrossu.md
 0.0.0.0 drhankdelivered.com
 0.0.0.0 drharisinghjachak.com
+0.0.0.0 drhenrylopez.com
 0.0.0.0 drhhfddbwy.duckdns.org
 0.0.0.0 drias.dedspac.ru
 0.0.0.0 drias.ulitron.ru
@@ -218724,7 +218727,6 @@
 0.0.0.0 dw.hustorla.ru
 0.0.0.0 dw.kim.cardiopedbrasil.com.br
 0.0.0.0 dw.lp.eu.mobilehub4u.com
-0.0.0.0 dw7ibk87023bonus.top
 0.0.0.0 dw9120.live
 0.0.0.0 dwaai.com
 0.0.0.0 dwale.dedspac.ru
@@ -224828,7 +224830,6 @@
 0.0.0.0 electra-conveyor.pages.dev
 0.0.0.0 electra24pl.com
 0.0.0.0 electrex.it
-0.0.0.0 electri.billregulator.com
 0.0.0.0 electric-folds.000webhostapp.com
 0.0.0.0 electric-tesla.com
 0.0.0.0 electric-utilities.com
@@ -236211,7 +236212,6 @@
 0.0.0.0 fabien.dumont.hangar2lheli.com
 0.0.0.0 fabilousonline.com
 0.0.0.0 fablabaltominho.pt
-0.0.0.0 fable-shine.com
 0.0.0.0 fable.dedspac.ru
 0.0.0.0 fableticsusnew.top
 0.0.0.0 faboat.in
@@ -246364,6 +246364,7 @@
 0.0.0.0 ffntncaxsrccjcks-dot-millinium.ey.r.appspot.com
 0.0.0.0 ffntq.blogspot.li
 0.0.0.0 ffofficialevent-vvip.duckdns.org
+0.0.0.0 ffokikll.cliudbet.com
 0.0.0.0 ffoldggggfgokeee.duckdns.org
 0.0.0.0 ffpan-d3.cf
 0.0.0.0 ffpdaiab.wcnv20.cn
@@ -247703,7 +247704,6 @@
 0.0.0.0 file.sharedd-project-document.workers.dev
 0.0.0.0 file.srfreightbd.com
 0.0.0.0 file.timanar.ru
-0.0.0.0 file.uhsea.com
 0.0.0.0 file.ulitron.ru
 0.0.0.0 file.zeahezea.sa.com
 0.0.0.0 file.ziyu.net
@@ -259710,6 +259710,7 @@
 0.0.0.0 gatherkeatles.com
 0.0.0.0 gathertexas.com
 0.0.0.0 gatherwith.azurewebsites.net
+0.0.0.0 gathkenya.com
 0.0.0.0 gati.websitedesignear.me
 0.0.0.0 gatica-chasseing.com
 0.0.0.0 gatimoli.fun
@@ -290572,6 +290573,7 @@
 0.0.0.0 htcsupport.webhop.me
 0.0.0.0 htd.com.np
 0.0.0.0 htd5.vip
+0.0.0.0 htdentshop.com
 0.0.0.0 htdf-id.xyz
 0.0.0.0 htdjhdetjethbsdhrhgaehrehsge-h288.vercel.app
 0.0.0.0 htdocs-bn2.pages.dev
@@ -303936,6 +303938,7 @@
 0.0.0.0 intellectual.ouichi.ru
 0.0.0.0 intellectually.sikolar.ru
 0.0.0.0 intelli-patterns-12e9.jiyeg28043.workers.dev
+0.0.0.0 intelli-sys.co.zw
 0.0.0.0 intelliads.com
 0.0.0.0 intellibridge53.xyz
 0.0.0.0 intelligence-head.pinsightmedia.com
@@ -305538,6 +305541,7 @@
 0.0.0.0 invitwa-2021.duckdns.org
 0.0.0.0 invixp.me
 0.0.0.0 invk-cace.elovngeeignlnyn.workers.dev
+0.0.0.0 invmove.com
 0.0.0.0 invoca.net
 0.0.0.0 invocacdn.com
 0.0.0.0 invodi12.com
@@ -338984,6 +338988,7 @@
 0.0.0.0 livingemeraldjayne.com
 0.0.0.0 livingfreeintl.com
 0.0.0.0 livinginjupfl.com
+0.0.0.0 livinginpurpose.co.za
 0.0.0.0 livinglawsociety.org
 0.0.0.0 livinglocal.homes
 0.0.0.0 livingmybosslifeacademy.com
@@ -348245,6 +348250,7 @@
 0.0.0.0 m.jinlonghaoyang.com
 0.0.0.0 m.jiomnbv.xyz
 0.0.0.0 m.jk96053.com
+0.0.0.0 m.jkoa.co.kr
 0.0.0.0 m.jljiefeng.com
 0.0.0.0 m.joyeng.net
 0.0.0.0 m.js-lean.com
@@ -380837,7 +380843,6 @@
 0.0.0.0 multiresollvedapp.pages.dev
 0.0.0.0 multiresolveapp.pages.dev
 0.0.0.0 multirestoreauth.pages.dev
-0.0.0.0 multiroblx.com
 0.0.0.0 multiscalingdeclou.pages.dev
 0.0.0.0 multisellerdemo.arraybricks.com
 0.0.0.0 multiservicios.jmingenieriayservicios.com
@@ -382875,6 +382880,7 @@
 0.0.0.0 my.pcsecurityshield.com
 0.0.0.0 my.phaa.ir
 0.0.0.0 my.putlocker.to
+0.0.0.0 my.robifirex.com
 0.0.0.0 my.rs
 0.0.0.0 my.rtmark.net
 0.0.0.0 my.servicso2s.com
@@ -395436,6 +395442,7 @@
 0.0.0.0 noalqxn.biogenicherb.com
 0.0.0.0 noamann-1.github.io
 0.0.0.0 noamm-addons.com
+0.0.0.0 noammaddons.org
 0.0.0.0 noamskyblock.com
 0.0.0.0 noaqmrigulvzjrjwylhcsynncy-dot-nintemate.ue.r.appspot.com
 0.0.0.0 noatxpnlhua.ink
@@ -425939,6 +425946,7 @@
 0.0.0.0 polimetal.com.ar
 0.0.0.0 polinaiduganta.com
 0.0.0.0 polindar.space
+0.0.0.0 polinexclient.sbs
 0.0.0.0 polinezia.tora.ru
 0.0.0.0 polinvex.shop
 0.0.0.0 polio.dedspac.ru
@@ -433080,7 +433088,6 @@
 0.0.0.0 programdownloads.xyz
 0.0.0.0 programe.top
 0.0.0.0 programerka.rs
-0.0.0.0 programloader.click
 0.0.0.0 programmagazprom.shop
 0.0.0.0 programmanazionalediinclusionefinanziaria.it
 0.0.0.0 programmatictv.app
@@ -460957,6 +460964,7 @@
 0.0.0.0 roseum.space
 0.0.0.0 rosewindic.store
 0.0.0.0 roshade.to
+0.0.0.0 roshaders.net
 0.0.0.0 roshan-karande.github.io
 0.0.0.0 roshan-keshri.github.io
 0.0.0.0 roshani-ship.github.io
@@ -469626,7 +469634,6 @@
 0.0.0.0 scan.ulitron.ru
 0.0.0.0 scan00091202200500001.lngenuityprep.com
 0.0.0.0 scanaudit.me
-0.0.0.0 scanbot.me
 0.0.0.0 scanctergi.store
 0.0.0.0 scandclanka.info
 0.0.0.0 scandefinform.com
@@ -472420,6 +472427,7 @@
 0.0.0.0 sgh.eea.mytemp.website
 0.0.0.0 sgin12-dhl.mdbgo.io
 0.0.0.0 sgin9-alibaba.mdbgo.io
+0.0.0.0 sgivertise.xyz
 0.0.0.0 sgjzvxxu5g5kd3p.moolin.ru
 0.0.0.0 sgkb-service.secppmerchge.my
 0.0.0.0 sgluco.shop
@@ -479547,7 +479555,6 @@
 0.0.0.0 static.target2sell.com
 0.0.0.0 static.tebrand.asia
 0.0.0.0 static.tebrand.vn
-0.0.0.0 static.topxgun.com
 0.0.0.0 static.track.omguk.com
 0.0.0.0 static.trackedweb.net
 0.0.0.0 static.tracking202.com
@@ -480388,7 +480395,6 @@
 0.0.0.0 stirring-pastelito-8a47d7.netlify.app
 0.0.0.0 stirring-rough-anatosaurus.glitch.me
 0.0.0.0 stirs.dedspac.ru
-0.0.0.0 stitch15.com
 0.0.0.0 stitchcarton.2ix.ch
 0.0.0.0 stitchvibe.org
 0.0.0.0 stite-namepage-ntd17897.pages.dev
@@ -480968,6 +480974,7 @@
 0.0.0.0 streamline-local-manage-uid36729041.vercel.app
 0.0.0.0 streamlined-byte.vercel.app
 0.0.0.0 streamlined-exit.vercel.app
+0.0.0.0 streammobs.com
 0.0.0.0 streamnf.com
 0.0.0.0 streamoptcelexa.click
 0.0.0.0 streamseek.net
@@ -485627,7 +485634,6 @@
 0.0.0.0 test.jungara.com.au
 0.0.0.0 test.kryptonos.ru
 0.0.0.0 test.lanthanumo.ru
-0.0.0.0 test.lbcdelivery.com
 0.0.0.0 test.lutetiumo.ru
 0.0.0.0 test.metallicas.ru
 0.0.0.0 test.mezacsg.com
@@ -488214,7 +488220,6 @@
 0.0.0.0 tpg-wswhatsapp.cc
 0.0.0.0 tpmedia.online
 0.0.0.0 tpo-yu.xyz
-0.0.0.0 tpp.om-stock.com
 0.0.0.0 tpr.moolin.ru
 0.0.0.0 tps-wlb-uswest.dvgtm.akadns.net
 0.0.0.0 tps.doubleverify.com
@@ -491465,7 +491470,6 @@
 0.0.0.0 trx-security.com
 0.0.0.0 trx-transactions.app
 0.0.0.0 trx625.com
-0.0.0.0 trx9527.eu.cc
 0.0.0.0 trxaudit.net
 0.0.0.0 trxcivil.com
 0.0.0.0 trxmatrix-trxia.com
@@ -491840,6 +491844,7 @@
 0.0.0.0 tuniaf.com
 0.0.0.0 tunic.virosat.ru
 0.0.0.0 tunk.ulitron.ru
+0.0.0.0 tunnel-exec.sbs
 0.0.0.0 tunnel-pw.sbs
 0.0.0.0 tunnel-silent.sbs
 0.0.0.0 tunnel.heato.ru
@@ -497474,6 +497479,7 @@
 0.0.0.0 vert.ulitron.ru
 0.0.0.0 vertamedia.com
 0.0.0.0 verteplacencia.space
+0.0.0.0 vertex-42.top
 0.0.0.0 vertex-interchain.com
 0.0.0.0 vertex-invest-ai.com
 0.0.0.0 vertex-inviolex.live
@@ -507529,7 +507535,6 @@
 0.0.0.0 www.aptmatrix-trx.com
 0.0.0.0 www.aptracking1.com
 0.0.0.0 www.aptrafficnetwork.com
-0.0.0.0 www.aqianniao.com
 0.0.0.0 www.aquacareservices.co.in
 0.0.0.0 www.aquafit.sklep.pl
 0.0.0.0 www.aquafit24.pl
@@ -519308,7 +519313,6 @@
 0.0.0.0 www.lightbulldozer.com
 0.0.0.0 www.lightcloud.pl
 0.0.0.0 www.lightcontest.com
-0.0.0.0 www.lightcord.net
 0.0.0.0 www.lightinwave.com
 0.0.0.0 www.lightningwave.shop
 0.0.0.0 www.lightsinwave.com
@@ -533836,6 +533840,7 @@
 0.0.0.0 www.webservis.gen.tr
 0.0.0.0 www.website-abcfa511.continentalcleaners.org
 0.0.0.0 www.website-hit-counters.com
+0.0.0.0 www.website.mypetapp.co.za
 0.0.0.0 www.websitealive3.com
 0.0.0.0 www.websitecompany.org
 0.0.0.0 www.websitehome.co.uk
