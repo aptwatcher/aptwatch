@@ -1,7 +1,7 @@
 # Title: APT Watch — Full Domain Blocklist
 # Description: All threat domains — merged internal + external feeds
-# Generated: 2026-12-26 00:33:59
-# Entries: 538821
+# Generated: 2026-12-26 06:06:09
+# Entries: 538818
 # Homepage: https://aptwatch.org
 # Sources: APT Watch + StevenBlack (base) + URLhaus + Phishing.Database + CoinBlockerLists
 #
@@ -3759,6 +3759,7 @@
 0.0.0.0 1069626095.corolain.ru
 0.0.0.0 1069984764.marak.ru
 0.0.0.0 106a03ad.shhy98.com.cn
+0.0.0.0 106b.com
 0.0.0.0 106bet365.com
 0.0.0.0 106unofm.com
 0.0.0.0 107-175-155-251.cprapid.com
@@ -32879,6 +32880,7 @@
 0.0.0.0 6afe7890.lv163.com.cn
 0.0.0.0 6agidu9ij5mhxku18doz2up.qwo231sdx.club
 0.0.0.0 6ahdbuiabda.vercel.app
+0.0.0.0 6ak-tehnik.si
 0.0.0.0 6am8rid67tw.typeform.com
 0.0.0.0 6amateure.net
 0.0.0.0 6amn.com
@@ -92482,7 +92484,6 @@
 0.0.0.0 app.smartyou.es
 0.0.0.0 app.smoothfunctionalguide.com
 0.0.0.0 app.smtp2go.com.login.new.session.5zed87f8.oscarmahl.de
-0.0.0.0 app.snipastekn.cn
 0.0.0.0 app.snipercrm.io
 0.0.0.0 app.software-phile.com
 0.0.0.0 app.solayer.bond
@@ -175842,6 +175843,7 @@
 0.0.0.0 chippy.virosat.ru
 0.0.0.0 chips.dedspac.ru
 0.0.0.0 chips.ulitron.ru
+0.0.0.0 chiptune.com
 0.0.0.0 chiptuning.lviv.ua
 0.0.0.0 chipvisionoptics.com
 0.0.0.0 chirag815.github.io
@@ -181521,7 +181523,6 @@
 0.0.0.0 cn.rkzmx.com
 0.0.0.0 cn.sekmx.com
 0.0.0.0 cn.sqhuabang.com
-0.0.0.0 cn.unionlever.com
 0.0.0.0 cn.vcbjmx.com
 0.0.0.0 cn.voranfi.ru
 0.0.0.0 cn.wanbo18.pro
@@ -215523,7 +215524,6 @@
 0.0.0.0 down.irntoken-zf.biz
 0.0.0.0 down.metamask-us.cc
 0.0.0.0 down.pcclear.com
-0.0.0.0 down.qqfarmer.com.cn
 0.0.0.0 down.rmsitexzweb.cc
 0.0.0.0 down.sqlnetcat.com
 0.0.0.0 down.t0kanpoaket.biz
@@ -215588,6 +215588,7 @@
 0.0.0.0 download.allegro-market.com
 0.0.0.0 download.arundelschool.net
 0.0.0.0 download.browseraccelerator.com
+0.0.0.0 download.caihong.com
 0.0.0.0 download.cdn.sharelive.net
 0.0.0.0 download.cdn.torchbrowser.com
 0.0.0.0 download.doumaibiji.cn
@@ -289849,6 +289850,7 @@
 0.0.0.0 hr-directnews.myftp.biz
 0.0.0.0 hr-engine.xclaimwords.net
 0.0.0.0 hr-messages.com
+0.0.0.0 hr-survey.ma
 0.0.0.0 hr-systemmet.dk
 0.0.0.0 hr.bulletinshr.com
 0.0.0.0 hr.co-il.info
@@ -290564,6 +290566,7 @@
 0.0.0.0 htcsupport.webhop.me
 0.0.0.0 htd.com.np
 0.0.0.0 htd5.vip
+0.0.0.0 htdentshop.com
 0.0.0.0 htdf-id.xyz
 0.0.0.0 htdjhdetjethbsdhrhgaehrehsge-h288.vercel.app
 0.0.0.0 htdocs-bn2.pages.dev
@@ -295831,6 +295834,7 @@
 0.0.0.0 ifs.bg
 0.0.0.0 ifs.dedspac.ru
 0.0.0.0 ifsc.spazeit.com
+0.0.0.0 ifsgroup.co.zw
 0.0.0.0 ifsjab.pages.dev
 0.0.0.0 ifst2.de
 0.0.0.0 ift7698-hash.github.io
@@ -358143,7 +358147,6 @@
 0.0.0.0 marlosalvador.adv.br
 0.0.0.0 marlots.com
 0.0.0.0 marlow.bluestaging.com
-0.0.0.0 marlowclient.net
 0.0.0.0 marlowehouse.com
 0.0.0.0 marlowpillow.sjv.io
 0.0.0.0 marls.dedspac.ru
@@ -396467,7 +396470,6 @@
 0.0.0.0 northernriverspestcontrol.com.au
 0.0.0.0 northernsafety-dot-exceldownloads.uk.r.appspot.com
 0.0.0.0 northernshieldai.digital
-0.0.0.0 northernvirginiaeyeassociates.com
 0.0.0.0 northfacepolska.pl
 0.0.0.0 northfacewyprzedaz.org
 0.0.0.0 northforkbedandbreakfast.com
@@ -397217,7 +397219,6 @@
 0.0.0.0 nov.bortogat.ru
 0.0.0.0 nov.dedspac.ru
 0.0.0.0 nova-75.com
-0.0.0.0 nova-client.com
 0.0.0.0 nova-client.st
 0.0.0.0 nova-itacard.azurewebsites.net
 0.0.0.0 nova-office.pl
@@ -407980,7 +407981,6 @@
 0.0.0.0 opseaclick98.vercel.app
 0.0.0.0 opseaclick99.vercel.app
 0.0.0.0 opseamint-19.vercel.app
-0.0.0.0 opsecmod.st
 0.0.0.0 opsensea-web3.com
 0.0.0.0 opsg3iztv.top
 0.0.0.0 opsin.dedspac.ru
@@ -409109,7 +409109,6 @@
 0.0.0.0 orin.ulitron.ru
 0.0.0.0 orinasmagr.store
 0.0.0.0 oringo-client.com
-0.0.0.0 oringo-client.net
 0.0.0.0 orinokoworks.com
 0.0.0.0 orion-trace.pages.dev
 0.0.0.0 orion-vault-6r1.pages.dev
@@ -430769,7 +430768,6 @@
 0.0.0.0 prestation-urgenceqc.ca
 0.0.0.0 prestationqc-interac.ca
 0.0.0.0 presteel.com.my
-0.0.0.0 prestigeclient.net
 0.0.0.0 prestigeconsultingint.com
 0.0.0.0 prestigecustodialservices.com
 0.0.0.0 prestigedunjour.com
@@ -522465,7 +522463,6 @@
 0.0.0.0 www.okafintralis.cc
 0.0.0.0 www.okafintralis.pro
 0.0.0.0 www.okguut.0jehpdghe.lol
-0.0.0.0 www.okhan.net
 0.0.0.0 www.oktrk.com
 0.0.0.0 www.okucia24.com
 0.0.0.0 www.okulary-wieloogniskowe-pl.com
