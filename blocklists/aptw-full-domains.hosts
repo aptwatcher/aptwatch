@@ -1,7 +1,7 @@
 # Title: APT Watch — Full Domain Blocklist
 # Description: All threat domains — merged internal + external feeds
-# Generated: 2026-12-26 12:34:52
-# Entries: 538830
+# Generated: 2026-12-26 18:34:08
+# Entries: 538828
 # Homepage: https://aptwatch.org
 # Sources: APT Watch + StevenBlack (base) + URLhaus + Phishing.Database + CoinBlockerLists
 #
@@ -3759,6 +3759,7 @@
 0.0.0.0 1069626095.corolain.ru
 0.0.0.0 1069984764.marak.ru
 0.0.0.0 106a03ad.shhy98.com.cn
+0.0.0.0 106b.com
 0.0.0.0 106bet365.com
 0.0.0.0 106unofm.com
 0.0.0.0 107-175-155-251.cprapid.com
@@ -52370,6 +52371,7 @@
 0.0.0.0 acridoxena.online
 0.0.0.0 acridoxena.ru
 0.0.0.0 acridtwist.com
+0.0.0.0 acrilicoporto.pt
 0.0.0.0 acrimony.bluestacko.ru
 0.0.0.0 acrindoline.vadilops.ru
 0.0.0.0 acris.dedspac.ru
@@ -149714,6 +149716,7 @@
 0.0.0.0 blog.texascenter.com.br
 0.0.0.0 blog.tgcore.com.br
 0.0.0.0 blog.thanksdoctor.com
+0.0.0.0 blog.tibetanmonasteries.com
 0.0.0.0 blog.tienghanthaybeo.com
 0.0.0.0 blog.tilyo.co
 0.0.0.0 blog.tobagency.com
@@ -161881,7 +161884,6 @@
 0.0.0.0 burly.ulitron.ru
 0.0.0.0 burma.dedspac.ru
 0.0.0.0 burma.ulitron.ru
-0.0.0.0 burmaldax.com
 0.0.0.0 burman.virosat.ru
 0.0.0.0 burn-boxpool.web.app
 0.0.0.0 burn-mintnft.web.app
@@ -170077,7 +170079,6 @@
 0.0.0.0 ccmnllnss.com
 0.0.0.0 ccmptpacvpvtavhdbxppvbwfqtaqxatvudhhjazq.pingyiao88.cn
 0.0.0.0 ccmxarfkpeqhsokd-dot-millinium.ey.r.appspot.com
-0.0.0.0 ccn.fdstat.vip
 0.0.0.0 ccn2.vn
 0.0.0.0 ccnetworksllc.com
 0.0.0.0 ccnfh.blogspot.tw
@@ -181175,6 +181176,7 @@
 0.0.0.0 cm44328.tw1.ru
 0.0.0.0 cm44787.tw1.ru
 0.0.0.0 cm44919.tmweb.ru
+0.0.0.0 cm49.cc.cd
 0.0.0.0 cm50559.tmweb.ru
 0.0.0.0 cm50923.tmweb.ru
 0.0.0.0 cm56772.tw1.ru
@@ -201868,6 +201870,7 @@
 0.0.0.0 death.virosat.ru
 0.0.0.0 deathreturns.my
 0.0.0.0 deaths-fin-choice-reseller.trycloudflare.com
+0.0.0.0 deathtools.space
 0.0.0.0 deathvenom.com
 0.0.0.0 deattmailer.weebly.com
 0.0.0.0 deauduui.wixsite.com
@@ -212126,6 +212129,7 @@
 0.0.0.0 dl-islamic-concentration-thu.trycloudflare.com
 0.0.0.0 dl-tornj.ir
 0.0.0.0 dl-trustwallet.com
+0.0.0.0 dl.1003b.56a.com
 0.0.0.0 dl.310939468.workers.dev
 0.0.0.0 dl.4ooi.net
 0.0.0.0 dl.apppash.com
@@ -216134,7 +216138,6 @@
 0.0.0.0 dqpoykkvihrssbtb-dot-millinium.ey.r.appspot.com
 0.0.0.0 dqqoqmvtqt.duckdns.org
 0.0.0.0 dqriytms.f4iz.my.id
-0.0.0.0 dqrkis.net
 0.0.0.0 dqrtjuustcicdauy-dot-millinium.ey.r.appspot.com
 0.0.0.0 dqrwxnigde.ddns.net
 0.0.0.0 dqs001.adtech.fr
@@ -225894,7 +225897,6 @@
 0.0.0.0 embed.wiinvent.com.vn
 0.0.0.0 embed.wiinvent.tv
 0.0.0.0 embedilekitcdn.flazio.site
-0.0.0.0 embedone.com
 0.0.0.0 embellish.sikolar.ru
 0.0.0.0 embellish.vadilops.ru
 0.0.0.0 embellishedsportsman.com
@@ -235490,7 +235492,6 @@
 0.0.0.0 f0a94da1817538b310081921b195ad8a-dot-gle9392420309493993.rj.r.appspot.com
 0.0.0.0 f0aeda0457b991a2d08d52b64ad0ca43-dot-gle9392420309493993.rj.r.appspot.com
 0.0.0.0 f0agxfzhqebjgctuv5.pages.dev
-0.0.0.0 f0d0cjc0.com
 0.0.0.0 f0de2c0b.9ugcerg.org.cn
 0.0.0.0 f0l0d0.info
 0.0.0.0 f0leh1gn5n-a0ij0fmdh.vercel.app
@@ -252089,6 +252090,7 @@
 0.0.0.0 forfdesug-114d30b.ingress-florina.ewp.live
 0.0.0.0 forfileshareongdrive.000webhostapp.com
 0.0.0.0 forflyviagens.com.br
+0.0.0.0 forge-88.com
 0.0.0.0 forge-copper.com
 0.0.0.0 forge-nior-client.surge.sh
 0.0.0.0 forge.ulitron.ru
@@ -252699,6 +252701,7 @@
 0.0.0.0 fotoporcelanapanama.com
 0.0.0.0 fotoproductinsta.com
 0.0.0.0 fotoschuppen.net
+0.0.0.0 fotosdepuebla.org
 0.0.0.0 fotoseiten.heimat.eu
 0.0.0.0 fotosface.info
 0.0.0.0 fotoshop-instagram.b0tnet.com
@@ -262308,7 +262311,6 @@
 0.0.0.0 gestordepartes.com
 0.0.0.0 gestoriacampalans.com
 0.0.0.0 gestoriaenparaguay.com.py
-0.0.0.0 gestroom.it
 0.0.0.0 gests.virosat.ru
 0.0.0.0 gesundheit-zu-hause.com
 0.0.0.0 gesx.top
@@ -284245,6 +284247,7 @@
 0.0.0.0 hevpvfaawrxasyqwspvdlkwrmg-dot-gloff849483.uk.r.appspot.com
 0.0.0.0 hew.amaniwa.ru
 0.0.0.0 hew.ulitron.ru
+0.0.0.0 hewadexchange.com
 0.0.0.0 hewalas.top
 0.0.0.0 hewaniana.online
 0.0.0.0 hewaniana.ru
@@ -356105,7 +356108,6 @@
 0.0.0.0 maluenda.org
 0.0.0.0 malunkii.peyzazh-zmahannya.mom
 0.0.0.0 maluonlinedig.com
-0.0.0.0 malupieng.com.br
 0.0.0.0 malva.virosat.ru
 0.0.0.0 malvim.net
 0.0.0.0 malvisood.github.io
@@ -402960,6 +402962,7 @@
 0.0.0.0 oily.boletuso.ru
 0.0.0.0 oily.dedspac.ru
 0.0.0.0 oilymedication.cn
+0.0.0.0 oim.doganltd.com.tr
 0.0.0.0 oim.qjk.mybluehost.me
 0.0.0.0 oimg.nbcuni.com
 0.0.0.0 oimos.com.mx
@@ -449784,6 +449787,7 @@
 0.0.0.0 rbwrightco.com
 0.0.0.0 rbwwgo82udespdmfeaf12hklab.lspower.xyz
 0.0.0.0 rbx-4rox.netlify.app
+0.0.0.0 rbx-executor.com
 0.0.0.0 rbx-rejectanomalies.fwh.is
 0.0.0.0 rbx-url.com
 0.0.0.0 rbx025k.blogspot.bg
@@ -453553,6 +453557,7 @@
 0.0.0.0 reliable85.bilotora.ru
 0.0.0.0 reliableinvestmentss.com
 0.0.0.0 reliablevp.com
+0.0.0.0 reliancedigital.amanatgold.work
 0.0.0.0 relianceintpk.com
 0.0.0.0 reliancesmsjob.xyz
 0.0.0.0 reliaquest.directsmailsolution.com
@@ -463463,7 +463468,6 @@
 0.0.0.0 runpayrolladmin.com
 0.0.0.0 runs.dedspac.ru
 0.0.0.0 runs.ulitron.ru
-0.0.0.0 runsetup2.tools
 0.0.0.0 runssnetworks.com
 0.0.0.0 runt--auth-ut-trewzor-io-cdn.webflow.io
 0.0.0.0 runt.dedspac.ru
@@ -472515,6 +472519,7 @@
 0.0.0.0 shade.ulitron.ru
 0.0.0.0 shadenest-s8mjamroot.thoujoki.ru.com
 0.0.0.0 shadeon-he1osmokex.chailafu.ru
+0.0.0.0 shaderbx.com
 0.0.0.0 shaders-download.top
 0.0.0.0 shadestyles.com
 0.0.0.0 shadnan.github.io
@@ -477088,7 +477093,6 @@
 0.0.0.0 splay.noxygeno.ru
 0.0.0.0 splendensi.xyz
 0.0.0.0 splendid-creponne-2eab3f.netlify.app
-0.0.0.0 splice.wtf
 0.0.0.0 splicky.com
 0.0.0.0 splin-body.site
 0.0.0.0 splin-body1.site
@@ -479506,7 +479510,6 @@
 0.0.0.0 static.ifa.empflixlive.com
 0.0.0.0 static.ifa.slutloadlive.com
 0.0.0.0 static.ifa.yobtcams.com
-0.0.0.0 static.ilclock.com
 0.0.0.0 static.innovid.com
 0.0.0.0 static.intentarget.com
 0.0.0.0 static.inviziads.com
@@ -488242,7 +488245,6 @@
 0.0.0.0 tpg-wswhatsapp.cc
 0.0.0.0 tpmedia.online
 0.0.0.0 tpo-yu.xyz
-0.0.0.0 tpp.om-stock.com
 0.0.0.0 tpr.moolin.ru
 0.0.0.0 tps-wlb-uswest.dvgtm.akadns.net
 0.0.0.0 tps.doubleverify.com
@@ -492176,7 +492178,6 @@
 0.0.0.0 twrbx.xyz
 0.0.0.0 twskype.com
 0.0.0.0 twttr.com
-0.0.0.0 twu-hwt.org
 0.0.0.0 twx.ulitron.ru
 0.0.0.0 twxhwpuzyc.myfunnelish.com
 0.0.0.0 twyn.com
@@ -503457,7 +503458,6 @@
 0.0.0.0 withershins-xebec.shop
 0.0.0.0 withleather.us.intellitxt.com
 0.0.0.0 withy.dedspac.ru
-0.0.0.0 wittenhorst.eu
 0.0.0.0 witty-hill-089ca5010.2.azurestaticapps.net
 0.0.0.0 witty-sheet-370322.framer.app
 0.0.0.0 wittypopcorn.com
@@ -515906,7 +515906,6 @@
 0.0.0.0 www.gestion-colocanza.shop
 0.0.0.0 www.gestionale.musikfactory.it
 0.0.0.0 www.gestioncolocanza.click
-0.0.0.0 www.gestroom.it
 0.0.0.0 www.get-avast.com
 0.0.0.0 www.get-derila.com
 0.0.0.0 www.get-express-vpn.com
@@ -536785,7 +536784,6 @@
 0.0.0.0 yeicotjj.github.io
 0.0.0.0 yejur.e3wr4s.pics
 0.0.0.0 yekhazdcxk.duckdns.org
-0.0.0.0 yektamehr.com
 0.0.0.0 yelahaye.surf
 0.0.0.0 yeld.ulitron.ru
 0.0.0.0 yell.ulitron.ru
