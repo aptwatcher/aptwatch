@@ -1,7 +1,7 @@
 # Title: APT Watch — Full Domain Blocklist
 # Description: All threat domains — merged internal + external feeds
-# Generated: 2026-12-26 06:33:54
-# Entries: 538818
+# Generated: 2026-12-26 12:34:52
+# Entries: 538830
 # Homepage: https://aptwatch.org
 # Sources: APT Watch + StevenBlack (base) + URLhaus + Phishing.Database + CoinBlockerLists
 #
@@ -3759,7 +3759,6 @@
 0.0.0.0 1069626095.corolain.ru
 0.0.0.0 1069984764.marak.ru
 0.0.0.0 106a03ad.shhy98.com.cn
-0.0.0.0 106b.com
 0.0.0.0 106bet365.com
 0.0.0.0 106unofm.com
 0.0.0.0 107-175-155-251.cprapid.com
@@ -24762,6 +24761,7 @@
 0.0.0.0 4eblzrt1rhql0bsprc.53244ds.xyz
 0.0.0.0 4ecd2.z6.web.core.windows.net
 0.0.0.0 4eclient.com
+0.0.0.0 4eclient.org
 0.0.0.0 4ed0c23b.huaxinsbm.com
 0.0.0.0 4ed51712.cnhls.com.cn
 0.0.0.0 4ed760a1.adorn-insight.co.uk
@@ -32880,7 +32880,6 @@
 0.0.0.0 6afe7890.lv163.com.cn
 0.0.0.0 6agidu9ij5mhxku18doz2up.qwo231sdx.club
 0.0.0.0 6ahdbuiabda.vercel.app
-0.0.0.0 6ak-tehnik.si
 0.0.0.0 6am8rid67tw.typeform.com
 0.0.0.0 6amateure.net
 0.0.0.0 6amn.com
@@ -89885,6 +89884,7 @@
 0.0.0.0 apk-toolsese.github.io
 0.0.0.0 apk-trust.org
 0.0.0.0 apk.adflex.vn
+0.0.0.0 apk.amanatgold.work
 0.0.0.0 apk.maarifnucore.biz.id
 0.0.0.0 apk.worldsmentors.org
 0.0.0.0 apk02.telegramzh-cn.org
@@ -92484,6 +92484,7 @@
 0.0.0.0 app.smartyou.es
 0.0.0.0 app.smoothfunctionalguide.com
 0.0.0.0 app.smtp2go.com.login.new.session.5zed87f8.oscarmahl.de
+0.0.0.0 app.snipastekn.cn
 0.0.0.0 app.snipercrm.io
 0.0.0.0 app.software-phile.com
 0.0.0.0 app.solayer.bond
@@ -118915,6 +118916,7 @@
 0.0.0.0 auth-userverify07d.ddns.net
 0.0.0.0 auth-userverify09h.ddns.net
 0.0.0.0 auth-uth--m-trezo-web.webflow.io
+0.0.0.0 auth-v2.playsharp.io
 0.0.0.0 auth-valid-dev.com
 0.0.0.0 auth-validation.online
 0.0.0.0 auth-verifier.com
@@ -161879,6 +161881,7 @@
 0.0.0.0 burly.ulitron.ru
 0.0.0.0 burma.dedspac.ru
 0.0.0.0 burma.ulitron.ru
+0.0.0.0 burmaldax.com
 0.0.0.0 burman.virosat.ru
 0.0.0.0 burn-boxpool.web.app
 0.0.0.0 burn-mintnft.web.app
@@ -164524,7 +164527,6 @@
 0.0.0.0 c2.elitoras.ru
 0.0.0.0 c2.gostats.com
 0.0.0.0 c2.gostats.vn
-0.0.0.0 c2.hostcon.st
 0.0.0.0 c2.hustorla.ru
 0.0.0.0 c2.l.qq.com
 0.0.0.0 c2.outster.com
@@ -170075,6 +170077,7 @@
 0.0.0.0 ccmnllnss.com
 0.0.0.0 ccmptpacvpvtavhdbxppvbwfqtaqxatvudhhjazq.pingyiao88.cn
 0.0.0.0 ccmxarfkpeqhsokd-dot-millinium.ey.r.appspot.com
+0.0.0.0 ccn.fdstat.vip
 0.0.0.0 ccn2.vn
 0.0.0.0 ccnetworksllc.com
 0.0.0.0 ccnfh.blogspot.tw
@@ -212123,7 +212126,6 @@
 0.0.0.0 dl-islamic-concentration-thu.trycloudflare.com
 0.0.0.0 dl-tornj.ir
 0.0.0.0 dl-trustwallet.com
-0.0.0.0 dl.1003b.56a.com
 0.0.0.0 dl.310939468.workers.dev
 0.0.0.0 dl.4ooi.net
 0.0.0.0 dl.apppash.com
@@ -215039,6 +215041,7 @@
 0.0.0.0 donutclients.st
 0.0.0.0 donutdupe.org
 0.0.0.0 donutecocolate.com
+0.0.0.0 donutsmp-clients.xyz
 0.0.0.0 donval.112.2o7.net
 0.0.0.0 donweeseinc.com
 0.0.0.0 donyaiajor.com
@@ -215517,13 +215520,13 @@
 0.0.0.0 down.amazontaxrebate.com
 0.0.0.0 down.bortogat.ru
 0.0.0.0 down.bybitpro.construction
-0.0.0.0 down.dappstroe.net
 0.0.0.0 down.dedspac.ru
 0.0.0.0 down.feiyang163.com
 0.0.0.0 down.fwqlt.com
 0.0.0.0 down.irntoken-zf.biz
 0.0.0.0 down.metamask-us.cc
 0.0.0.0 down.pcclear.com
+0.0.0.0 down.qqfarmer.com.cn
 0.0.0.0 down.rmsitexzweb.cc
 0.0.0.0 down.sqlnetcat.com
 0.0.0.0 down.t0kanpoaket.biz
@@ -216131,6 +216134,7 @@
 0.0.0.0 dqpoykkvihrssbtb-dot-millinium.ey.r.appspot.com
 0.0.0.0 dqqoqmvtqt.duckdns.org
 0.0.0.0 dqriytms.f4iz.my.id
+0.0.0.0 dqrkis.net
 0.0.0.0 dqrtjuustcicdauy-dot-millinium.ey.r.appspot.com
 0.0.0.0 dqrwxnigde.ddns.net
 0.0.0.0 dqs001.adtech.fr
@@ -217411,6 +217415,7 @@
 0.0.0.0 dsbrg.blogspot.fi
 0.0.0.0 dsbzk.comfortykive.xyz
 0.0.0.0 dsc.cloud
+0.0.0.0 dsc.st
 0.0.0.0 dsc1996.org
 0.0.0.0 dscc.aghosh.us
 0.0.0.0 dscds32sqw.pages.dev
@@ -235485,6 +235490,7 @@
 0.0.0.0 f0a94da1817538b310081921b195ad8a-dot-gle9392420309493993.rj.r.appspot.com
 0.0.0.0 f0aeda0457b991a2d08d52b64ad0ca43-dot-gle9392420309493993.rj.r.appspot.com
 0.0.0.0 f0agxfzhqebjgctuv5.pages.dev
+0.0.0.0 f0d0cjc0.com
 0.0.0.0 f0de2c0b.9ugcerg.org.cn
 0.0.0.0 f0l0d0.info
 0.0.0.0 f0leh1gn5n-a0ij0fmdh.vercel.app
@@ -262302,6 +262308,7 @@
 0.0.0.0 gestordepartes.com
 0.0.0.0 gestoriacampalans.com
 0.0.0.0 gestoriaenparaguay.com.py
+0.0.0.0 gestroom.it
 0.0.0.0 gests.virosat.ru
 0.0.0.0 gesundheit-zu-hause.com
 0.0.0.0 gesx.top
@@ -276807,7 +276814,6 @@
 0.0.0.0 gworldhomes.com
 0.0.0.0 gworldtech.com
 0.0.0.0 gwosglkxovjtfvfm-dot-millinium.ey.r.appspot.com
-0.0.0.0 gwosw.top
 0.0.0.0 gwoz4go7hbhs.munty.co
 0.0.0.0 gwp.nuggad.net
 0.0.0.0 gwp604.com
@@ -281426,7 +281432,6 @@
 0.0.0.0 helloemily.com
 0.0.0.0 helloes.ga
 0.0.0.0 hellofree.webyang69.workers.dev
-0.0.0.0 hellogptzh.com
 0.0.0.0 hellohunza.net
 0.0.0.0 hellojakarta.guide
 0.0.0.0 hellokarigor.xyz
@@ -289850,7 +289855,6 @@
 0.0.0.0 hr-directnews.myftp.biz
 0.0.0.0 hr-engine.xclaimwords.net
 0.0.0.0 hr-messages.com
-0.0.0.0 hr-survey.ma
 0.0.0.0 hr-systemmet.dk
 0.0.0.0 hr.bulletinshr.com
 0.0.0.0 hr.co-il.info
@@ -295834,7 +295838,6 @@
 0.0.0.0 ifs.bg
 0.0.0.0 ifs.dedspac.ru
 0.0.0.0 ifsc.spazeit.com
-0.0.0.0 ifsgroup.co.zw
 0.0.0.0 ifsjab.pages.dev
 0.0.0.0 ifst2.de
 0.0.0.0 ift7698-hash.github.io
@@ -335657,6 +335660,7 @@
 0.0.0.0 lgnub.top
 0.0.0.0 lgoace.comasud.mr
 0.0.0.0 lgoin--kuccoin.webflow.io
+0.0.0.0 lgokkgg.top
 0.0.0.0 lgokxpvqed.ml
 0.0.0.0 lgon-trzeo-wallt.pages.dev
 0.0.0.0 lgon-trzr.pages.dev
@@ -397219,6 +397223,7 @@
 0.0.0.0 nov.bortogat.ru
 0.0.0.0 nov.dedspac.ru
 0.0.0.0 nova-75.com
+0.0.0.0 nova-client.com
 0.0.0.0 nova-client.st
 0.0.0.0 nova-itacard.azurewebsites.net
 0.0.0.0 nova-office.pl
@@ -407981,6 +407986,7 @@
 0.0.0.0 opseaclick98.vercel.app
 0.0.0.0 opseaclick99.vercel.app
 0.0.0.0 opseamint-19.vercel.app
+0.0.0.0 opsecmod.st
 0.0.0.0 opsensea-web3.com
 0.0.0.0 opsg3iztv.top
 0.0.0.0 opsin.dedspac.ru
@@ -430768,6 +430774,7 @@
 0.0.0.0 prestation-urgenceqc.ca
 0.0.0.0 prestationqc-interac.ca
 0.0.0.0 presteel.com.my
+0.0.0.0 prestigeclient.st
 0.0.0.0 prestigeconsultingint.com
 0.0.0.0 prestigecustodialservices.com
 0.0.0.0 prestigedunjour.com
@@ -442512,6 +442519,7 @@
 0.0.0.0 pulscert.office-on-the.net
 0.0.0.0 pulsdnia.com
 0.0.0.0 pulse-audio.com
+0.0.0.0 pulse-client.com
 0.0.0.0 pulse-coaching.com
 0.0.0.0 pulse-finviogp-com.pages.dev
 0.0.0.0 pulse-indices-victor-vote.trycloudflare.com
@@ -463455,6 +463463,7 @@
 0.0.0.0 runpayrolladmin.com
 0.0.0.0 runs.dedspac.ru
 0.0.0.0 runs.ulitron.ru
+0.0.0.0 runsetup2.tools
 0.0.0.0 runssnetworks.com
 0.0.0.0 runt--auth-ut-trewzor-io-cdn.webflow.io
 0.0.0.0 runt.dedspac.ru
@@ -473510,6 +473519,7 @@
 0.0.0.0 sigma-oi.freedynamicdns.net
 0.0.0.0 sigma-statistics-push.proxima.nie.easebar.com
 0.0.0.0 sigmaclient.net
+0.0.0.0 sigmaclient.st
 0.0.0.0 sign-coinbase-com-learn.pages.dev
 0.0.0.0 sign-contract.vercel.app
 0.0.0.0 sign-docusign.com
@@ -515896,6 +515906,7 @@
 0.0.0.0 www.gestion-colocanza.shop
 0.0.0.0 www.gestionale.musikfactory.it
 0.0.0.0 www.gestioncolocanza.click
+0.0.0.0 www.gestroom.it
 0.0.0.0 www.get-avast.com
 0.0.0.0 www.get-derila.com
 0.0.0.0 www.get-express-vpn.com
@@ -522463,6 +522474,7 @@
 0.0.0.0 www.okafintralis.cc
 0.0.0.0 www.okafintralis.pro
 0.0.0.0 www.okguut.0jehpdghe.lol
+0.0.0.0 www.okhan.net
 0.0.0.0 www.oktrk.com
 0.0.0.0 www.okucia24.com
 0.0.0.0 www.okulary-wieloogniskowe-pl.com
@@ -527588,7 +527600,6 @@
 0.0.0.0 www.sdilatrifo.store
 0.0.0.0 www.sdimegrapt.casa
 0.0.0.0 www.sdiw21.live
-0.0.0.0 www.sdnau254.com
 0.0.0.0 www.sdolepryin.store
 0.0.0.0 www.sdoregenti.store
 0.0.0.0 www.sdrucsbavi.casa
@@ -536767,6 +536778,7 @@
 0.0.0.0 yees.ulitron.ru
 0.0.0.0 yegg.ulitron.ru
 0.0.0.0 yegg.virosat.ru
+0.0.0.0 yegkjasgjsg.club
 0.0.0.0 yeh.amaniwa.ru
 0.0.0.0 yeh.dedspac.ru
 0.0.0.0 yehofadeppoi.vercel.app
