@@ -1,7 +1,7 @@
 # Title: APT Watch — Full Domain Blocklist
 # Description: All threat domains — merged internal + external feeds
-# Generated: 2026-12-25 18:34:26
-# Entries: 538829
+# Generated: 2026-12-26 00:33:59
+# Entries: 538821
 # Homepage: https://aptwatch.org
 # Sources: APT Watch + StevenBlack (base) + URLhaus + Phishing.Database + CoinBlockerLists
 #
@@ -3759,7 +3759,6 @@
 0.0.0.0 1069626095.corolain.ru
 0.0.0.0 1069984764.marak.ru
 0.0.0.0 106a03ad.shhy98.com.cn
-0.0.0.0 106b.com
 0.0.0.0 106bet365.com
 0.0.0.0 106unofm.com
 0.0.0.0 107-175-155-251.cprapid.com
@@ -33440,7 +33439,6 @@
 0.0.0.0 6server.com
 0.0.0.0 6sgts7fgxkbh2oqdlzcqf2l.liusanjie.cc
 0.0.0.0 6sibd.ktt55.my.id
-0.0.0.0 6sim.vip
 0.0.0.0 6sjqd.hp.peraichi.com
 0.0.0.0 6sjx6vz6uaznkb.qwo231sdx.club
 0.0.0.0 6sk5s.school
@@ -61601,7 +61599,6 @@
 0.0.0.0 aegina.virosat.ru
 0.0.0.0 aegir.ulitron.ru
 0.0.0.0 aegirine.bluestacko.ru
-0.0.0.0 aegis.best
 0.0.0.0 aegis.bluestacko.ru
 0.0.0.0 aegis.bortogat.ru
 0.0.0.0 aegis.dedspac.ru
@@ -86650,6 +86647,7 @@
 0.0.0.0 anubhutitewari.github.io
 0.0.0.0 anubis-client.net
 0.0.0.0 anubis.matsuro.ru
+0.0.0.0 anubisclient.site
 0.0.0.0 anuevadelpa.com
 0.0.0.0 anugerahbestari.com
 0.0.0.0 anugerahmakmur.com
@@ -89693,7 +89691,6 @@
 0.0.0.0 api.yieldlove-ad-serving.net
 0.0.0.0 api.yu3.io
 0.0.0.0 api.zanox.com
-0.0.0.0 api.zc3dw.xyz
 0.0.0.0 api.zcoup.com
 0.0.0.0 api.zhy333.com
 0.0.0.0 api.zvythe.dpdns.org
@@ -136694,6 +136691,7 @@
 0.0.0.0 basteknikleri.com
 0.0.0.0 basten.virosat.ru
 0.0.0.0 basterbeek.com
+0.0.0.0 basterd-files.cfd
 0.0.0.0 basterr.popunder.ru
 0.0.0.0 bastes.dedspac.ru
 0.0.0.0 bastes.matsuro.ru
@@ -169767,6 +169765,7 @@
 0.0.0.0 cc-yahoo-inc.org
 0.0.0.0 cc.adingo.jp
 0.0.0.0 cc.bridgetrack.com
+0.0.0.0 cc.calis.exchange
 0.0.0.0 cc.chango.com
 0.0.0.0 cc.connextra.com
 0.0.0.0 cc.elitoras.ru
@@ -170935,7 +170934,6 @@
 0.0.0.0 cdn.teads.tv
 0.0.0.0 cdn.teads.tv.edgekey.net
 0.0.0.0 cdn.teamskeetimages.com
-0.0.0.0 cdn.templates-pro.com
 0.0.0.0 cdn.tinypass.com
 0.0.0.0 cdn.tkeswain-cdn2.cc
 0.0.0.0 cdn.topsrvimp.com
@@ -175844,7 +175842,6 @@
 0.0.0.0 chippy.virosat.ru
 0.0.0.0 chips.dedspac.ru
 0.0.0.0 chips.ulitron.ru
-0.0.0.0 chiptune.com
 0.0.0.0 chiptuning.lviv.ua
 0.0.0.0 chipvisionoptics.com
 0.0.0.0 chirag815.github.io
@@ -181173,7 +181170,6 @@
 0.0.0.0 cm44328.tw1.ru
 0.0.0.0 cm44787.tw1.ru
 0.0.0.0 cm44919.tmweb.ru
-0.0.0.0 cm49.cc.cd
 0.0.0.0 cm50559.tmweb.ru
 0.0.0.0 cm50923.tmweb.ru
 0.0.0.0 cm56772.tw1.ru
@@ -207563,7 +207559,6 @@
 0.0.0.0 devtemp.a3.fr
 0.0.0.0 devtesting.club
 0.0.0.0 devtheinter.net
-0.0.0.0 devtool.ruball.cl
 0.0.0.0 devtool.site
 0.0.0.0 devtransf.com
 0.0.0.0 devvivekgautam-coder.github.io
@@ -215336,6 +215331,7 @@
 0.0.0.0 dotfoods.officesecure.online
 0.0.0.0 dotgovshortener.dotgov.uk
 0.0.0.0 doth.dedspac.ru
+0.0.0.0 dothebest.store
 0.0.0.0 dotilo.com
 0.0.0.0 dotimerie-ai.net
 0.0.0.0 dotimerie.com
@@ -215592,7 +215588,6 @@
 0.0.0.0 download.allegro-market.com
 0.0.0.0 download.arundelschool.net
 0.0.0.0 download.browseraccelerator.com
-0.0.0.0 download.caihong.com
 0.0.0.0 download.cdn.sharelive.net
 0.0.0.0 download.cdn.torchbrowser.com
 0.0.0.0 download.doumaibiji.cn
@@ -245664,7 +245659,6 @@
 0.0.0.0 fervortracer.com
 0.0.0.0 feryansae.desiarigreenmlicaferhe.link
 0.0.0.0 ferysambo.akuanakmamah.de.pubgmobile-new.event-redeem.com
-0.0.0.0 ferzidmentol.com
 0.0.0.0 fes-auth.com
 0.0.0.0 fes.aba.vg
 0.0.0.0 fes.dedspac.ru
@@ -246493,7 +246487,6 @@
 0.0.0.0 fgbnx.blogspot.tw
 0.0.0.0 fgbtb.blogspot.am
 0.0.0.0 fgbtb.blogspot.sn
-0.0.0.0 fgbvtrewsd09879809.eu.cc
 0.0.0.0 fgc.services
 0.0.0.0 fgcfgx3dfms.pages.dev
 0.0.0.0 fgchjkhgfggs.weebly.com
@@ -247701,6 +247694,7 @@
 0.0.0.0 file.sharedd-project-document.workers.dev
 0.0.0.0 file.srfreightbd.com
 0.0.0.0 file.timanar.ru
+0.0.0.0 file.uhsea.com
 0.0.0.0 file.ulitron.ru
 0.0.0.0 file.zeahezea.sa.com
 0.0.0.0 file.ziyu.net
@@ -262307,7 +262301,6 @@
 0.0.0.0 gestordepartes.com
 0.0.0.0 gestoriacampalans.com
 0.0.0.0 gestoriaenparaguay.com.py
-0.0.0.0 gestroom.it
 0.0.0.0 gests.virosat.ru
 0.0.0.0 gesundheit-zu-hause.com
 0.0.0.0 gesx.top
@@ -264468,8 +264461,8 @@
 0.0.0.0 gist101-3equhuxyy-sytrret.vercel.app
 0.0.0.0 gist247xyz.000webhostapp.com
 0.0.0.0 gistelperuwelz.top
-0.0.0.0 gistgithub.live
 0.0.0.0 gistmesoccer.com
+0.0.0.0 gistpad.com
 0.0.0.0 gists.ulitron.ru
 0.0.0.0 gisttyed.tk
 0.0.0.0 gistwatchdog.com
@@ -265018,7 +265011,6 @@
 0.0.0.0 glaze-uneven-woodwind.glitch.me
 0.0.0.0 glaze.dedspac.ru
 0.0.0.0 glaze.ulitron.ru
-0.0.0.0 glazedclient.info
 0.0.0.0 glazgrambot.ru
 0.0.0.0 glaziovii.ru
 0.0.0.0 glazy.virosat.ru
@@ -276814,6 +276806,7 @@
 0.0.0.0 gworldhomes.com
 0.0.0.0 gworldtech.com
 0.0.0.0 gwosglkxovjtfvfm-dot-millinium.ey.r.appspot.com
+0.0.0.0 gwosw.top
 0.0.0.0 gwoz4go7hbhs.munty.co
 0.0.0.0 gwp.nuggad.net
 0.0.0.0 gwp604.com
@@ -290571,7 +290564,6 @@
 0.0.0.0 htcsupport.webhop.me
 0.0.0.0 htd.com.np
 0.0.0.0 htd5.vip
-0.0.0.0 htdentshop.com
 0.0.0.0 htdf-id.xyz
 0.0.0.0 htdjhdetjethbsdhrhgaehrehsge-h288.vercel.app
 0.0.0.0 htdocs-bn2.pages.dev
@@ -299875,7 +299867,6 @@
 0.0.0.0 inferioresposicionesdetarifacomunaldeboliviaamigosplus020202.487829connect3.repl.co
 0.0.0.0 inferna.iad-03.braze.com
 0.0.0.0 infernally.bibliota.ru
-0.0.0.0 infernodigital.net
 0.0.0.0 infert.com.br.usrfiles.com
 0.0.0.0 infertilitysolutioncenter.com
 0.0.0.0 infervector.org
@@ -303479,7 +303470,6 @@
 0.0.0.0 installment-payu-ios.maklifedairy.in
 0.0.0.0 installment-payu.maklifedairy.in
 0.0.0.0 installomator.com
-0.0.0.0 installs78.tools
 0.0.0.0 installwebapp.info
 0.0.0.0 instaloaded.000webhostapp.com
 0.0.0.0 instaloginpage.xyz
@@ -303937,6 +303927,7 @@
 0.0.0.0 intellectual.ouichi.ru
 0.0.0.0 intellectually.sikolar.ru
 0.0.0.0 intelli-patterns-12e9.jiyeg28043.workers.dev
+0.0.0.0 intelli-sys.co.zw
 0.0.0.0 intelliads.com
 0.0.0.0 intellibridge53.xyz
 0.0.0.0 intelligence-head.pinsightmedia.com
@@ -306353,7 +306344,6 @@
 0.0.0.0 iporwanie.pl
 0.0.0.0 iporwanie.waw.pl
 0.0.0.0 iporwaniedziecka24.com.pl
-0.0.0.0 ipoteka.top
 0.0.0.0 ipovcon2020.ssu.edu.ph
 0.0.0.0 ipovvgtdyfkjaefu-dot-millinium.ey.r.appspot.com
 0.0.0.0 ipplan.my-virtual-panel.com
@@ -320574,7 +320564,6 @@
 0.0.0.0 kalywines.com.cn
 0.0.0.0 kam-net.ci
 0.0.0.0 kamagragen.com
-0.0.0.0 kamaikendraapk.com.in
 0.0.0.0 kamal-deep-131.github.io
 0.0.0.0 kamalhaichiri.com
 0.0.0.0 kamaliakhaddarfabrics.com
@@ -371550,7 +371539,6 @@
 0.0.0.0 microsoftupdate.fr
 0.0.0.0 microsoftupdate67.wixsite.com
 0.0.0.0 microsoftupdated.com
-0.0.0.0 microsoftupdateonline.com
 0.0.0.0 microsoftupdatestore.weebly.com
 0.0.0.0 microsoftvoice00-officepassowrd-updateco8980-microsoftautoma-u0.s3.eu-de.cloud-object-storage.appdomain.cloud
 0.0.0.0 microsoftvoice0ffice3650-messagevoicemessage-listenvoice908voic.s3.eu-de.cloud-object-storage.appdomain.cloud
@@ -376182,7 +376170,6 @@
 0.0.0.0 modal-systemic.com
 0.0.0.0 modal.dedspac.ru
 0.0.0.0 modal.ulitron.ru
-0.0.0.0 modalinference.com
 0.0.0.0 modaloverm.store
 0.0.0.0 modanofaa.pages.dev
 0.0.0.0 modaroduscocote.com
@@ -396480,6 +396467,7 @@
 0.0.0.0 northernriverspestcontrol.com.au
 0.0.0.0 northernsafety-dot-exceldownloads.uk.r.appspot.com
 0.0.0.0 northernshieldai.digital
+0.0.0.0 northernvirginiaeyeassociates.com
 0.0.0.0 northfacepolska.pl
 0.0.0.0 northfacewyprzedaz.org
 0.0.0.0 northforkbedandbreakfast.com
@@ -444616,6 +444604,7 @@
 0.0.0.0 qingtian.wtshaabp.cyou
 0.0.0.0 qingtian.zypofl.xyz
 0.0.0.0 qingyutiankong.github.io
+0.0.0.0 qiniuyunxz.yxflzs.com
 0.0.0.0 qinnan.pilot45.com
 0.0.0.0 qinrenwang.com.cn
 0.0.0.0 qintaz.com
@@ -449864,7 +449853,6 @@
 0.0.0.0 rbxmulti.cv
 0.0.0.0 rbxtools.kg
 0.0.0.0 rbxtools.to
-0.0.0.0 rbxtwin.com
 0.0.0.0 rbxus25.blogspot.am
 0.0.0.0 rbxus25.blogspot.ba
 0.0.0.0 rbxus25.blogspot.bg
@@ -457994,6 +457982,7 @@
 0.0.0.0 rightstrackerviraladvocates.vercel.app
 0.0.0.0 rightsviralimpact-xi.vercel.app
 0.0.0.0 righttopregnantpower.com
+0.0.0.0 rightwork.net
 0.0.0.0 rigiaperga.casa
 0.0.0.0 rigil.virosat.ru
 0.0.0.0 rigister-app-mps.com
@@ -460981,6 +460970,7 @@
 0.0.0.0 roseum.space
 0.0.0.0 rosewindic.store
 0.0.0.0 roshade.to
+0.0.0.0 roshaders.app
 0.0.0.0 roshaders.net
 0.0.0.0 roshan-karande.github.io
 0.0.0.0 roshan-keshri.github.io
@@ -469668,6 +469658,7 @@
 0.0.0.0 scanner.heato.ru
 0.0.0.0 scanning-chat.vercel.app
 0.0.0.0 scanning-keep.vercel.app
+0.0.0.0 scannow.sbs
 0.0.0.0 scano.in
 0.0.0.0 scanonedrivepdf.hpsprs.net
 0.0.0.0 scanroute.pro
@@ -482930,7 +482921,6 @@
 0.0.0.0 sync.livejasmin.com
 0.0.0.0 sync.logly.co.jp
 0.0.0.0 sync.mathtag.com
-0.0.0.0 sync.microsoftupdateonline.com
 0.0.0.0 sync.monarchads.com
 0.0.0.0 sync.outbrain.com
 0.0.0.0 sync.pulseradius.com
@@ -483706,7 +483696,6 @@
 0.0.0.0 taiwan.news-pravda.com
 0.0.0.0 taiyangchengwangshangkaihuqunaliya.verifytoken.com
 0.0.0.0 taizfbuhgowpawhafyuq23nb2v9kq0rmg.oast.fun
-0.0.0.0 taizi.fdstat.vip
 0.0.0.0 taj.dedspac.ru
 0.0.0.0 tajikistan.noyaidetipio.qpon
 0.0.0.0 tajnder.pl
@@ -487871,7 +487860,6 @@
 0.0.0.0 tools.ztod.com
 0.0.0.0 tools2.hitbox.com
 0.0.0.0 toolsa.hitbox.com
-0.0.0.0 toolset17.tools
 0.0.0.0 toolshare.com.tr
 0.0.0.0 toolsonline-eu.shop
 0.0.0.0 toolsthem.xp3.biz
@@ -492180,6 +492168,7 @@
 0.0.0.0 twrbx.xyz
 0.0.0.0 twskype.com
 0.0.0.0 twttr.com
+0.0.0.0 twu-hwt.org
 0.0.0.0 twx.ulitron.ru
 0.0.0.0 twxhwpuzyc.myfunnelish.com
 0.0.0.0 twyn.com
@@ -493367,6 +493356,7 @@
 0.0.0.0 unisecproper.org
 0.0.0.0 uniservergenssofting.weebly.com
 0.0.0.0 unisexually.timanar.ru
+0.0.0.0 unishade.cc
 0.0.0.0 unisvap.cc
 0.0.0.0 unisvap.me
 0.0.0.0 unisvap.pro
@@ -497409,6 +497399,7 @@
 0.0.0.0 verify-page-now-m-52o1.vercel.app
 0.0.0.0 verify-page-now-m-nuun.vercel.app
 0.0.0.0 verify-page-ownership-request-url-id100084025420.vercel.app
+0.0.0.0 verify-security.cc
 0.0.0.0 verify-signinoutlexchangeadmin.com
 0.0.0.0 verify-trust-waller-com-centre-kyc.vercel.app
 0.0.0.0 verify-your-page-help-2-2gdy.vercel.app
@@ -507583,6 +507574,7 @@
 0.0.0.0 www.aptmatrix-trx.com
 0.0.0.0 www.aptracking1.com
 0.0.0.0 www.aptrafficnetwork.com
+0.0.0.0 www.aqianniao.com
 0.0.0.0 www.aquacareservices.co.in
 0.0.0.0 www.aquafit.sklep.pl
 0.0.0.0 www.aquafit24.pl
@@ -515906,7 +515898,6 @@
 0.0.0.0 www.gestion-colocanza.shop
 0.0.0.0 www.gestionale.musikfactory.it
 0.0.0.0 www.gestioncolocanza.click
-0.0.0.0 www.gestroom.it
 0.0.0.0 www.get-avast.com
 0.0.0.0 www.get-derila.com
 0.0.0.0 www.get-express-vpn.com
@@ -538188,6 +538179,7 @@
 0.0.0.0 zhermopultix.co
 0.0.0.0 zhermopultix.digital
 0.0.0.0 zhh08b3.wixsite.com
+0.0.0.0 zhigao5191.com
 0.0.0.0 zhihu-web-analytics.zhihu.com
 0.0.0.0 zhilan.ru
 0.0.0.0 zhirok.com
