@@ -1,7 +1,7 @@
 # Title: APT Watch — Full Domain Blocklist
 # Description: All threat domains — merged internal + external feeds
-# Generated: 2026-12-27 00:34:17
-# Entries: 532900
+# Generated: 2026-12-27 06:05:12
+# Entries: 532897
 # Homepage: https://aptwatch.org
 # Sources: APT Watch + StevenBlack (base) + URLhaus + Phishing.Database + CoinBlockerLists
 #
@@ -3759,7 +3759,6 @@
 0.0.0.0 1069626095.corolain.ru
 0.0.0.0 1069984764.marak.ru
 0.0.0.0 106a03ad.shhy98.com.cn
-0.0.0.0 106b.com
 0.0.0.0 106bet365.com
 0.0.0.0 106unofm.com
 0.0.0.0 107-175-155-251.cprapid.com
@@ -48555,7 +48554,6 @@
 0.0.0.0 accesssynch.ukit.me
 0.0.0.0 accesstcunet.com
 0.0.0.0 accessteam.iceiy.com
-0.0.0.0 accesstelematics.com
 0.0.0.0 accessthecurrentlyattweb.square.site
 0.0.0.0 accesstrials.store
 0.0.0.0 accessunfidet.servequake.com
@@ -156363,6 +156361,7 @@
 0.0.0.0 bridge3.sftpcloud.ir
 0.0.0.0 bridge33.sftpcloud.ir
 0.0.0.0 bridge4event.com
+0.0.0.0 bridge73.com
 0.0.0.0 bridgeanchor.com
 0.0.0.0 bridgebase.fr
 0.0.0.0 bridgebologna.it
@@ -171224,6 +171223,7 @@
 0.0.0.0 ceramic.sikolar.ru
 0.0.0.0 ceramicacano.es
 0.0.0.0 ceramicasalinas.com
+0.0.0.0 ceramicasaosebastiao.com.br
 0.0.0.0 ceramide.bortogat.ru
 0.0.0.0 ceramide.timanar.ru
 0.0.0.0 ceramikaczary.pl
@@ -176968,7 +176968,6 @@
 0.0.0.0 cl.s10.exct.net
 0.0.0.0 cl.selfhost.co.in
 0.0.0.0 cl.serveirc.com
-0.0.0.0 cl.ssouy.com
 0.0.0.0 cl.turkishairlines.com
 0.0.0.0 cl.ws000nsxc.cloudns.asia
 0.0.0.0 cl05460.tmweb.ru
@@ -215935,7 +215934,6 @@
 0.0.0.0 dro-admin-ods.insolvency-development.co.uk
 0.0.0.0 dro-facturepro-orange-france.duckdns.org
 0.0.0.0 dro-psbox.dns-cloud.net
-0.0.0.0 dro.pm
 0.0.0.0 droaiowspeks.com
 0.0.0.0 droatzf.sbs
 0.0.0.0 droatzg.sbs
@@ -261075,6 +261073,7 @@
 0.0.0.0 gestordepartes.com
 0.0.0.0 gestoriacampalans.com
 0.0.0.0 gestoriaenparaguay.com.py
+0.0.0.0 gestroom.it
 0.0.0.0 gests.virosat.ru
 0.0.0.0 gesundheit-zu-hause.com
 0.0.0.0 gesx.top
@@ -302602,6 +302601,7 @@
 0.0.0.0 intellectual.ouichi.ru
 0.0.0.0 intellectually.sikolar.ru
 0.0.0.0 intelli-patterns-12e9.jiyeg28043.workers.dev
+0.0.0.0 intelli-sys.co.zw
 0.0.0.0 intelliads.com
 0.0.0.0 intellibridge53.xyz
 0.0.0.0 intelligence-head.pinsightmedia.com
@@ -322472,7 +322472,6 @@
 0.0.0.0 kiryanaoffers.com
 0.0.0.0 kis.dedspac.ru
 0.0.0.0 kis.hosteurope.de.rechnungcheck.live
-0.0.0.0 kis.marketing
 0.0.0.0 kis.ulitron.ru
 0.0.0.0 kish.dedspac.ru
 0.0.0.0 kish.io
@@ -342308,7 +342307,6 @@
 0.0.0.0 londamiachels.tk
 0.0.0.0 london-delight.ga
 0.0.0.0 london-healthcare.com
-0.0.0.0 londonairportstransfer.co.uk
 0.0.0.0 londoncamerahireservices.co.uk
 0.0.0.0 londondanceschool.com
 0.0.0.0 londonfreweb.website.cv
@@ -354195,7 +354193,6 @@
 0.0.0.0 makemathfun.us
 0.0.0.0 makemeheal.us.intellitxt.com
 0.0.0.0 makemelogs.ga
-0.0.0.0 makemewin.club
 0.0.0.0 makemeyourradio.com
 0.0.0.0 makemillion.website.ytwwrntym.com
 0.0.0.0 makemillions.pw.ytwwrntym.com
@@ -371825,6 +371822,7 @@
 0.0.0.0 missglamworld.com
 0.0.0.0 missgypsywhitemoon.com.au
 0.0.0.0 misshaus.org
+0.0.0.0 missileperformance.hu
 0.0.0.0 missingmacros.net
 0.0.0.0 missinooer.tk
 0.0.0.0 missiodeinetwork.org
@@ -394757,6 +394755,7 @@
 0.0.0.0 northernriverspestcontrol.com.au
 0.0.0.0 northernsafety-dot-exceldownloads.uk.r.appspot.com
 0.0.0.0 northernshieldai.digital
+0.0.0.0 northernvirginiaeyeassociates.com
 0.0.0.0 northfacepolska.pl
 0.0.0.0 northfacewyprzedaz.org
 0.0.0.0 northga.rocks
@@ -458436,7 +458435,6 @@
 0.0.0.0 roms.ulitron.ru
 0.0.0.0 romsidns.com
 0.0.0.0 romsomsifd.com
-0.0.0.0 romulti.me
 0.0.0.0 romvtipjpscernax-dot-millinium.ey.r.appspot.com
 0.0.0.0 ron-marom12.github.io
 0.0.0.0 ron-s10ltrt0f-dscaravanservices.vercel.app
@@ -469362,7 +469360,6 @@
 0.0.0.0 september.cityads.com
 0.0.0.0 septicidally.timanar.ru
 0.0.0.0 sepume-xokaxu.com
-0.0.0.0 seputartuban.com
 0.0.0.0 seq.ulitron.ru
 0.0.0.0 ser-tribune-require-bodies.trycloudflare.com
 0.0.0.0 ser.adledge.com
@@ -470163,7 +470160,6 @@
 0.0.0.0 sgh.eea.mytemp.website
 0.0.0.0 sgin12-dhl.mdbgo.io
 0.0.0.0 sgin9-alibaba.mdbgo.io
-0.0.0.0 sgivertise.xyz
 0.0.0.0 sgjzvxxu5g5kd3p.moolin.ru
 0.0.0.0 sgkb-service.secppmerchge.my
 0.0.0.0 sgluco.shop
@@ -480186,7 +480182,6 @@
 0.0.0.0 swiftdryblowdryers.org
 0.0.0.0 swiftearn.click
 0.0.0.0 swiftfieldxc.vercel.app
-0.0.0.0 swiftfusion.tech
 0.0.0.0 swiftnodeaccessrefix.pages.dev
 0.0.0.0 swiftnoderessolves.pages.dev
 0.0.0.0 swiftonyx16.com
@@ -511783,6 +511778,7 @@
 0.0.0.0 www.gestion-colocanza.shop
 0.0.0.0 www.gestionale.musikfactory.it
 0.0.0.0 www.gestioncolocanza.click
+0.0.0.0 www.gestroom.it
 0.0.0.0 www.get-avast.com
 0.0.0.0 www.get-derila.com
 0.0.0.0 www.get-express-vpn.com
@@ -523694,6 +523690,7 @@
 0.0.0.0 www.stanthedonutman.com
 0.0.0.0 www.star-advertising.com
 0.0.0.0 www.staratomatm.org
+0.0.0.0 www.starcountry.net
 0.0.0.0 www.stark-ertragnavis.live
 0.0.0.0 www.stark-ertragnavis.pro
 0.0.0.0 www.stark-ertragstein.net
