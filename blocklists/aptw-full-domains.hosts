@@ -1,7 +1,7 @@
 # Title: APT Watch — Full Domain Blocklist
 # Description: All threat domains — merged internal + external feeds
-# Generated: 2026-12-27 16:59:43
-# Entries: 532903
+# Generated: 2026-12-27 18:34:05
+# Entries: 532907
 # Homepage: https://aptwatch.org
 # Sources: APT Watch + StevenBlack (base) + URLhaus + Phishing.Database + CoinBlockerLists
 #
@@ -124930,6 +124930,7 @@
 0.0.0.0 ba4b6a4e-006e-422c-933e-f1579f7804b8-00-1mjqsvn63diwj.kirk.replit.dev
 0.0.0.0 ba4cc121fe1678ca1c7a256a86781bf8-dot-gle9392420309493993.rj.r.appspot.com
 0.0.0.0 ba4gf.icu
+0.0.0.0 ba4l3cgmle52.chunhuawuduhtd.com
 0.0.0.0 ba5db9e4.00agt8.shop
 0.0.0.0 ba65byliss.ru
 0.0.0.0 ba7227f2.adorn-insight.co.uk
@@ -214548,6 +214549,7 @@
 0.0.0.0 down.irntoken-zf.biz
 0.0.0.0 down.metamask-us.cc
 0.0.0.0 down.pcclear.com
+0.0.0.0 down.qqfarmer.com.cn
 0.0.0.0 down.rmsitexzweb.cc
 0.0.0.0 down.sqlnetcat.com
 0.0.0.0 down.t0kanpoaket.biz
@@ -264692,6 +264694,7 @@
 0.0.0.0 glyph-hub.pages.dev
 0.0.0.0 glyph.ulitron.ru
 0.0.0.0 glyph.virosat.ru
+0.0.0.0 glyphsrc.net
 0.0.0.0 glyrahealthcare.com
 0.0.0.0 glyvox.sbs
 0.0.0.0 glzidkaoaj.duckdns.org
@@ -472183,6 +472186,7 @@
 0.0.0.0 skys.com.br
 0.0.0.0 skyscash.top
 0.0.0.0 skysport.oewabox.at
+0.0.0.0 skytiles.net
 0.0.0.0 skyupgrade2020.weebly.com
 0.0.0.0 skyvibe.click
 0.0.0.0 skyway.capital
