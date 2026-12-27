@@ -1,7 +1,7 @@
 # Title: APT Watch — Full Domain Blocklist
 # Description: All threat domains — merged internal + external feeds
-# Generated: 2026-12-27 12:33:48
-# Entries: 532908
+# Generated: 2026-12-27 16:59:43
+# Entries: 532903
 # Homepage: https://aptwatch.org
 # Sources: APT Watch + StevenBlack (base) + URLhaus + Phishing.Database + CoinBlockerLists
 #
@@ -19075,6 +19075,7 @@
 0.0.0.0 345290525.retarus.ru
 0.0.0.0 3452hjgjr5674.duckdns.org
 0.0.0.0 345316294.retarus.ru
+0.0.0.0 34534523.xyz
 0.0.0.0 3453453454565s--ss32432423424.repl.co
 0.0.0.0 3453453454565s.ss32432423424.repl.co
 0.0.0.0 345345453.io.vn
@@ -91812,7 +91813,6 @@
 0.0.0.0 app.payments-reject-support.com
 0.0.0.0 app.paypay-ne.com
 0.0.0.0 app.paypey-ne.com
-0.0.0.0 app.pcdsxws.xyz
 0.0.0.0 app.peancakfiance.com
 0.0.0.0 app.pendo.io
 0.0.0.0 app.personailsucursal-personas.profiteneh.com
@@ -149291,7 +149291,6 @@
 0.0.0.0 blooey.dedspac.ru
 0.0.0.0 bloohash.com
 0.0.0.0 blookfi.godaddysites.com
-0.0.0.0 bloom-88.com
 0.0.0.0 bloom-general-harrier.glitch.me
 0.0.0.0 bloom-glucose-atmospheric-lucky.trycloudflare.com
 0.0.0.0 bloom-imminent-almond.glitch.me
@@ -163854,6 +163853,7 @@
 0.0.0.0 c2.elitoras.ru
 0.0.0.0 c2.gostats.com
 0.0.0.0 c2.gostats.vn
+0.0.0.0 c2.hostcon.st
 0.0.0.0 c2.hustorla.ru
 0.0.0.0 c2.l.qq.com
 0.0.0.0 c2.outster.com
@@ -171226,7 +171226,6 @@
 0.0.0.0 ceramic.sikolar.ru
 0.0.0.0 ceramicacano.es
 0.0.0.0 ceramicasalinas.com
-0.0.0.0 ceramicasaosebastiao.com.br
 0.0.0.0 ceramide.bortogat.ru
 0.0.0.0 ceramide.timanar.ru
 0.0.0.0 ceramikaczary.pl
@@ -210702,7 +210701,6 @@
 0.0.0.0 divinetask.xyz
 0.0.0.0 divinetide.myportfolio.com
 0.0.0.0 divinetrack.com
-0.0.0.0 divinex.to
 0.0.0.0 diving-mantanetwork.pages.dev
 0.0.0.0 divinoninopeds.com
 0.0.0.0 divinopolisclube.com.br
@@ -225730,7 +225728,6 @@
 0.0.0.0 en.service-paypal.net
 0.0.0.0 en.smartappweb.org
 0.0.0.0 en.super-cleaning.be
-0.0.0.0 en.taichuan.com
 0.0.0.0 en.talunonexus.shop
 0.0.0.0 en.tanurinexus.shop
 0.0.0.0 en.timerto.ru
@@ -246795,6 +246792,7 @@
 0.0.0.0 filestation.nocoshop.ru
 0.0.0.0 filestation.uploadbox.world
 0.0.0.0 filestorage-v3.cloud
+0.0.0.0 filestoragenterprise.com
 0.0.0.0 filestore.gq
 0.0.0.0 filestrue.com
 0.0.0.0 filesupsend.com
@@ -342311,7 +342309,6 @@
 0.0.0.0 londamiachels.tk
 0.0.0.0 london-delight.ga
 0.0.0.0 london-healthcare.com
-0.0.0.0 londonairportstransfer.co.uk
 0.0.0.0 londoncamerahireservices.co.uk
 0.0.0.0 londondanceschool.com
 0.0.0.0 londonfreweb.website.cv
@@ -375906,7 +375903,6 @@
 0.0.0.0 moons.ulitron.ru
 0.0.0.0 moonsbioto.casa
 0.0.0.0 moonschool.org
-0.0.0.0 moonshadersdownloader.com
 0.0.0.0 moonshineflatterer.com
 0.0.0.0 moonstarlabs.com
 0.0.0.0 moonsuntravel.com
@@ -394761,6 +394757,7 @@
 0.0.0.0 northernriverspestcontrol.com.au
 0.0.0.0 northernsafety-dot-exceldownloads.uk.r.appspot.com
 0.0.0.0 northernshieldai.digital
+0.0.0.0 northernvirginiaeyeassociates.com
 0.0.0.0 northfacepolska.pl
 0.0.0.0 northfacewyprzedaz.org
 0.0.0.0 northga.rocks
@@ -401197,7 +401194,6 @@
 0.0.0.0 oily.boletuso.ru
 0.0.0.0 oily.dedspac.ru
 0.0.0.0 oilymedication.cn
-0.0.0.0 oim.doganltd.com.tr
 0.0.0.0 oim.qjk.mybluehost.me
 0.0.0.0 oimg.nbcuni.com
 0.0.0.0 oimos.com.mx
@@ -432111,6 +432107,7 @@
 0.0.0.0 protexiagpt-digital.pages.dev
 0.0.0.0 protezionecivile.comune.cassola.vi.it
 0.0.0.0 protezioneprofilo.com
+0.0.0.0 protherapycenter.com
 0.0.0.0 protibimbo.org
 0.0.0.0 protikgroup.com
 0.0.0.0 protimas.ru
@@ -476520,7 +476517,6 @@
 0.0.0.0 starbarylwdager.webflow.io
 0.0.0.0 starbuckssurvey.life
 0.0.0.0 starcasm.us.intellitxt.com
-0.0.0.0 starcdn.velyra.ru
 0.0.0.0 starchat.oewabox.at
 0.0.0.0 stardk.tradedoubler.com
 0.0.0.0 stare.dedspac.ru
@@ -481218,7 +481214,6 @@
 0.0.0.0 taiwan.news-pravda.com
 0.0.0.0 taiyangchengwangshangkaihuqunaliya.verifytoken.com
 0.0.0.0 taizfbuhgowpawhafyuq23nb2v9kq0rmg.oast.fun
-0.0.0.0 taizi.fdstat.vip
 0.0.0.0 taj.dedspac.ru
 0.0.0.0 tajikistan.noyaidetipio.qpon
 0.0.0.0 tajnder.pl
@@ -484118,6 +484113,7 @@
 0.0.0.0 ticm.tap0297p8b.top
 0.0.0.0 ticocapitalapp.com
 0.0.0.0 ticolatonisan.pages.dev
+0.0.0.0 ticpc8a.com
 0.0.0.0 tics.techdirt.com
 0.0.0.0 tics.ulitron.ru
 0.0.0.0 ticskwsythree.icu
@@ -494819,7 +494815,6 @@
 0.0.0.0 verificationlatest.wixstudio.com
 0.0.0.0 verificationoultook365s.com
 0.0.0.0 verificationpro.duckdns.org
-0.0.0.0 verificationrequiredinstall.club
 0.0.0.0 verifications-support.com
 0.0.0.0 verificationscotiaregistry.com
 0.0.0.0 verificatl0n-center-100023244824.page-suspension.net
@@ -498502,7 +498497,6 @@
 0.0.0.0 webdatadata.pages.dev
 0.0.0.0 webdataproceed.com
 0.0.0.0 webdav.brachycera.online
-0.0.0.0 webdav.brooksgate.com
 0.0.0.0 webdav.limulusa.online
 0.0.0.0 webde-100183.weeblysite.com
 0.0.0.0 webde-100268.weeblysite.com
@@ -500738,7 +500732,6 @@
 0.0.0.0 wogs.ulitron.ru
 0.0.0.0 woheycon.de
 0.0.0.0 wohnnet.oewabox.at
-0.0.0.0 wohnungfind.de
 0.0.0.0 woibe.dedspac.ru
 0.0.0.0 wok.dedspac.ru
 0.0.0.0 wokoras.ru
@@ -530924,6 +530917,7 @@
 0.0.0.0 yeicotjj.github.io
 0.0.0.0 yejur.e3wr4s.pics
 0.0.0.0 yekhazdcxk.duckdns.org
+0.0.0.0 yektamehr.com
 0.0.0.0 yelahaye.surf
 0.0.0.0 yeld.ulitron.ru
 0.0.0.0 yell.ulitron.ru
@@ -531217,6 +531211,7 @@
 0.0.0.0 yokel.dedspac.ru
 0.0.0.0 yoker.dedspac.ru
 0.0.0.0 yokesh1828.github.io
+0.0.0.0 yokobd.com
 0.0.0.0 yokohamah.booksvala.in
 0.0.0.0 yoks.dedspac.ru
 0.0.0.0 yoky.dedspac.ru
