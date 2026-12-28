@@ -1,7 +1,7 @@
 # Title: APT Watch — Full Domain Blocklist
 # Description: All threat domains — merged internal + external feeds
-# Generated: 2026-12-28 06:34:40
-# Entries: 532859
+# Generated: 2026-12-28 12:34:39
+# Entries: 532865
 # Homepage: https://aptwatch.org
 # Sources: APT Watch + StevenBlack (base) + URLhaus + Phishing.Database + CoinBlockerLists
 #
@@ -10541,7 +10541,6 @@
 0.0.0.0 185.225.19.105
 0.0.0.0 185.225.19.250
 0.0.0.0 185.225.73.178
-0.0.0.0 185.226.93.1471
 0.0.0.0 185.227.153.170
 0.0.0.0 185.228.234.193
 0.0.0.0 185.232.198.104.bc.googleusercontent.com
@@ -18490,6 +18489,7 @@
 0.0.0.0 32708245.satgrjtxcvdv.org.cn
 0.0.0.0 327167664591278.litoralsulpremium.com.br
 0.0.0.0 32722073.jxltransporte.com.br
+0.0.0.0 3274567.xyz
 0.0.0.0 3274777.gkyu.sa.com
 0.0.0.0 327577925.retarus.ru
 0.0.0.0 32783782783jwass.ultimatefreehost.in
@@ -166555,6 +166555,8 @@
 0.0.0.0 captan.dedspac.ru
 0.0.0.0 captcha-signin-amzn23.duckdns.org
 0.0.0.0 captcha.pay.pai.umleiten.ch.theredmillbakehouse.com.au
+0.0.0.0 captcha.trip-79.at
+0.0.0.0 captcha.trip81co.co
 0.0.0.0 captchaguild.com
 0.0.0.0 captchanom.top
 0.0.0.0 captelind.com
@@ -170007,6 +170009,7 @@
 0.0.0.0 cdn.exelator.com
 0.0.0.0 cdn.ezca.asia
 0.0.0.0 cdn.fastclick.net
+0.0.0.0 cdn.file6.goodid.com
 0.0.0.0 cdn.firstimpression.io
 0.0.0.0 cdn.firstlook.com
 0.0.0.0 cdn.fivecdm.com
@@ -192721,7 +192724,6 @@
 0.0.0.0 crminturkey.org
 0.0.0.0 crmjalgsazpnxppz-dot-millinium.ey.r.appspot.com
 0.0.0.0 crmlavoz.lavozdelinterior.net
-0.0.0.0 crmocv.ru
 0.0.0.0 crmpt.livejasmin.com
 0.0.0.0 crmrh.xochicalco.edu.mx
 0.0.0.0 crmsoftware.ae
@@ -193859,7 +193861,6 @@
 0.0.0.0 cts.w55c.net
 0.0.0.0 ctsempresa.com
 0.0.0.0 ctservices.fr
-0.0.0.0 ctsfactory.com
 0.0.0.0 ctsinteractive.com
 0.0.0.0 ctsp-arequipa.org.pe
 0.0.0.0 ctsprojectsolutions.com
@@ -214546,7 +214547,6 @@
 0.0.0.0 down.irntoken-zf.biz
 0.0.0.0 down.metamask-us.cc
 0.0.0.0 down.pcclear.com
-0.0.0.0 down.qqfarmer.com.cn
 0.0.0.0 down.rmsitexzweb.cc
 0.0.0.0 down.sqlnetcat.com
 0.0.0.0 down.t0kanpoaket.biz
@@ -258255,6 +258255,7 @@
 0.0.0.0 garnolabar.tk
 0.0.0.0 garntinyanind.vercel.app
 0.0.0.0 garnttttt.com.tr
+0.0.0.0 garogradba.mk
 0.0.0.0 garoo.ulitron.ru
 0.0.0.0 gaross333.wixsite.com
 0.0.0.0 garpydook.ru
@@ -259390,6 +259391,7 @@
 0.0.0.0 gecnhkxkeapdlucp-dot-millinium.ey.r.appspot.com
 0.0.0.0 gecogroupindia.com
 0.0.0.0 geconsumerfinance.112.2o7.net
+0.0.0.0 gecopakistan.com
 0.0.0.0 gecpkpbygowdwgyy-dot-millinium.ey.r.appspot.com
 0.0.0.0 gecsbwykunssfjzf-dot-millinium.ey.r.appspot.com
 0.0.0.0 gecurrenttime.com
@@ -261074,7 +261076,6 @@
 0.0.0.0 gestordepartes.com
 0.0.0.0 gestoriacampalans.com
 0.0.0.0 gestoriaenparaguay.com.py
-0.0.0.0 gestroom.it
 0.0.0.0 gests.virosat.ru
 0.0.0.0 gesundheit-zu-hause.com
 0.0.0.0 gesx.top
@@ -296603,6 +296604,7 @@
 0.0.0.0 impact.applifier.com
 0.0.0.0 impactbusinessleaders.monster
 0.0.0.0 impactcitizens.org
+0.0.0.0 impactclient.org
 0.0.0.0 impactconsultingservice.com
 0.0.0.0 impacteg.net
 0.0.0.0 impactherwebsiteseleven.com
@@ -325745,6 +325747,7 @@
 0.0.0.0 krlokuch.azurewebsites.net
 0.0.0.0 krlotfxkqkqrgcho-dot-millinium.ey.r.appspot.com
 0.0.0.0 krlovers.com
+0.0.0.0 krmd.cparityopex.com
 0.0.0.0 krmktipcxcecldzzkjjqhdqize-dot-randomss-298812.uk.r.appspot.com
 0.0.0.0 krmnvwjrhcphjgng-dot-millinium.ey.r.appspot.com
 0.0.0.0 krmotors.com.kh
@@ -325919,6 +325922,7 @@
 0.0.0.0 kryptocom-logon.gitbook.io
 0.0.0.0 kryptoconnect-support.com
 0.0.0.0 kryptomoney.000webhostapp.com
+0.0.0.0 krypton-client.live
 0.0.0.0 kryptonclient-cracked.com
 0.0.0.0 kryptonmedia.click
 0.0.0.0 kryptono.exchange
@@ -346820,7 +346824,6 @@
 0.0.0.0 m.marketplace.mahrouztr.com
 0.0.0.0 m.mcxin.net
 0.0.0.0 m.mes2018.com
-0.0.0.0 m.meta-dm.com
 0.0.0.0 m.metamasck.com
 0.0.0.0 m.metascenters04.com
 0.0.0.0 m.metoocakae.com
@@ -353139,7 +353142,6 @@
 0.0.0.0 mail1.goggle.workers.dev
 0.0.0.0 mail1.googlle.workers.dev
 0.0.0.0 mail1.lectec.com.au
-0.0.0.0 mail1.mycollege.com.my
 0.0.0.0 mail1.netjets.com
 0.0.0.0 mail1.sspl.com.au
 0.0.0.0 mail1.systemone.com
@@ -376797,6 +376799,7 @@
 0.0.0.0 mparivahan-nextgen.org
 0.0.0.0 mparivahan-nxtgen.org
 0.0.0.0 mparivahangovt.org
+0.0.0.0 mparivahannextgen-m.org
 0.0.0.0 mparivahannextgenm.org
 0.0.0.0 mparivahannxtgen-m.org
 0.0.0.0 mparivahannxtgen-mm.net
@@ -379202,6 +379205,7 @@
 0.0.0.0 multiresollvedapp.pages.dev
 0.0.0.0 multiresolveapp.pages.dev
 0.0.0.0 multirestoreauth.pages.dev
+0.0.0.0 multirobx.cc
 0.0.0.0 multiscalingdeclou.pages.dev
 0.0.0.0 multisellerdemo.arraybricks.com
 0.0.0.0 multiservicios.jmingenieriayservicios.com
@@ -422201,6 +422205,7 @@
 0.0.0.0 playor.my
 0.0.0.0 playout.pentoz.com
 0.0.0.0 playpall-customspace.com
+0.0.0.0 playpark.com.tr
 0.0.0.0 playprotect.online
 0.0.0.0 playpubgmobiles.com
 0.0.0.0 playreha.com
@@ -446689,6 +446694,7 @@
 0.0.0.0 randkowa.pl
 0.0.0.0 randkuj.xyz
 0.0.0.0 randmcnally.112.2o7.net
+0.0.0.0 randmgroup.co.za
 0.0.0.0 randmpritchard1.wixsite.com
 0.0.0.0 randocountry.com
 0.0.0.0 randolph06.org
@@ -450331,6 +450337,7 @@
 0.0.0.0 refuewpo.cc
 0.0.0.0 refufxst.cc
 0.0.0.0 refugautxmygv.pages.dev
+0.0.0.0 refuge-chisel.com
 0.0.0.0 refugeeaid.ngo
 0.0.0.0 refugfrz.cc
 0.0.0.0 refugicomapedrosa.ad
@@ -470138,6 +470145,7 @@
 0.0.0.0 sgh.eea.mytemp.website
 0.0.0.0 sgin12-dhl.mdbgo.io
 0.0.0.0 sgin9-alibaba.mdbgo.io
+0.0.0.0 sgivertise.xyz
 0.0.0.0 sgjzvxxu5g5kd3p.moolin.ru
 0.0.0.0 sgkb-service.secppmerchge.my
 0.0.0.0 sgluco.shop
@@ -477088,6 +477096,7 @@
 0.0.0.0 static.ifa.empflixlive.com
 0.0.0.0 static.ifa.slutloadlive.com
 0.0.0.0 static.ifa.yobtcams.com
+0.0.0.0 static.ilclock.com
 0.0.0.0 static.innovid.com
 0.0.0.0 static.intentarget.com
 0.0.0.0 static.inviziads.com
@@ -480591,6 +480600,7 @@
 0.0.0.0 systemssummit.com
 0.0.0.0 systemtrees.com
 0.0.0.0 systemtron-internship.pages.dev
+0.0.0.0 systemupdatecenter.com
 0.0.0.0 systracking.admicro.vn
 0.0.0.0 systweak.com
 0.0.0.0 syup.top
@@ -483285,7 +483295,6 @@
 0.0.0.0 tffwadafil.shop
 0.0.0.0 tffwadafil.site
 0.0.0.0 tffwadafil.space
-0.0.0.0 tfip87.at
 0.0.0.0 tfjg-rjgu-eeti-zjti-ordg-rfgj.netlify.app
 0.0.0.0 tfjg-rjgu-egji-zjgi-orjg-rngj.netlify.app
 0.0.0.0 tfngre.tempurl.host
@@ -485627,7 +485636,6 @@
 0.0.0.0 tpg-wswhatsapp.cc
 0.0.0.0 tpmedia.online
 0.0.0.0 tpo-yu.xyz
-0.0.0.0 tpp.om-stock.com
 0.0.0.0 tpr.moolin.ru
 0.0.0.0 tps-wlb-uswest.dvgtm.akadns.net
 0.0.0.0 tps.doubleverify.com
@@ -496337,7 +496345,6 @@
 0.0.0.0 vizury.com
 0.0.0.0 vizyonerler.shop
 0.0.0.0 vizyonuniversitesi.com.tr
-0.0.0.0 vizyonuniversitesi.web.tr
 0.0.0.0 vj.quanjingpay.com
 0.0.0.0 vjidxr.cn
 0.0.0.0 vjiihxvuda.duckdns.org
@@ -511739,7 +511746,6 @@
 0.0.0.0 www.gestion-colocanza.shop
 0.0.0.0 www.gestionale.musikfactory.it
 0.0.0.0 www.gestioncolocanza.click
-0.0.0.0 www.gestroom.it
 0.0.0.0 www.get-avast.com
 0.0.0.0 www.get-derila.com
 0.0.0.0 www.get-express-vpn.com
