@@ -1,7 +1,7 @@
 # Title: APT Watch — Full Domain Blocklist
 # Description: All threat domains — merged internal + external feeds
-# Generated: 2026-12-28 12:34:39
-# Entries: 532865
+# Generated: 2026-12-28 18:34:33
+# Entries: 532872
 # Homepage: https://aptwatch.org
 # Sources: APT Watch + StevenBlack (base) + URLhaus + Phishing.Database + CoinBlockerLists
 #
@@ -18489,7 +18489,6 @@
 0.0.0.0 32708245.satgrjtxcvdv.org.cn
 0.0.0.0 327167664591278.litoralsulpremium.com.br
 0.0.0.0 32722073.jxltransporte.com.br
-0.0.0.0 3274567.xyz
 0.0.0.0 3274777.gkyu.sa.com
 0.0.0.0 327577925.retarus.ru
 0.0.0.0 32783782783jwass.ultimatefreehost.in
@@ -120069,6 +120068,7 @@
 0.0.0.0 autohubcentral.com
 0.0.0.0 autohubz.com
 0.0.0.0 autohxxv.cn
+0.0.0.0 autoimmunedisease-healingyourbody.com
 0.0.0.0 autoinboxgann-adpointsa.hotelshownbd.com
 0.0.0.0 autoindividualbenefitsenrolmentsignup9948488984.faqqiir35b.ru
 0.0.0.0 autoindustrydoo.com
@@ -163857,6 +163857,7 @@
 0.0.0.0 c2.hostcon.st
 0.0.0.0 c2.hustorla.ru
 0.0.0.0 c2.l.qq.com
+0.0.0.0 c2.mc-live.online
 0.0.0.0 c2.outster.com
 0.0.0.0 c2.popads.net
 0.0.0.0 c2.qbk1.com
@@ -169571,7 +169572,6 @@
 0.0.0.0 cdaevntnewss.duckdns.org
 0.0.0.0 cdaflix.pl
 0.0.0.0 cdagoiania.com.br
-0.0.0.0 cdaonline.com.ar
 0.0.0.0 cdaseprologixba.gitbook.io
 0.0.0.0 cdash0p.duckdns.org
 0.0.0.0 cdashop-evrnt-real.duckdns.org
@@ -185705,6 +185705,7 @@
 0.0.0.0 communication-act.ddns.net
 0.0.0.0 communication-diary-thwart.vercel.app
 0.0.0.0 communication-ergo-additional-their.vercel.app
+0.0.0.0 communication-hub.vg
 0.0.0.0 communication-journal-stop.vercel.app
 0.0.0.0 communication-register-check.vercel.app
 0.0.0.0 communicationcenrale-ba5b01.ingress-daribow.ewp.live
@@ -192724,6 +192725,7 @@
 0.0.0.0 crminturkey.org
 0.0.0.0 crmjalgsazpnxppz-dot-millinium.ey.r.appspot.com
 0.0.0.0 crmlavoz.lavozdelinterior.net
+0.0.0.0 crmocv.ru
 0.0.0.0 crmpt.livejasmin.com
 0.0.0.0 crmrh.xochicalco.edu.mx
 0.0.0.0 crmsoftware.ae
@@ -214547,6 +214549,7 @@
 0.0.0.0 down.irntoken-zf.biz
 0.0.0.0 down.metamask-us.cc
 0.0.0.0 down.pcclear.com
+0.0.0.0 down.qqfarmer.com.cn
 0.0.0.0 down.rmsitexzweb.cc
 0.0.0.0 down.sqlnetcat.com
 0.0.0.0 down.t0kanpoaket.biz
@@ -215693,6 +215696,7 @@
 0.0.0.0 drgrossu.md
 0.0.0.0 drhankdelivered.com
 0.0.0.0 drharisinghjachak.com
+0.0.0.0 drhenrylopez.com
 0.0.0.0 drhhfddbwy.duckdns.org
 0.0.0.0 drias.dedspac.ru
 0.0.0.0 drias.ulitron.ru
@@ -225726,7 +225730,6 @@
 0.0.0.0 en.service-paypal.net
 0.0.0.0 en.smartappweb.org
 0.0.0.0 en.super-cleaning.be
-0.0.0.0 en.taichuan.com
 0.0.0.0 en.talunonexus.shop
 0.0.0.0 en.tanurinexus.shop
 0.0.0.0 en.timerto.ru
@@ -258255,7 +258258,6 @@
 0.0.0.0 garnolabar.tk
 0.0.0.0 garntinyanind.vercel.app
 0.0.0.0 garnttttt.com.tr
-0.0.0.0 garogradba.mk
 0.0.0.0 garoo.ulitron.ru
 0.0.0.0 gaross333.wixsite.com
 0.0.0.0 garpydook.ru
@@ -259391,7 +259393,6 @@
 0.0.0.0 gecnhkxkeapdlucp-dot-millinium.ey.r.appspot.com
 0.0.0.0 gecogroupindia.com
 0.0.0.0 geconsumerfinance.112.2o7.net
-0.0.0.0 gecopakistan.com
 0.0.0.0 gecpkpbygowdwgyy-dot-millinium.ey.r.appspot.com
 0.0.0.0 gecsbwykunssfjzf-dot-millinium.ey.r.appspot.com
 0.0.0.0 gecurrenttime.com
@@ -289253,6 +289254,7 @@
 0.0.0.0 htcsupport.webhop.me
 0.0.0.0 htd.com.np
 0.0.0.0 htd5.vip
+0.0.0.0 htdentshop.com
 0.0.0.0 htdf-id.xyz
 0.0.0.0 htdjhdetjethbsdhrhgaehrehsge-h288.vercel.app
 0.0.0.0 htdocs-bn2.pages.dev
@@ -316732,6 +316734,7 @@
 0.0.0.0 js15.adlooxtracking.com
 0.0.0.0 js18222.com
 0.0.0.0 js2.ad-score.com
+0.0.0.0 js2.qrqq.qpon
 0.0.0.0 js3.clickzs.com
 0.0.0.0 js34dc10.gamooga.com
 0.0.0.0 js4.367450.com
@@ -346824,6 +346827,7 @@
 0.0.0.0 m.marketplace.mahrouztr.com
 0.0.0.0 m.mcxin.net
 0.0.0.0 m.mes2018.com
+0.0.0.0 m.meta-dm.com
 0.0.0.0 m.metamasck.com
 0.0.0.0 m.metascenters04.com
 0.0.0.0 m.metoocakae.com
@@ -354539,6 +354543,7 @@
 0.0.0.0 maluenda.org
 0.0.0.0 malunkii.peyzazh-zmahannya.mom
 0.0.0.0 maluonlinedig.com
+0.0.0.0 malupieng.com.br
 0.0.0.0 malva.virosat.ru
 0.0.0.0 malvim.net
 0.0.0.0 malvisood.github.io
@@ -379205,7 +379210,6 @@
 0.0.0.0 multiresollvedapp.pages.dev
 0.0.0.0 multiresolveapp.pages.dev
 0.0.0.0 multirestoreauth.pages.dev
-0.0.0.0 multirobx.cc
 0.0.0.0 multiscalingdeclou.pages.dev
 0.0.0.0 multisellerdemo.arraybricks.com
 0.0.0.0 multiservicios.jmingenieriayservicios.com
@@ -381163,6 +381167,7 @@
 0.0.0.0 my.branch.ibank.icu
 0.0.0.0 my.c.ommbank.au
 0.0.0.0 my.cba.onlinebanking.com.au.cahn.net
+0.0.0.0 my.cliudbet.com
 0.0.0.0 my.commbank.0au.link
 0.0.0.0 my.commbank.australia.com.au.application.newturn.co.tz
 0.0.0.0 my.commbank.australia.com.au.application.oldonyo.co.tz
@@ -462056,7 +462061,6 @@
 0.0.0.0 s.fqtag.com
 0.0.0.0 s.giaoducthoidai.vn
 0.0.0.0 s.go-mpulse.net
-0.0.0.0 s.grea2t.cfd
 0.0.0.0 s.homedy.com
 0.0.0.0 s.horoton.ru
 0.0.0.0 s.iaudienc.com
@@ -479111,6 +479115,7 @@
 0.0.0.0 suld.ulitron.ru
 0.0.0.0 suldan-dpgdx8ln8j5x.edgeone.dev
 0.0.0.0 sulimem.click
+0.0.0.0 sulishibank.xyz
 0.0.0.0 sulk.amaniwa.ru
 0.0.0.0 sulka.dedspac.ru
 0.0.0.0 sulks.dedspac.ru
@@ -480600,7 +480605,6 @@
 0.0.0.0 systemssummit.com
 0.0.0.0 systemtrees.com
 0.0.0.0 systemtron-internship.pages.dev
-0.0.0.0 systemupdatecenter.com
 0.0.0.0 systracking.admicro.vn
 0.0.0.0 systweak.com
 0.0.0.0 syup.top
@@ -483295,6 +483299,7 @@
 0.0.0.0 tffwadafil.shop
 0.0.0.0 tffwadafil.site
 0.0.0.0 tffwadafil.space
+0.0.0.0 tfip87.at
 0.0.0.0 tfjg-rjgu-eeti-zjti-ordg-rfgj.netlify.app
 0.0.0.0 tfjg-rjgu-egji-zjgi-orjg-rngj.netlify.app
 0.0.0.0 tfngre.tempurl.host
@@ -485636,6 +485641,7 @@
 0.0.0.0 tpg-wswhatsapp.cc
 0.0.0.0 tpmedia.online
 0.0.0.0 tpo-yu.xyz
+0.0.0.0 tpp.om-stock.com
 0.0.0.0 tpr.moolin.ru
 0.0.0.0 tps-wlb-uswest.dvgtm.akadns.net
 0.0.0.0 tps.doubleverify.com
@@ -490614,6 +490620,7 @@
 0.0.0.0 umtrack.com
 0.0.0.0 umu.dedspac.ru
 0.0.0.0 umu.kurskmed.com
+0.0.0.0 umutlukoop.com
 0.0.0.0 umxnezhpntzfp.website
 0.0.0.0 un-ruly.fr
 0.0.0.0 un-unicef.org
@@ -494985,7 +494992,6 @@
 0.0.0.0 vervewireless.com
 0.0.0.0 very-koi.com
 0.0.0.0 verybark.com
-0.0.0.0 veryboys.com
 0.0.0.0 verycs.vercel.app
 0.0.0.0 veryfiynownow.weebly.com
 0.0.0.0 veryvoga.pl
@@ -496345,6 +496351,7 @@
 0.0.0.0 vizury.com
 0.0.0.0 vizyonerler.shop
 0.0.0.0 vizyonuniversitesi.com.tr
+0.0.0.0 vizyonuniversitesi.web.tr
 0.0.0.0 vj.quanjingpay.com
 0.0.0.0 vjidxr.cn
 0.0.0.0 vjiihxvuda.duckdns.org
@@ -511746,6 +511753,7 @@
 0.0.0.0 www.gestion-colocanza.shop
 0.0.0.0 www.gestionale.musikfactory.it
 0.0.0.0 www.gestioncolocanza.click
+0.0.0.0 www.gestroom.it
 0.0.0.0 www.get-avast.com
 0.0.0.0 www.get-derila.com
 0.0.0.0 www.get-express-vpn.com
@@ -530880,7 +530888,6 @@
 0.0.0.0 yeicotjj.github.io
 0.0.0.0 yejur.e3wr4s.pics
 0.0.0.0 yekhazdcxk.duckdns.org
-0.0.0.0 yektamehr.com
 0.0.0.0 yelahaye.surf
 0.0.0.0 yeld.ulitron.ru
 0.0.0.0 yell.ulitron.ru
