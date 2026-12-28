@@ -1,7 +1,7 @@
 # Title: APT Watch — Full Domain Blocklist
 # Description: All threat domains — merged internal + external feeds
-# Generated: 2026-12-28 00:34:45
-# Entries: 532865
+# Generated: 2026-12-28 06:04:57
+# Entries: 532858
 # Homepage: https://aptwatch.org
 # Sources: APT Watch + StevenBlack (base) + URLhaus + Phishing.Database + CoinBlockerLists
 #
@@ -166555,8 +166555,6 @@
 0.0.0.0 captan.dedspac.ru
 0.0.0.0 captcha-signin-amzn23.duckdns.org
 0.0.0.0 captcha.pay.pai.umleiten.ch.theredmillbakehouse.com.au
-0.0.0.0 captcha.trip-79.at
-0.0.0.0 captcha.trip81co.co
 0.0.0.0 captchaguild.com
 0.0.0.0 captchanom.top
 0.0.0.0 captelind.com
@@ -170009,7 +170007,6 @@
 0.0.0.0 cdn.exelator.com
 0.0.0.0 cdn.ezca.asia
 0.0.0.0 cdn.fastclick.net
-0.0.0.0 cdn.file6.goodid.com
 0.0.0.0 cdn.firstimpression.io
 0.0.0.0 cdn.firstlook.com
 0.0.0.0 cdn.fivecdm.com
@@ -193862,6 +193859,7 @@
 0.0.0.0 cts.w55c.net
 0.0.0.0 ctsempresa.com
 0.0.0.0 ctservices.fr
+0.0.0.0 ctsfactory.com
 0.0.0.0 ctsinteractive.com
 0.0.0.0 ctsp-arequipa.org.pe
 0.0.0.0 ctsprojectsolutions.com
@@ -289134,7 +289132,6 @@
 0.0.0.0 hsmontage.se
 0.0.0.0 hsn.app.link
 0.0.0.0 hsn.uqhv.net
-0.0.0.0 hsn3.eu
 0.0.0.0 hsnajdjkpas.duckdns.org
 0.0.0.0 hsnmpofuqyundiui-dot-millinium.ey.r.appspot.com
 0.0.0.0 hsnstore-me.com
@@ -289255,7 +289252,6 @@
 0.0.0.0 htcsupport.webhop.me
 0.0.0.0 htd.com.np
 0.0.0.0 htd5.vip
-0.0.0.0 htdentshop.com
 0.0.0.0 htdf-id.xyz
 0.0.0.0 htdjhdetjethbsdhrhgaehrehsge-h288.vercel.app
 0.0.0.0 htdocs-bn2.pages.dev
@@ -300156,7 +300152,6 @@
 0.0.0.0 inkdonostia.com
 0.0.0.0 inkds.com
 0.0.0.0 inkelrb.dasaug.xyz
-0.0.0.0 inkember2.com
 0.0.0.0 inken.virosat.ru
 0.0.0.0 inker.ulitron.ru
 0.0.0.0 inkijkbox2.com
@@ -469342,7 +469337,6 @@
 0.0.0.0 september.cityads.com
 0.0.0.0 septicidally.timanar.ru
 0.0.0.0 sepume-xokaxu.com
-0.0.0.0 seputartuban.com
 0.0.0.0 seq.ulitron.ru
 0.0.0.0 ser-tribune-require-bodies.trycloudflare.com
 0.0.0.0 ser.adledge.com
@@ -470143,7 +470137,6 @@
 0.0.0.0 sgh.eea.mytemp.website
 0.0.0.0 sgin12-dhl.mdbgo.io
 0.0.0.0 sgin9-alibaba.mdbgo.io
-0.0.0.0 sgivertise.xyz
 0.0.0.0 sgjzvxxu5g5kd3p.moolin.ru
 0.0.0.0 sgkb-service.secppmerchge.my
 0.0.0.0 sgluco.shop
@@ -477094,7 +477087,6 @@
 0.0.0.0 static.ifa.empflixlive.com
 0.0.0.0 static.ifa.slutloadlive.com
 0.0.0.0 static.ifa.yobtcams.com
-0.0.0.0 static.ilclock.com
 0.0.0.0 static.innovid.com
 0.0.0.0 static.intentarget.com
 0.0.0.0 static.inviziads.com
@@ -482371,7 +482363,6 @@
 0.0.0.0 tech.dedspac.ru
 0.0.0.0 tech.zapps.me
 0.0.0.0 techbargins.com
-0.0.0.0 techbud.ro
 0.0.0.0 techbyalfaiz.github.io
 0.0.0.0 techbytegr.vercel.app
 0.0.0.0 techcruncln.com
@@ -485635,6 +485626,7 @@
 0.0.0.0 tpg-wswhatsapp.cc
 0.0.0.0 tpmedia.online
 0.0.0.0 tpo-yu.xyz
+0.0.0.0 tpp.om-stock.com
 0.0.0.0 tpr.moolin.ru
 0.0.0.0 tps-wlb-uswest.dvgtm.akadns.net
 0.0.0.0 tps.doubleverify.com
@@ -489691,6 +489683,7 @@
 0.0.0.0 twrbx.xyz
 0.0.0.0 twskype.com
 0.0.0.0 twttr.com
+0.0.0.0 twu-hwt.org
 0.0.0.0 twx.ulitron.ru
 0.0.0.0 twxhwpuzyc.myfunnelish.com
 0.0.0.0 twyn.com
