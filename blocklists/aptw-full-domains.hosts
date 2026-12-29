@@ -1,7 +1,7 @@
 # Title: APT Watch — Full Domain Blocklist
 # Description: All threat domains — merged internal + external feeds
-# Generated: 2026-12-29 06:33:57
-# Entries: 532337
+# Generated: 2026-12-29 12:34:54
+# Entries: 532348
 # Homepage: https://aptwatch.org
 # Sources: APT Watch + StevenBlack (base) + URLhaus + Phishing.Database + CoinBlockerLists
 #
@@ -48522,7 +48522,6 @@
 0.0.0.0 accesssynch.ukit.me
 0.0.0.0 accesstcunet.com
 0.0.0.0 accessteam.iceiy.com
-0.0.0.0 accesstelematics.com
 0.0.0.0 accessthecurrentlyattweb.square.site
 0.0.0.0 accesstrials.store
 0.0.0.0 accessunfidet.servequake.com
@@ -56327,6 +56326,7 @@
 0.0.0.0 admin.chosenbiz.solutions
 0.0.0.0 admin.clinicalwallet.com
 0.0.0.0 admin.cmxparts.com
+0.0.0.0 admin.cognicase.sidewalkdevelopers.io
 0.0.0.0 admin.coin-flex.org
 0.0.0.0 admin.confirmation-netaplus.com
 0.0.0.0 admin.confirmationpagefacebook.xyz
@@ -148352,7 +148352,6 @@
 0.0.0.0 blisspoint.us-west-2.stinger-ad.bidr.io
 0.0.0.0 blisstree.us.intellitxt.com
 0.0.0.0 blister.matsuro.ru
-0.0.0.0 blit.co.za
 0.0.0.0 blitarcab.dindik.jatimprov.go.id
 0.0.0.0 blites.matsuro.ru
 0.0.0.0 blithe.dedspac.ru
@@ -149360,7 +149359,9 @@
 0.0.0.0 bloxlinkverificationgame.x10.mx
 0.0.0.0 bloxmixagamingai.netlify.app
 0.0.0.0 bloxmixhub444k.netlify.app
+0.0.0.0 bloxshade.club
 0.0.0.0 bloxsmartsys.pages.dev
+0.0.0.0 bloxstrap.club
 0.0.0.0 bloxtools.st
 0.0.0.0 bloxypresent.github.io
 0.0.0.0 bloz.glwec.in
@@ -169930,6 +169931,7 @@
 0.0.0.0 cdn.exelator.com
 0.0.0.0 cdn.ezca.asia
 0.0.0.0 cdn.fastclick.net
+0.0.0.0 cdn.file6.goodid.com
 0.0.0.0 cdn.firstimpression.io
 0.0.0.0 cdn.firstlook.com
 0.0.0.0 cdn.fivecdm.com
@@ -182428,6 +182430,7 @@
 0.0.0.0 coglorious.matsuro.ru
 0.0.0.0 cognac.dedspac.ru
 0.0.0.0 cognac.virosat.ru
+0.0.0.0 cognicase.sidewalkdevelopers.io
 0.0.0.0 cognitel-training.com
 0.0.0.0 cognitiv.ai
 0.0.0.0 cognitiveclarity.buzz
@@ -211104,7 +211107,9 @@
 0.0.0.0 dl.310939468.workers.dev
 0.0.0.0 dl.4ooi.net
 0.0.0.0 dl.apppash.com
+0.0.0.0 dl.ashveil.org
 0.0.0.0 dl.atradingroup.com
+0.0.0.0 dl.buberkuber.com
 0.0.0.0 dl.dir.freefiremobile.com.sg2.putrivpn.biz.id
 0.0.0.0 dl.dir.freefiremobile.com.sg5.putrivpn.biz.id
 0.0.0.0 dl.dzqzd.com
@@ -215525,7 +215530,6 @@
 0.0.0.0 drgrossu.md
 0.0.0.0 drhankdelivered.com
 0.0.0.0 drharisinghjachak.com
-0.0.0.0 drhenrylopez.com
 0.0.0.0 drhhfddbwy.duckdns.org
 0.0.0.0 drias.dedspac.ru
 0.0.0.0 drias.ulitron.ru
@@ -215602,6 +215606,7 @@
 0.0.0.0 drishanichatterjee.in
 0.0.0.0 drisk.ulitron.ru
 0.0.0.0 drisk.virosat.ru
+0.0.0.0 drisneycdn.com
 0.0.0.0 drit-meta-worp-biz.pages.dev
 0.0.0.0 drit-meta.pages.dev
 0.0.0.0 driv6-cloverimaging.qkipikpp.es
@@ -215763,6 +215768,7 @@
 0.0.0.0 dro-admin-ods.insolvency-development.co.uk
 0.0.0.0 dro-facturepro-orange-france.duckdns.org
 0.0.0.0 dro-psbox.dns-cloud.net
+0.0.0.0 dro.pm
 0.0.0.0 droaiowspeks.com
 0.0.0.0 droatzf.sbs
 0.0.0.0 droatzg.sbs
@@ -342093,7 +342099,6 @@
 0.0.0.0 londamiachels.tk
 0.0.0.0 london-delight.ga
 0.0.0.0 london-healthcare.com
-0.0.0.0 londonairportstransfer.co.uk
 0.0.0.0 londoncamerahireservices.co.uk
 0.0.0.0 londondanceschool.com
 0.0.0.0 londonfreweb.website.cv
@@ -378835,6 +378840,7 @@
 0.0.0.0 multi-pontosempre.online
 0.0.0.0 multi-prodapps.com
 0.0.0.0 multi-revshares.pages.dev
+0.0.0.0 multi-roblox.cc
 0.0.0.0 multi-scan.pages.dev
 0.0.0.0 multi-servis.business-minagne.com
 0.0.0.0 multi-session-key-access-entry-128374166002.vercel.app
@@ -403194,6 +403200,7 @@
 0.0.0.0 onithosting.com
 0.0.0.0 onix.at
 0.0.0.0 onixlife.ru
+0.0.0.0 onixone.com.co
 0.0.0.0 onjeemmyrgyboceiznrbraepqf-dot-gleowayel400503.uc.r.appspot.com
 0.0.0.0 onjermyxd.tanglescanner.com
 0.0.0.0 onjolog.cf
@@ -447427,6 +447434,7 @@
 0.0.0.0 rbx4yoouu.netlify.app
 0.0.0.0 rbxaim.cc
 0.0.0.0 rbxcdn.vercel.app
+0.0.0.0 rbxcrosshair.com
 0.0.0.0 rbxdedw.vercel.app
 0.0.0.0 rbxew.blogspot.com
 0.0.0.0 rbxew.blogspot.hu
@@ -457399,6 +457407,7 @@
 0.0.0.0 robloxf.com.es
 0.0.0.0 robloxi.com.es
 0.0.0.0 robloxii.com
+0.0.0.0 robloxmulti.net
 0.0.0.0 robloxs.com.es
 0.0.0.0 robloxtrenches.com
 0.0.0.0 robloxtutorial.com
@@ -469897,6 +469906,7 @@
 0.0.0.0 sgh.eea.mytemp.website
 0.0.0.0 sgin12-dhl.mdbgo.io
 0.0.0.0 sgin9-alibaba.mdbgo.io
+0.0.0.0 sgivertise.xyz
 0.0.0.0 sgjzvxxu5g5kd3p.moolin.ru
 0.0.0.0 sgkb-service.secppmerchge.my
 0.0.0.0 sgluco.shop
@@ -471075,6 +471085,7 @@
 0.0.0.0 silenser.xyz
 0.0.0.0 silent-bamboo.com
 0.0.0.0 silent-team-047550.framer.app
+0.0.0.0 silent-tunnel.sbs
 0.0.0.0 silent-wind-get.icy-star-f45c.workers.dev
 0.0.0.0 silentar.ru
 0.0.0.0 silentwaeve.icu
@@ -471883,6 +471894,7 @@
 0.0.0.0 skye.amaniwa.ru
 0.0.0.0 skyera-hk.com
 0.0.0.0 skyhanni.me
+0.0.0.0 skyhanni.xyz
 0.0.0.0 skyhighcraft.com
 0.0.0.0 skyinformdata.com
 0.0.0.0 skylink.vn
@@ -476852,7 +476864,6 @@
 0.0.0.0 static.ifa.empflixlive.com
 0.0.0.0 static.ifa.slutloadlive.com
 0.0.0.0 static.ifa.yobtcams.com
-0.0.0.0 static.ilclock.com
 0.0.0.0 static.innovid.com
 0.0.0.0 static.intentarget.com
 0.0.0.0 static.inviziads.com
@@ -482553,7 +482564,6 @@
 0.0.0.0 teneta.add-group.site
 0.0.0.0 teneta.group
 0.0.0.0 teneta.join-group.online
-0.0.0.0 tengfeidn.cn
 0.0.0.0 tengo.popunder.ru
 0.0.0.0 tenhazirnasiparislerinde.cloud
 0.0.0.0 tenia.dedspac.ru
@@ -485408,7 +485418,6 @@
 0.0.0.0 tpg-wswhatsapp.cc
 0.0.0.0 tpmedia.online
 0.0.0.0 tpo-yu.xyz
-0.0.0.0 tpp.om-stock.com
 0.0.0.0 tpr.moolin.ru
 0.0.0.0 tps-wlb-uswest.dvgtm.akadns.net
 0.0.0.0 tps.doubleverify.com
@@ -486658,6 +486667,7 @@
 0.0.0.0 trejorio-walet.webflow.io
 0.0.0.0 trejorrr-suiefd389.netlify.app
 0.0.0.0 trejurletwalt.webflow.io
+0.0.0.0 trek-pearl.com
 0.0.0.0 trek.ulitron.ru
 0.0.0.0 trekdata.com
 0.0.0.0 trekmedia.net
@@ -489391,6 +489401,7 @@
 0.0.0.0 twist.virosat.ru
 0.0.0.0 twisty.net
 0.0.0.0 twit.dedspac.ru
+0.0.0.0 twitch.tj
 0.0.0.0 twitchguru.us.intellitxt.com
 0.0.0.0 twitchindoor.best
 0.0.0.0 twiterservices.org
