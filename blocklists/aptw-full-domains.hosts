@@ -1,7 +1,7 @@
 # Title: APT Watch — Full Domain Blocklist
 # Description: All threat domains — merged internal + external feeds
-# Generated: 2026-12-29 12:34:54
-# Entries: 532348
+# Generated: 2026-12-29 18:34:14
+# Entries: 532351
 # Homepage: https://aptwatch.org
 # Sources: APT Watch + StevenBlack (base) + URLhaus + Phishing.Database + CoinBlockerLists
 #
@@ -56326,7 +56326,6 @@
 0.0.0.0 admin.chosenbiz.solutions
 0.0.0.0 admin.clinicalwallet.com
 0.0.0.0 admin.cmxparts.com
-0.0.0.0 admin.cognicase.sidewalkdevelopers.io
 0.0.0.0 admin.coin-flex.org
 0.0.0.0 admin.confirmation-netaplus.com
 0.0.0.0 admin.confirmationpagefacebook.xyz
@@ -153799,6 +153798,7 @@
 0.0.0.0 botasreyme.info
 0.0.0.0 botaurus.online
 0.0.0.0 botaurus.ru
+0.0.0.0 botax.us.ci
 0.0.0.0 botbcjruaypjtjoz-dot-millinium.ey.r.appspot.com
 0.0.0.0 botbot3.pages.dev
 0.0.0.0 botbotictradingplattform.com
@@ -164134,6 +164134,7 @@
 0.0.0.0 c9dj.inclaim.my.id
 0.0.0.0 c9fc9dd0.00agt8.shop
 0.0.0.0 c9kwfyzy9euu73vy.pages.dev
+0.0.0.0 c9mexo.nyu9.com
 0.0.0.0 c9n0i9x0jq0c.allcleanbydee2.com
 0.0.0.0 ca------coinsqure-cdn-auth.webflow.io
 0.0.0.0 ca----coinsqure-cdn-----auth.webflow.io
@@ -170111,6 +170112,7 @@
 0.0.0.0 cdn.serving.ad.org.vn
 0.0.0.0 cdn.sessionspy.com
 0.0.0.0 cdn.shoplightspeed.com
+0.0.0.0 cdn.showopenai.com
 0.0.0.0 cdn.siftscience.com
 0.0.0.0 cdn.simpleanalytics.io
 0.0.0.0 cdn.simpli.fi
@@ -176899,7 +176901,6 @@
 0.0.0.0 cl.s10.exct.net
 0.0.0.0 cl.selfhost.co.in
 0.0.0.0 cl.serveirc.com
-0.0.0.0 cl.ssouy.com
 0.0.0.0 cl.turkishairlines.com
 0.0.0.0 cl.ws000nsxc.cloudns.asia
 0.0.0.0 cl05460.tmweb.ru
@@ -182430,7 +182431,6 @@
 0.0.0.0 coglorious.matsuro.ru
 0.0.0.0 cognac.dedspac.ru
 0.0.0.0 cognac.virosat.ru
-0.0.0.0 cognicase.sidewalkdevelopers.io
 0.0.0.0 cognitel-training.com
 0.0.0.0 cognitiv.ai
 0.0.0.0 cognitiveclarity.buzz
@@ -195937,6 +195937,7 @@
 0.0.0.0 cylchynvax.1684.gencmert.com
 0.0.0.0 cyle1season1-update.ezua.com
 0.0.0.0 cylenceprotect.com
+0.0.0.0 cyleryon.com
 0.0.0.0 cyli861.my.id
 0.0.0.0 cylinderdesign.co.za
 0.0.0.0 cylix.dedspac.ru
@@ -211107,7 +211108,6 @@
 0.0.0.0 dl.310939468.workers.dev
 0.0.0.0 dl.4ooi.net
 0.0.0.0 dl.apppash.com
-0.0.0.0 dl.ashveil.org
 0.0.0.0 dl.atradingroup.com
 0.0.0.0 dl.buberkuber.com
 0.0.0.0 dl.dir.freefiremobile.com.sg2.putrivpn.biz.id
@@ -282752,7 +282752,6 @@
 0.0.0.0 hevpvfaawrxasyqwspvdlkwrmg-dot-gloff849483.uk.r.appspot.com
 0.0.0.0 hew.amaniwa.ru
 0.0.0.0 hew.ulitron.ru
-0.0.0.0 hewadexchange.com
 0.0.0.0 hewaniana.online
 0.0.0.0 hewaniana.ru
 0.0.0.0 hewasukis.hopto.org
@@ -331705,6 +331704,7 @@
 0.0.0.0 leather-expressions.com
 0.0.0.0 leather-giddy-helenium.glitch.me
 0.0.0.0 leather-sarves.com
+0.0.0.0 leathercares.com
 0.0.0.0 leatherfabriccollection.com
 0.0.0.0 leatherlycraft.com
 0.0.0.0 leatherspace.sa.com
@@ -342099,6 +342099,7 @@
 0.0.0.0 londamiachels.tk
 0.0.0.0 london-delight.ga
 0.0.0.0 london-healthcare.com
+0.0.0.0 londonairportstransfer.co.uk
 0.0.0.0 londoncamerahireservices.co.uk
 0.0.0.0 londondanceschool.com
 0.0.0.0 londonfreweb.website.cv
@@ -354325,7 +354326,6 @@
 0.0.0.0 maluenda.org
 0.0.0.0 malunkii.peyzazh-zmahannya.mom
 0.0.0.0 maluonlinedig.com
-0.0.0.0 malupieng.com.br
 0.0.0.0 malva.virosat.ru
 0.0.0.0 malvim.net
 0.0.0.0 malvisood.github.io
@@ -400949,6 +400949,7 @@
 0.0.0.0 oily.boletuso.ru
 0.0.0.0 oily.dedspac.ru
 0.0.0.0 oilymedication.cn
+0.0.0.0 oim.doganltd.com.tr
 0.0.0.0 oim.qjk.mybluehost.me
 0.0.0.0 oimg.nbcuni.com
 0.0.0.0 oimos.com.mx
@@ -447372,7 +447373,6 @@
 0.0.0.0 rbwrightco.com
 0.0.0.0 rbwwgo82udespdmfeaf12hklab.lspower.xyz
 0.0.0.0 rbx-4rox.netlify.app
-0.0.0.0 rbx-executor.com
 0.0.0.0 rbx-rejectanomalies.fwh.is
 0.0.0.0 rbx-url.com
 0.0.0.0 rbx025k.blogspot.bg
@@ -458473,7 +458473,6 @@
 0.0.0.0 roseum.space
 0.0.0.0 rosewindic.store
 0.0.0.0 roshade.io
-0.0.0.0 roshade.to
 0.0.0.0 roshan-karande.github.io
 0.0.0.0 roshan-keshri.github.io
 0.0.0.0 roshani-ship.github.io
@@ -469983,6 +469982,7 @@
 0.0.0.0 shadowchasergroup.hopto.org
 0.0.0.0 shadowhousecreations.028426.com
 0.0.0.0 shadowmade.com
+0.0.0.0 shadowsplay.io
 0.0.0.0 shadowsra.ru
 0.0.0.0 shael.org
 0.0.0.0 shafieepour.za.com
@@ -471085,7 +471085,6 @@
 0.0.0.0 silenser.xyz
 0.0.0.0 silent-bamboo.com
 0.0.0.0 silent-team-047550.framer.app
-0.0.0.0 silent-tunnel.sbs
 0.0.0.0 silent-wind-get.icy-star-f45c.workers.dev
 0.0.0.0 silentar.ru
 0.0.0.0 silentwaeve.icu
@@ -471894,7 +471893,6 @@
 0.0.0.0 skye.amaniwa.ru
 0.0.0.0 skyera-hk.com
 0.0.0.0 skyhanni.me
-0.0.0.0 skyhanni.xyz
 0.0.0.0 skyhighcraft.com
 0.0.0.0 skyinformdata.com
 0.0.0.0 skylink.vn
@@ -476864,6 +476862,7 @@
 0.0.0.0 static.ifa.empflixlive.com
 0.0.0.0 static.ifa.slutloadlive.com
 0.0.0.0 static.ifa.yobtcams.com
+0.0.0.0 static.ilclock.com
 0.0.0.0 static.innovid.com
 0.0.0.0 static.intentarget.com
 0.0.0.0 static.inviziads.com
@@ -478451,7 +478450,6 @@
 0.0.0.0 studio-t.teads.tv
 0.0.0.0 studio-taddei.it
 0.0.0.0 studiodentisticoantonelli.it
-0.0.0.0 studiogioeli.it
 0.0.0.0 studiokaspersky.com
 0.0.0.0 studiolatitudine.com
 0.0.0.0 studiomugnaini.eu
@@ -479936,6 +479934,7 @@
 0.0.0.0 swiftdryblowdryers.org
 0.0.0.0 swiftearn.click
 0.0.0.0 swiftfieldxc.vercel.app
+0.0.0.0 swiftfusion.tech
 0.0.0.0 swiftnodeaccessrefix.pages.dev
 0.0.0.0 swiftnoderessolves.pages.dev
 0.0.0.0 swiftonyx16.com
@@ -482564,6 +482563,7 @@
 0.0.0.0 teneta.add-group.site
 0.0.0.0 teneta.group
 0.0.0.0 teneta.join-group.online
+0.0.0.0 tengfeidn.cn
 0.0.0.0 tengo.popunder.ru
 0.0.0.0 tenhazirnasiparislerinde.cloud
 0.0.0.0 tenia.dedspac.ru
@@ -484476,6 +484476,7 @@
 0.0.0.0 tkbsvrm-zmnlri.click
 0.0.0.0 tkbusiness.cfd
 0.0.0.0 tkclick.smardroid.com
+0.0.0.0 tkfiles.com
 0.0.0.0 tkglobal.xyz
 0.0.0.0 tkh.hfh.temporary.site
 0.0.0.0 tkibsvyptmbrda.sbs
@@ -485276,6 +485277,7 @@
 0.0.0.0 torylen.shop
 0.0.0.0 tos-industry.surge.sh
 0.0.0.0 toscan-signalai.com
+0.0.0.0 toscana-fascicolosanitarioelettronico.online
 0.0.0.0 toscanosignal-de.com
 0.0.0.0 toscanosignalai.digital
 0.0.0.0 toseijunkyo.digital
@@ -485418,6 +485420,7 @@
 0.0.0.0 tpg-wswhatsapp.cc
 0.0.0.0 tpmedia.online
 0.0.0.0 tpo-yu.xyz
+0.0.0.0 tpp.om-stock.com
 0.0.0.0 tpr.moolin.ru
 0.0.0.0 tps-wlb-uswest.dvgtm.akadns.net
 0.0.0.0 tps.doubleverify.com
@@ -489145,6 +489148,7 @@
 0.0.0.0 tuniaf.com
 0.0.0.0 tunic.virosat.ru
 0.0.0.0 tunk.ulitron.ru
+0.0.0.0 tunnel-patch.sbs
 0.0.0.0 tunnel.heato.ru
 0.0.0.0 tunny-violet-4mnz.squarespace.com
 0.0.0.0 tunny.dedspac.ru
@@ -503753,7 +503757,6 @@
 0.0.0.0 www.aptmatrix-trx.com
 0.0.0.0 www.aptracking1.com
 0.0.0.0 www.aptrafficnetwork.com
-0.0.0.0 www.aqianniao.com
 0.0.0.0 www.aqrivonel.com
 0.0.0.0 www.aquacareservices.co.in
 0.0.0.0 www.aquafit.sklep.pl
@@ -527935,7 +527938,6 @@
 0.0.0.0 www.wtsvzzk.cc
 0.0.0.0 www.wttsvzk.cc
 0.0.0.0 www.wu4652.com.tw
-0.0.0.0 www.wurstclient.org
 0.0.0.0 www.ww-aktualizacja-gove-pl.com
 0.0.0.0 www.ww-aktualizacja-online-pl.com
 0.0.0.0 www.ww-gov-aktualnosci.com
@@ -528063,6 +528065,7 @@
 0.0.0.0 www.xcmmaazxff.eu.cc
 0.0.0.0 www.xdesimbi.com
 0.0.0.0 www.xdrers.lat
+0.0.0.0 www.xdyx.eu.cc
 0.0.0.0 www.xed.pl
 0.0.0.0 www.xelmuro.com
 0.0.0.0 www.xelumi.shop
