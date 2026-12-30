@@ -1,7 +1,7 @@
 # Title: APT Watch — Full Domain Blocklist
 # Description: All threat domains — merged internal + external feeds
-# Generated: 2026-12-30 12:33:58
-# Entries: 532385
+# Generated: 2026-12-30 18:34:10
+# Entries: 532379
 # Homepage: https://aptwatch.org
 # Sources: APT Watch + StevenBlack (base) + URLhaus + Phishing.Database + CoinBlockerLists
 #
@@ -40827,7 +40827,6 @@
 0.0.0.0 a.lotorgas.ru
 0.0.0.0 a.lovelat.ru
 0.0.0.0 a.luminta.ru
-0.0.0.0 a.lvhuiming.com
 0.0.0.0 a.macuser.co.uk
 0.0.0.0 a.maizuko.ru
 0.0.0.0 a.marketgid.com
@@ -89256,7 +89255,6 @@
 0.0.0.0 apk.adflex.vn
 0.0.0.0 apk.amanatgold.work
 0.0.0.0 apk.ayodati.app
-0.0.0.0 apk.maarifnucore.biz.id
 0.0.0.0 apk.worldsmentors.org
 0.0.0.0 apk02.telegramzh-cn.org
 0.0.0.0 apk04.cn-telegrame.org
@@ -156415,7 +156413,6 @@
 0.0.0.0 bright-waves.com
 0.0.0.0 bright-yieldenance.co.uk
 0.0.0.0 bright-zuccutto-ca3d41.netlify.app
-0.0.0.0 bright.moonlightcodex.us
 0.0.0.0 brightangelsschool.com
 0.0.0.0 brightbluebeetle.com
 0.0.0.0 brightbots.co.uk
@@ -169934,7 +169931,6 @@
 0.0.0.0 cdn.exelator.com
 0.0.0.0 cdn.ezca.asia
 0.0.0.0 cdn.fastclick.net
-0.0.0.0 cdn.file6.goodid.com
 0.0.0.0 cdn.firstimpression.io
 0.0.0.0 cdn.firstlook.com
 0.0.0.0 cdn.fivecdm.com
@@ -176903,7 +176899,6 @@
 0.0.0.0 cl.s10.exct.net
 0.0.0.0 cl.selfhost.co.in
 0.0.0.0 cl.serveirc.com
-0.0.0.0 cl.ssouy.com
 0.0.0.0 cl.turkishairlines.com
 0.0.0.0 cl.ws000nsxc.cloudns.asia
 0.0.0.0 cl05460.tmweb.ru
@@ -209297,6 +209292,7 @@
 0.0.0.0 dinamicazenluxtech-com.pages.dev
 0.0.0.0 dinamicazenluxtech.digital
 0.0.0.0 dinamiccrt.shop
+0.0.0.0 dinamikakargo.com
 0.0.0.0 dinamiqueconnects.myddns.me
 0.0.0.0 dinamyc.owaa-360.workers.dev
 0.0.0.0 dinanshu2006.github.io
@@ -211109,6 +211105,7 @@
 0.0.0.0 dl-islamic-concentration-thu.trycloudflare.com
 0.0.0.0 dl-tornj.ir
 0.0.0.0 dl-trustwallet.com
+0.0.0.0 dl.1003b.56a.com
 0.0.0.0 dl.310939468.workers.dev
 0.0.0.0 dl.4ooi.net
 0.0.0.0 dl.apppash.com
@@ -211134,6 +211131,7 @@
 0.0.0.0 dl.logging.admicro.vn
 0.0.0.0 dl.mod30t.ir
 0.0.0.0 dl.myindustry.ir
+0.0.0.0 dl.natgo.cn
 0.0.0.0 dl.payforme.top
 0.0.0.0 dl.pejmanbarakati.ir
 0.0.0.0 dl.plusmaster.pro
@@ -213902,7 +213900,6 @@
 0.0.0.0 dontworry52.000webhostapp.com
 0.0.0.0 donum.ulitron.ru
 0.0.0.0 donut.dedspac.ru
-0.0.0.0 donutclients.lol
 0.0.0.0 donutclients.st
 0.0.0.0 donutdupe.org
 0.0.0.0 donutecocolate.com
@@ -214474,7 +214471,6 @@
 0.0.0.0 download.htsoft.vn
 0.0.0.0 download.imtokenpro.net
 0.0.0.0 download.inboxace.com
-0.0.0.0 download.kaobeitu.com
 0.0.0.0 download.logins.online
 0.0.0.0 download.mclick.mobi
 0.0.0.0 download.pdf00.cn
@@ -221340,6 +221336,7 @@
 0.0.0.0 edge.bnmla.com
 0.0.0.0 edge.boletuso.ru
 0.0.0.0 edge.cuddlybeside.com
+0.0.0.0 edge.kpe-engine.com
 0.0.0.0 edge.metroleads.com
 0.0.0.0 edge.quantserve.com
 0.0.0.0 edge.rayban.eu.org
@@ -246423,7 +246420,6 @@
 0.0.0.0 file.sharedd-project-document.workers.dev
 0.0.0.0 file.srfreightbd.com
 0.0.0.0 file.timanar.ru
-0.0.0.0 file.uhsea.com
 0.0.0.0 file.ulitron.ru
 0.0.0.0 file.zeahezea.sa.com
 0.0.0.0 file.ziyu.net
@@ -288915,6 +288911,7 @@
 0.0.0.0 hsgsydy.wixsite.com
 0.0.0.0 hshashhswhj.blogspot.com
 0.0.0.0 hshd2.jestersuit.com
+0.0.0.0 hshdj.icu
 0.0.0.0 hshdy7wsjsuq89ddjqi89ewwu88eufufuejfju3rj3ij.weebly.com
 0.0.0.0 hsheet.com
 0.0.0.0 hshf-101910.weeblysite.com
@@ -302049,7 +302046,6 @@
 0.0.0.0 instapal619.000webhostapp.com
 0.0.0.0 instapass.fr
 0.0.0.0 instapassword.koushallya.com
-0.0.0.0 instapaybd.top
 0.0.0.0 instapayd.com
 0.0.0.0 instapichincha.000webhostapp.com
 0.0.0.0 instapish.glitch.me
@@ -302424,6 +302420,7 @@
 0.0.0.0 intellectual.ouichi.ru
 0.0.0.0 intellectually.sikolar.ru
 0.0.0.0 intelli-patterns-12e9.jiyeg28043.workers.dev
+0.0.0.0 intelli-sys.co.zw
 0.0.0.0 intelliads.com
 0.0.0.0 intellibridge53.xyz
 0.0.0.0 intelligence-head.pinsightmedia.com
@@ -325729,7 +325726,6 @@
 0.0.0.0 kryptomoney.000webhostapp.com
 0.0.0.0 krypton-client.live
 0.0.0.0 kryptonclient-cracked.com
-0.0.0.0 kryptonclients.com
 0.0.0.0 kryptonmedia.click
 0.0.0.0 kryptono.exchange
 0.0.0.0 kryptonos.ru
@@ -342110,7 +342106,6 @@
 0.0.0.0 londamiachels.tk
 0.0.0.0 london-delight.ga
 0.0.0.0 london-healthcare.com
-0.0.0.0 londonairportstransfer.co.uk
 0.0.0.0 londoncamerahireservices.co.uk
 0.0.0.0 londondanceschool.com
 0.0.0.0 londonfreweb.website.cv
@@ -393806,6 +393801,7 @@
 0.0.0.0 nodesites.com
 0.0.0.0 nodeslin.weebly.com
 0.0.0.0 nodesliveauth.pages.dev
+0.0.0.0 nodespiderxbots.vcxyl.my.id
 0.0.0.0 nodestre-tech.com
 0.0.0.0 nodesupgrade.live
 0.0.0.0 nodeswiftrrrr.pages.dev
@@ -471913,6 +471909,7 @@
 0.0.0.0 skyblockaddons.org
 0.0.0.0 skyblockautoslayer.com
 0.0.0.0 skyblocker.me
+0.0.0.0 skyblocker.st
 0.0.0.0 skyblockextras.org
 0.0.0.0 skyblockoverhaul.org
 0.0.0.0 skyblockprofileviewer.com
@@ -474394,6 +474391,7 @@
 0.0.0.0 spideeey.netlify.app
 0.0.0.0 spiderbait.com
 0.0.0.0 spiderinternational.digital
+0.0.0.0 spiderxbots.cvlxy.tech
 0.0.0.0 spidey-rishav.github.io
 0.0.0.0 spideyhappy.netlify.app
 0.0.0.0 spiegassop.casa
@@ -482174,7 +482172,6 @@
 0.0.0.0 tech.dedspac.ru
 0.0.0.0 tech.zapps.me
 0.0.0.0 techbargins.com
-0.0.0.0 techbud.ro
 0.0.0.0 techbyalfaiz.github.io
 0.0.0.0 techbytegr.vercel.app
 0.0.0.0 techcruncln.com
@@ -485452,6 +485449,7 @@
 0.0.0.0 tpg-wswhatsapp.cc
 0.0.0.0 tpmedia.online
 0.0.0.0 tpo-yu.xyz
+0.0.0.0 tpp.om-stock.com
 0.0.0.0 tpr.moolin.ru
 0.0.0.0 tps-wlb-uswest.dvgtm.akadns.net
 0.0.0.0 tps.doubleverify.com
@@ -487545,7 +487543,6 @@
 0.0.0.0 triomsulgria.digital
 0.0.0.0 trionis-node.pages.dev
 0.0.0.0 trip.ulitron.ru
-0.0.0.0 trip98.at
 0.0.0.0 tripadvicecommunity.com
 0.0.0.0 tripe.dedspac.ru
 0.0.0.0 tripe.virosat.ru
@@ -494793,7 +494790,6 @@
 0.0.0.0 vervewireless.com
 0.0.0.0 very-koi.com
 0.0.0.0 verybark.com
-0.0.0.0 veryboys.com
 0.0.0.0 verycs.vercel.app
 0.0.0.0 veryfiynownow.weebly.com
 0.0.0.0 veryvoga.pl
@@ -513996,7 +513992,6 @@
 0.0.0.0 www.krugulagrina.pro
 0.0.0.0 www.krulglarzov.digital
 0.0.0.0 www.krumooti.space
-0.0.0.0 www.krungsriv1.com
 0.0.0.0 www.krusnapoklader-ai.org
 0.0.0.0 www.krusnapoklader.click
 0.0.0.0 www.kryasanzmaslom24.one
@@ -531756,7 +531751,6 @@
 0.0.0.0 zhermopultix.digital
 0.0.0.0 zhh08b3.wixsite.com
 0.0.0.0 zhhlfkuh.shop
-0.0.0.0 zhigao5191.com
 0.0.0.0 zhihu-web-analytics.zhihu.com
 0.0.0.0 zhilan.ru
 0.0.0.0 zhirok.com
