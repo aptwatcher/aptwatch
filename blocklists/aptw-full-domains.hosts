@@ -1,7 +1,7 @@
 # Title: APT Watch — Full Domain Blocklist
 # Description: All threat domains — merged internal + external feeds
-# Generated: 2026-12-29 18:34:14
-# Entries: 532351
+# Generated: 2026-12-30 00:34:30
+# Entries: 532344
 # Homepage: https://aptwatch.org
 # Sources: APT Watch + StevenBlack (base) + URLhaus + Phishing.Database + CoinBlockerLists
 #
@@ -32796,6 +32796,7 @@
 0.0.0.0 6afe7890.lv163.com.cn
 0.0.0.0 6agidu9ij5mhxku18doz2up.qwo231sdx.club
 0.0.0.0 6ahdbuiabda.vercel.app
+0.0.0.0 6ak-tehnik.si
 0.0.0.0 6am8rid67tw.typeform.com
 0.0.0.0 6amateure.net
 0.0.0.0 6amn.com
@@ -89254,6 +89255,7 @@
 0.0.0.0 apk-trust.org
 0.0.0.0 apk.adflex.vn
 0.0.0.0 apk.amanatgold.work
+0.0.0.0 apk.ayodati.app
 0.0.0.0 apk.maarifnucore.biz.id
 0.0.0.0 apk.worldsmentors.org
 0.0.0.0 apk02.telegramzh-cn.org
@@ -148351,6 +148353,7 @@
 0.0.0.0 blisspoint.us-west-2.stinger-ad.bidr.io
 0.0.0.0 blisstree.us.intellitxt.com
 0.0.0.0 blister.matsuro.ru
+0.0.0.0 blit.co.za
 0.0.0.0 blitarcab.dindik.jatimprov.go.id
 0.0.0.0 blites.matsuro.ru
 0.0.0.0 blithe.dedspac.ru
@@ -153798,7 +153801,6 @@
 0.0.0.0 botasreyme.info
 0.0.0.0 botaurus.online
 0.0.0.0 botaurus.ru
-0.0.0.0 botax.us.ci
 0.0.0.0 botbcjruaypjtjoz-dot-millinium.ey.r.appspot.com
 0.0.0.0 botbot3.pages.dev
 0.0.0.0 botbotictradingplattform.com
@@ -164134,7 +164136,6 @@
 0.0.0.0 c9dj.inclaim.my.id
 0.0.0.0 c9fc9dd0.00agt8.shop
 0.0.0.0 c9kwfyzy9euu73vy.pages.dev
-0.0.0.0 c9mexo.nyu9.com
 0.0.0.0 c9n0i9x0jq0c.allcleanbydee2.com
 0.0.0.0 ca------coinsqure-cdn-auth.webflow.io
 0.0.0.0 ca----coinsqure-cdn-----auth.webflow.io
@@ -170112,7 +170113,6 @@
 0.0.0.0 cdn.serving.ad.org.vn
 0.0.0.0 cdn.sessionspy.com
 0.0.0.0 cdn.shoplightspeed.com
-0.0.0.0 cdn.showopenai.com
 0.0.0.0 cdn.siftscience.com
 0.0.0.0 cdn.simpleanalytics.io
 0.0.0.0 cdn.simpli.fi
@@ -195937,7 +195937,6 @@
 0.0.0.0 cylchynvax.1684.gencmert.com
 0.0.0.0 cyle1season1-update.ezua.com
 0.0.0.0 cylenceprotect.com
-0.0.0.0 cyleryon.com
 0.0.0.0 cyli861.my.id
 0.0.0.0 cylinderdesign.co.za
 0.0.0.0 cylix.dedspac.ru
@@ -209341,7 +209340,6 @@
 0.0.0.0 dinexura-app.es
 0.0.0.0 dinexuraia.com
 0.0.0.0 dinfom.ktt55.my.id
-0.0.0.0 dinfotechs.com
 0.0.0.0 ding.ulitron.ru
 0.0.0.0 ding599a794ae1d6308135c2f4657eb6378f.fumasoft.com
 0.0.0.0 dingdangtong.top
@@ -214383,7 +214381,6 @@
 0.0.0.0 down.irntoken-zf.biz
 0.0.0.0 down.metamask-us.cc
 0.0.0.0 down.pcclear.com
-0.0.0.0 down.qqfarmer.com.cn
 0.0.0.0 down.rmsitexzweb.cc
 0.0.0.0 down.sqlnetcat.com
 0.0.0.0 down.t0kanpoaket.biz
@@ -246419,7 +246416,6 @@
 0.0.0.0 file.sharedd-project-document.workers.dev
 0.0.0.0 file.srfreightbd.com
 0.0.0.0 file.timanar.ru
-0.0.0.0 file.uhsea.com
 0.0.0.0 file.ulitron.ru
 0.0.0.0 file.zeahezea.sa.com
 0.0.0.0 file.ziyu.net
@@ -300310,6 +300306,7 @@
 0.0.0.0 ins-kro.org
 0.0.0.0 ins-services.meltwater.com
 0.0.0.0 ins-tagram-movil.000webhostapp.com
+0.0.0.0 ins-team-review-tl.team
 0.0.0.0 ins.42535477.workers.dev
 0.0.0.0 ins.bearsu.cn
 0.0.0.0 ins.ulitron.ru
@@ -302416,7 +302413,6 @@
 0.0.0.0 intellectual.ouichi.ru
 0.0.0.0 intellectually.sikolar.ru
 0.0.0.0 intelli-patterns-12e9.jiyeg28043.workers.dev
-0.0.0.0 intelli-sys.co.zw
 0.0.0.0 intelliads.com
 0.0.0.0 intellibridge53.xyz
 0.0.0.0 intelligence-head.pinsightmedia.com
@@ -337241,6 +337237,7 @@
 0.0.0.0 liveweatherview.com
 0.0.0.0 livewell.net
 0.0.0.0 livewild.co
+0.0.0.0 liveworth.shop
 0.0.0.0 liveyourbestlifelifestyle.com
 0.0.0.0 livezfoot.fr
 0.0.0.0 livhlthy.sa.com
@@ -400949,7 +400946,6 @@
 0.0.0.0 oily.boletuso.ru
 0.0.0.0 oily.dedspac.ru
 0.0.0.0 oilymedication.cn
-0.0.0.0 oim.doganltd.com.tr
 0.0.0.0 oim.qjk.mybluehost.me
 0.0.0.0 oimg.nbcuni.com
 0.0.0.0 oimos.com.mx
@@ -469905,7 +469901,6 @@
 0.0.0.0 sgh.eea.mytemp.website
 0.0.0.0 sgin12-dhl.mdbgo.io
 0.0.0.0 sgin9-alibaba.mdbgo.io
-0.0.0.0 sgivertise.xyz
 0.0.0.0 sgjzvxxu5g5kd3p.moolin.ru
 0.0.0.0 sgkb-service.secppmerchge.my
 0.0.0.0 sgluco.shop
@@ -471878,7 +471873,6 @@
 0.0.0.0 skyacash.top
 0.0.0.0 skyauction.122.2o7.net
 0.0.0.0 skyblock-addons.com
-0.0.0.0 skyblock-addons.org
 0.0.0.0 skyblock-extras.org
 0.0.0.0 skyblockaddons.org
 0.0.0.0 skyblockautoslayer.com
@@ -489148,7 +489142,6 @@
 0.0.0.0 tuniaf.com
 0.0.0.0 tunic.virosat.ru
 0.0.0.0 tunk.ulitron.ru
-0.0.0.0 tunnel-patch.sbs
 0.0.0.0 tunnel.heato.ru
 0.0.0.0 tunny-violet-4mnz.squarespace.com
 0.0.0.0 tunny.dedspac.ru
@@ -496252,7 +496245,6 @@
 0.0.0.0 vodfilmy.tumblr.com
 0.0.0.0 vodflix.tv
 0.0.0.0 vodka.virosat.ru
-0.0.0.0 vodkalauncher.com
 0.0.0.0 vodkin.pl
 0.0.0.0 vodlife.pl
 0.0.0.0 vodnaekranie.pl
@@ -503757,6 +503749,7 @@
 0.0.0.0 www.aptmatrix-trx.com
 0.0.0.0 www.aptracking1.com
 0.0.0.0 www.aptrafficnetwork.com
+0.0.0.0 www.aqianniao.com
 0.0.0.0 www.aqrivonel.com
 0.0.0.0 www.aquacareservices.co.in
 0.0.0.0 www.aquafit.sklep.pl
