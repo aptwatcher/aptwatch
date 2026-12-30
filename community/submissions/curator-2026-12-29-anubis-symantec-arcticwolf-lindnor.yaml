@@ -1,0 +1,100 @@
+author: APTWatch Curator
+source: https://www.security.com/threat-intelligence/lindnor-new-backdoor-anubis-ransomware
+source_name: Symantec Threat Hunter Team - New Lindnor Backdoor and Glut of Security Killers Used in Ransomware Attack on U.S. Org (2026-11-05); merged with Arctic Wolf Labs - Tools and Techniques Behind Anubis Ransomware Attacks (2026-07-01)
+
+apt_groups:
+  - Anubis
+  - Anubis Ransomware
+  - Hawkmoth
+  - Sphinx Ransomware
+
+description: >
+  NEW CAMPAIGN PROPOSED: Anubis, a ransomware-as-a-service and data-extortion
+  operation active since December 2024 as a rebrand of the Sphinx ransomware.
+  Symantec tracks the developer group as Hawkmoth. Brought into the
+  adjacent-crew scope by curator decision of 2026-12-29, after the group
+  claimed the attack on the Paris law firm Darrois Villey Maillot Brochier
+  (The Record, 2026-12-28, https://therecord.media/france-cyberattack-ransomware-anubis
+  - discovery vector, no indicator in that article).
+  ORIGIN: not established. KELA (2025-02-25,
+  https://www.kelacyber.com/blog/anubis-a-new-ransomware-threat/) and Trend
+  Micro (2025-06-13,
+  https://www.trendmicro.com/en_us/research/25/f/anubis-a-closer-look-at-an-emerging-ransomware.html)
+  report that its representatives "superSonic" (RAMP) and "Anubis__media"
+  (XSS) post in Russian, which places the affiliate programme in the
+  Russian-speaking cybercrime ecosystem; no vendor names a country or a state
+  link. Suggested origin_country: unknown, threat_actor_type: ecrime (RaaS /
+  data extortion, Russian-speaking forums). Do not record a Russian origin.
+  INDICATORS ARE AFFILIATE-LEVEL: Anubis runs an affiliate programme, so each
+  value below belongs to one affiliate intrusion, not to the brand's core
+  infrastructure.
+  [Symantec, 2026-11-05] October 2026 intrusion at a U.S. organization:
+  msrcontrib.com and cfgsync-relay.eastus.cloudapp.azure.com are the two
+  network indicators published for the custom backdoor Backdoor.Lindnor
+  (primary and fallback C2, both over port 443). Symantec also saw Lindnor at
+  two unrelated organizations with no ransomware activity, so these two hosts
+  identify the Lindnor operator and only by extension an Anubis affiliate.
+  cfgsync-relay.eastus.cloudapp.azure.com is an attacker-created host on
+  Microsoft Azure: the full host is listed, the provider apexes
+  cloudapp.azure.com and azure.com are deliberately NOT listed (shared
+  platform).
+  [Arctic Wolf, 2026-07-01, updated 2026-09-03,
+  https://arcticwolf.com/resources/blog/citrixbleed-2-to-cloudflared-the-tools-and-techniques-behind-anubis-ransomware-attacks/]
+  intrusions investigated since the start of 2026: azuremicrosoft.us =
+  typosquat that served a ScreenConnect installer (URL listed; WHOIS created
+  2026-02-06, WebNic); promotds.us and relay.promotds.us = ScreenConnect relay
+  (WHOIS created 2025-12-02, WebNic, expiry date reached 2026-12-02 - listed
+  because the report attributes it, the lifecycle decay handles a lapse);
+  45.76.79.92 = C2 of the Remotely remote-access tool installed on several
+  Windows servers; 45.227.254.25 = VPS source address of a hijacked Citrix
+  NetScaler session (CitrixBleed 2). Arctic Wolf calls azuremicrosoft.us and
+  promotds.us typosquatted domains and recommends blocking them. These values
+  are five to twelve months old at submission time: use for retrospective
+  hunting first. The URL is printed as https[:]//azuremicrosoft[.]us/Bin/
+  ScreenConnect[.]ClientSetup.msi in the report and is defanged here.
+  CVE-2025-5777 (CitrixBleed 2) is listed because Arctic Wolf reports its
+  exploitation for initial access in Anubis cases.
+  NOT READ: Arctic Wolf's full IOC appendix on GitHub
+  (https://github.com/rtkwlf/wolf-tools/tree/main/threat-intelligence/anubis-citrixbleed2-to-cloudflared)
+  could not be fetched; only the indicators printed in the article body are
+  included. A supplement may be needed.
+  DELIBERATELY EXCLUDED: 38.134.148.20, 5.252.177.249, 212.224.107.203,
+  195.133.67.35 and anubisit@onionmail.org (Ransomware.live only, no public
+  primary found); the .onion leak site (project policy); AS399629 BL Networks
+  and the proxy host named without an address by Arctic Wolf; victim-side
+  values.
+  TTPs: phishing, valid VPN accounts and CVE-2025-5777 for initial access
+  (T1566, T1078, T1133, T1190); RMM abuse - ScreenConnect, Zoho Assist,
+  MeshAgent, Remotely, UltraVNC, AnyDesk incl. Safe Mode persistence (T1219);
+  cloudflared and SSH SOCKS tunnels (T1572, T1090); BYOVD security killers,
+  five vulnerable drivers (T1562.001, T1068); ntds.dit access (T1003.003);
+  exfiltration with Megasync, WinSCP, FileZilla, S3 Browser (T1567.002,
+  T1048); encryptor iservice.exe, extension .anubis, notes "RESTORE FILES"
+  .txt/.html, optional /WIPEMODE wiper (T1486, T1485, T1490).
+  Not representable in this schema: 24 SHA-256 hashes in the Symantec report
+  (Lindnor fc200686175559f4544a5de826905f09a68476d889690a3be40ac32356790cb8,
+  5d2dd9caf2ae4a5083dbec16e688040456cdbc31eaeecbab78188e322ed0415b,
+  ad9575a9ef2dcc9d2fd2a24376c418549d4b3db5564c22b20081d33cf7629e43; Anubis
+  encryptor e69b882218fa2a19fd351741874bfcd10a6ae91076e6a8483795e0e357f8d026)
+  and Trend Micro's sample
+  98a76aacbaa0401bac7738ff966d8e1b0fe2d8599a266b111fdc932ce385c8ed.
+  APT Watch batch lookups qry_01MB2G1S14BPFH0REQC36RZ2H2 and
+  qry_01MB2G3RZVEA8SQ8SYWQZTR68Y (2026-12-29, min_confidence low): 0 matches,
+  all values new to the database.
+
+ipv4:
+  - 45.76.79.92
+  - 45.227.254.25
+
+domains:
+  - msrcontrib.com
+  - cfgsync-relay.eastus.cloudapp.azure.com
+  - azuremicrosoft.us
+  - promotds.us
+  - relay.promotds.us
+
+urls:
+  - https://azuremicrosoft.us/Bin/ScreenConnect.ClientSetup.msi
+
+cves:
+  - CVE-2025-5777

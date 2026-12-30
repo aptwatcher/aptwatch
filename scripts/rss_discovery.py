@@ -252,6 +252,16 @@ IN_SCOPE_ACTORS = [
     "n0n", "karakurt", "tommyleaks", "schoolboys ransomware",
     "caspian raven", "bsf rat",
     "operation dystopia", "m00nservice",
+    # --- 2026-12-29 scope addition (curator decision): Anubis ransomware (RaaS, rebrand of
+    #     Sphinx; Symantec: Hawkmoth; custom backdoor Lindnor). The Record's 12-28 article on
+    #     the DVMB law-firm attack was parsed but not matched. Bare "sphinx" is deliberately
+    #     absent (common word); bare "anubis" may also match the unrelated Android banking
+    #     trojan of the same name - confirm on the article.
+    "anubis", "hawkmoth", "lindnor", "sphinx ransomware",
+    # --- 2026-12-29 scope addition (curator decision): GTG-23003, the deceptive recruitment
+    #     operation for Russia's war in Ukraine (Anthropic / OpenAI / Meta, 2026-12-15), filed
+    #     as a recruitment operation. Bare "skala" is deliberately absent (common word).
+    "gtg-23003", "oneclickvisa", "relocare", "skala technologies",
 ]
 
 # Keywords that flag likely Russian-linked / relevant ops even without a named

@@ -1,0 +1,203 @@
+author: APTWatch Curator
+source: https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia
+source_name: "Anthropic Threat Intelligence - Disrupting the use of Claude in a deceptive recruitment operation for Russia's war in Ukraine (GTG-23003), 2026-12-15; merged with the companion OpenAI report"
+
+apt_groups:
+  - GTG-23003
+  - OneClickVisa
+  - ReloCare
+  - Skala Technologies
+
+description: >
+  Single consolidated campaign file. Primary source: Anthropic report and its IOC package (CSV / STIX 2,
+  revision of 2026-12-18, 120 indicators,
+  https://assets.claude.com/ff2bdcd8252ebb4b9f50f4ef892e67afda606874.zip). This file was first built on
+  2026-12-16 from the original package (157 indicators, since withdrawn by the publisher) and was
+  aligned with the 2026-12-18 revision on 2026-12-29: 31 e-mail addresses that the publisher removed
+  are no longer listed here. Companion
+  source merged here at the submitter's request: OpenAI, "Disrupting and warning of Russian deceptive
+  war recruitment across the internet" (joint with Anthropic and Meta, December 2026),
+  https://disrupting-deceptive-war-recruitment-russia.openai.chatgpt.site (served from
+  openai.chatgpt.site, not openai.com). Indicators marked [OpenAI] below come only from that report.
+  Context only, no IOCs: https://alleyesonwagner.org/2026/02/11/the-business-of-despair/ (INPACT / All
+  Eyes on Wagner).
+  ATTRIBUTION AND CONFIDENCE: Anthropic tracks the cluster as GTG-23003 and assesses with high
+  confidence that Skala Technologies LLC (Moscow, registered 2026-07-23, INN 9702083100, OGRN
+  1267700248144) ran the operation as a front for military recruitment into Russia's war in Ukraine.
+  The report states the company was paid per enlisted recruit by DOSAAF through intermediary companies
+  (Consul Group LLC, Moscow; RamSar LLC, Kazan) and had frequent contact with a military commissariat
+  and the FSB border service, but found no evidence that either government entity directs or finances
+  the company. OpenAI attributes the campaign to SKALA Technologies, acting likely on behalf of clients
+  engaged in Russian military recruitment, and names [OpenAI] X Logistics LLC (Kemerovo, INN
+  4205426622, OGRN 1254200001010, original holder of the server rental contracts), PT Perdagangan
+  Terbaik Indonesia (Bali, NIB 3105240070684, paperwork and payments) and Duna Consult LLC (Moscow, INN
+  7720928187, OGRN 1247700315345, arrival logistics). This is NOT a classic intrusion set: the harm
+  area is human exploitation / deceptive recruitment with a mobile surveillance component. CURATOR DECISION
+  2026-12-29: in scope, filed as a recruitment operation (suggested threat_actor_type: recruitment /
+  influence operation, Russia-origin company front; origin_country RU per both reports; no state
+  direction established - do not record a state sponsor).
+  TARGETING: economically vulnerable job seekers in low-income countries (Zimbabwe, Eswatini, DR Congo,
+  Botswana, Ecuador and at least 10 others, primary focus Southern Africa), reached through paid social
+  media ads, WhatsApp / Messenger chatbot personas and fake travel-agency brands (OneClickVisa, later
+  ReloCare).
+  TTPs: brand and look-alike domain registration at reg.ru (T1583.001); dedicated servers at Hostkey
+  (T1583.003/.004); fabricated news outlets aimed at African audiences sharing one article store
+  (T1585, amplification); social media personas and business accounts (T1585.001); Android app
+  sideloaded outside Google Play (mobile T1660) acting as a WebView shell with remote device control:
+  location tracking (T1430), SMS and call-log collection (T1636), camera and audio capture (T1512,
+  T1429), screen capture (T1513), device lock / wipe, device-admin and accessibility abuse to resist
+  removal (T1626, T1629), commands delivered by FCM and long-polling to the CRM back end (T1437.001).
+  INFRASTRUCTURE ROLES AND FIRST-SEEN: 158.255.3.189 = main dedicated server, Hostkey Moscow (AS50867),
+  hosts the websites, CRM and fake news sites, reverse DNS oneclickvisa.pro; 82.23.138.160 = server run
+  by the operation (Hostkey, AS57043). oneclickvisa.pro = brand site and mail (registered 2026-01-18);
+  oneclickvisa-app.pro = app delivery (first seen 2026-02-07); oneclickvisa.net = landing; relocare.app
+  = later brand; crmocv.ru and subdomains = recruiter CRM, back end, mail, realtime / LiveKit,
+  Skala-branded messenger (registered 2026-01-20); ocv-travel.ru = mail domain; skala-tech.com
+  (2026-09-29), skalafoundation.ru (2026-08-03), skalafoundation.com (2026-08-20) and subdomains =
+  Skala company infrastructure; skala.chat [OpenAI] = SKALA internal messaging server (OTX passive DNS
+  places it on 158.255.3.189); onevisa / allvisa / moveflow / primevisa / visapath.click and visiox.club
+  (2026-07-15), visanova / visaforge.click and visalinker.biz (2026-07-20) = look-alike fleet,
+  onevisa.click used for mailboxes; zw-today.com, zim-daily.com, afri-beat.com = fabricated news
+  outlets; singularity.su and personaindex.ru = other sites on or run from the operation's server.
+  URLs crmocv.ru/downloads/*.apk and relocare.app/downloads/*.apk [OpenAI] = app delivery;
+  crmocv.ru/api/functions/device-* [OpenAI] = command polling and exfiltration endpoints.
+  HUNT-ONLY INDICATORS, NOT IN THE LISTS BELOW (source handling "hunt", not "detect-or-block"; kept
+  here for retrospective hunting and correlation, deliberately left out of the blocking lists):
+  202.50.55.21 (web server, last seen 2026-11), 202.50.55.218 (earlier web server, last seen 2026-09),
+  89.169.226.224 (earlier server, last seen 2026-10), 93.191.59.86 (linked address, last seen 2026-10),
+  skala-foundation.com (use not established, last seen 2026-10).
+  SOURCING NOTE: db.crmocv.ru and its two URLs are in neither the 2026-12-18 package nor the OpenAI
+  report; they rest on the Shodan hostname seen on 158.255.3.189 (2026-12-16) and on the original
+  package. skala.chat, the four APK URLs and the five device-* URLs come from the OpenAI report only.
+  EMAILS: the list holds the 5 mailboxes on actor-registered domains that the 2026-12-18 package keeps
+  (handling detect-or-block).
+  PLATFORM-REVIEW INDICATORS WITHOUT A SCHEMA FIELD, recorded here for the curator (not blockable
+  network IOCs; intended for platform trust-and-safety teams and correlation).
+  Phone / WhatsApp: +447520685944 (UK WhatsApp number used by the operation), +4917615487203 (German
+  WhatsApp number used by the operation), +447735388198 (WhatsApp number of a recruiter identity);
+  linked numbers, holder and use not established: +79178727450, +79219980288, +79251601498,
+  +79265485188, +79274365666.
+  WhatsApp Business: account ids 1068703408828784, 1659532735152212; account names oneclickvisa107,
+  oneclickvisa_106.
+  Meta / Facebook: app ids 971639442338454, 1590731299236039, 106906175264615, 1676135050125831,
+  1823601798669043; ReloCare page id 61580664917508
+  (facebook.com/people/ReloCare-Agency/61580664917508/); OneClickVisa brand page
+  facebook.com/oneclickvisa1 ("OneClick Visas"); page ids used by the operation 1176031508935518,
+  1370049452847419; page ids, use not established 776017388933430, 768241546372519; Business Manager
+  ids 1034264608985227, 968518135701683, 1696128554743142, 966515459777823, 1048669147606251.
+  Telegram: t.me/oneclickvisa (brand channel), t.me/skala_tech (handle matching the Skala brand, use
+  not established), bots t.me/vestnik777_bot, t.me/oko23132_bot, t.me/mark_assistn_bot,
+  t.me/cmd2026_bot, handle t.me/maxproxladno (linked).
+  GitHub: organization github.com/alanturing-ai, repositories crm_oneclickvisa, oneclickvisa_app,
+  skala-os, negrotopia.
+  Cloud / SaaS: Supabase projects sreudqmurmnwyrgezkie (used), lqbwjjrcpzemycmuzlbo and
+  baomfmlrmnpgkvzhsppm (use not established); Google Cloud project first-4dfe9 (use not established);
+  Firebase project ocv-app-3c5d3, sender id 841500716328; Twilio account SID
+  AC708c...9f54 (truncated here: the full value trips GitHub push protection; it is in the
+  publisher's package, type account_id, platform twilio; use not established).
+  Wallets: TRON TCjRVBSmn9e4mXan2qZwVQoirck9kWFS1z (USDT TRC-20, used in the operation's payments),
+  TMwo2zJVtuGWRoexsK3ScxzmGU9A5D2Cgd (linked), TQ4zUm6R49HR6sCJd3cpb8Qey3RFVfodL6 and
+  TPZFs7UmpE4evuxoPGjt4gsoyTBsonaFBM (role not established); 0x76Aa3F4e588413445fEe767c5Eff38d2E5757a27
+  (chain unknown, role not established).
+  Web build file names: index-D8WNvjTX.js (one of the operation's web apps),
+  ManagerAnalytics-Dr8ei9ca.js (CRM).
+  SHA-256 file indicators published by Anthropic and OpenAI, no hash field in this schema, recorded
+  here for the curator: de80cffeae596735ed660efd813965d4c0e3eab4cbdb8fe6ff5a02b7687e3bf7 (OneClickVisa
+  Android app, oneclickvisa-managed-client-v25.apk);
+  35309ba0549ff33b6aca68735458ee4c72218f01dbdfdfd158e5dd19d2fd915d (OneClickVisa Android app,
+  oneclickvisa-managed-client-v26.apk); 3b356bdebbd2fa8a8a1045819c30197db1fa91e13486d6ecd3ee05b472dba42f
+  (ReloCare Android app); 99f4f5a19efa25b9891642dd8ba6316b8266b6358ec1bac3a5e061e0d87c980b (classes.dex
+  of the ReloCare app, from the YARA rule metadata);
+  e1393af082ef81044285214c34dd7cad5dcc2871cd55c9923769443241706f0c [OpenAI] (APK, package
+  ru.oneclickvisa.app, release 1.2.98, version code 80); signer certificate SHA-256
+  0b179395014fa4f29efa0bba76be8d5dd3fac9ede268b0ddec735005c1072951 (both reports); MD5
+  16c08ce6b6cade064eefeb23b88e41c6 (test build). Android packages ru.oneclickvisa.app and
+  ru.oneclickvisa.app.client. Flag hashes, signer certificate and package names for EDR / MDM
+  custom-indicator blocking. Vendor YARA rule Anthropic_GTG23003_Deceptive_Recruitment_Android_App:
+  https://assets.claude.com/a7e20869b15c9d21dbed8dc5ab20224257df0d39.zip
+  NOT INCLUDED: trouvez20.com, oplev20.com, newrunnerreal.com, newshoesreal.com appear in OTX passive
+  DNS for 158.255.3.189 but in neither report; probably earlier, unrelated tenants of the address.
+  APT Watch batch lookup query_id qry_01M9ZHY63YNBKBFMPMAXEJ3QK7 (2026-12-16, 24 IOCs, min_confidence
+  low): 0 matches, all IOCs new to the database; re-checked 2026-12-29 (qry_01MB2G1DV3MTXF7Z82SDA7EYKY,
+  20 IOCs): still 0 matches. Enrichment 2026-12-16: Shodan hostnames on
+  158.255.3.189 = crmocv.ru, db.crmocv.ru, mail.crmocv.ru, oneclickvisa.pro; on 82.23.138.160 =
+  console.skalafoundation.com, realtime.crmocv.ru; VirusTotal 0/92 on both IPs.
+  Flag originated from a manual curator request of 2026-12-16 (no watchlist match, category
+  recruitment / influence infrastructure).
+
+ipv4:
+  - 158.255.3.189
+  - 82.23.138.160
+
+domains:
+  - oneclickvisa.pro
+  - mail.oneclickvisa.pro
+  - oneclickvisa-app.pro
+  - oneclickvisa.net
+  - relocare.app
+  - ocv-travel.ru
+  - crmocv.ru
+  - db.crmocv.ru
+  - mail.crmocv.ru
+  - realtime.crmocv.ru
+  - chat.crmocv.ru
+  - guestage.crmocv.ru
+  - livekit.crmocv.ru
+  - turn.livekit.crmocv.ru
+  - n7x4.crmocv.ru
+  - rt.crmocv.ru
+  - signer.crmocv.ru
+  - skala-tech.crmocv.ru
+  - updates.crmocv.ru
+  - skala-tech.com
+  - telemetry.skala-tech.com
+  - skalafoundation.com
+  - skalafoundation.ru
+  - skaltech.skalafoundation.com
+  - console.skalafoundation.com
+  - ingress-check.skalafoundation.com
+  - listeners-skala.skalafoundation.com
+  - skala.chat
+  - onevisa.click
+  - allvisa.click
+  - moveflow.click
+  - primevisa.click
+  - visapath.click
+  - visanova.click
+  - visaforge.click
+  - visalinker.biz
+  - visiox.club
+  - zw-today.com
+  - zim-daily.com
+  - afri-beat.com
+  - singularity.su
+  - personaindex.ru
+
+urls:
+  - https://db.crmocv.ru/auth/v1/
+  - https://db.crmocv.ru/pti-rc13-generator
+  - https://crmocv.ru/mail
+  - https://crmocv.ru/downloads
+  - https://crmocv.ru/skala-os
+  - https://crmocv.ru/downloads/oneclickvisa-app-latest.apk
+  - https://crmocv.ru/downloads/oneclickvisa-app-legacy-latest.apk
+  - https://relocare.app/downloads/relocare-app-latest.apk
+  - https://relocare.app/downloads/relocare-app-legacy-latest.apk
+  - https://crmocv.ru/api/functions/device-commands-wait?timeout=55
+  - https://crmocv.ru/api/functions/device-tracking-report
+  - https://crmocv.ru/api/functions/device-data-report
+  - https://crmocv.ru/api/functions/device-capture-complete
+  - https://crmocv.ru/api/functions/device-recording-complete
+  - https://oneclickvisa-app.pro/policy
+  - https://oneclickvisa-app.pro/reviews
+  - https://skala-tech.com/investors
+  - https://zw-today.com/#/article/oneclickvisa-quietly-built-a-one-stop-pipeline-from-afr-00f6aa
+  - https://zim-daily.com/#/article/oneclickvisa-launches-mobile-app-cuts-visa-wait-times-f-313b6e
+  - https://afri-beat.com/#/article/oneclickvisa-opens-lagos-office-brings-visa-services-to-d93b93
+
+emails:
+  - info@oneclickvisa.pro
+  - privacy@oneclickvisa.pro
+  - info@skala-tech.com
+  - sales@skala-tech.com
+  - support@skala-tech.com
