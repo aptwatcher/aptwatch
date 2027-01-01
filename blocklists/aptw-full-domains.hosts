@@ -1,7 +1,7 @@
 # Title: APT Watch — Full Domain Blocklist
 # Description: All threat domains — merged internal + external feeds
-# Generated: 2027-01-01 06:34:30
-# Entries: 532753
+# Generated: 2027-01-01 12:34:34
+# Entries: 532750
 # Homepage: https://aptwatch.org
 # Sources: APT Watch + StevenBlack (base) + URLhaus + Phishing.Database + CoinBlockerLists
 #
@@ -97229,7 +97229,6 @@
 0.0.0.0 aquatic-towering-havarti.glitch.me
 0.0.0.0 aquaticowl.com
 0.0.0.0 aquatictestinglabs.com
-0.0.0.0 aquatitewaterproofing.com
 0.0.0.0 aquawaterpurifiers.com
 0.0.0.0 aquazoneamqui.com
 0.0.0.0 aquecedoreskbs.com.br
@@ -115158,7 +115157,6 @@
 0.0.0.0 audiblesobs.com
 0.0.0.0 audicat.net
 0.0.0.0 audicomsrl.com
-0.0.0.0 audicontadores.com
 0.0.0.0 audid-api.taobao.com
 0.0.0.0 audience-crouch.dvrlists.com
 0.0.0.0 audience-local-ads-main-418507293.vercel.app
@@ -119578,7 +119576,6 @@
 0.0.0.0 autochthonous-tapes.000webhostapp.com
 0.0.0.0 autocitycuracao.com
 0.0.0.0 autoclaiming.pages.dev
-0.0.0.0 autoclinic.autos
 0.0.0.0 autocmb.ro
 0.0.0.0 autocoatingking.com
 0.0.0.0 autocomp.net
@@ -148060,7 +148057,6 @@
 0.0.0.0 blfifjolsnkxspjw-dot-millinium.ey.r.appspot.com
 0.0.0.0 blfjhrxcawirhaxz-dot-millinium.ey.r.appspot.com
 0.0.0.0 blftjvkrmcjniepz-dot-millinium.ey.r.appspot.com
-0.0.0.0 blg.com.mx
 0.0.0.0 blg0nd-e11-rr1.square.site
 0.0.0.0 blgigzwzxelaszdr-dot-millinium.ey.r.appspot.com
 0.0.0.0 blginter1.wixsite.com
@@ -176792,7 +176788,6 @@
 0.0.0.0 cl.s10.exct.net
 0.0.0.0 cl.selfhost.co.in
 0.0.0.0 cl.serveirc.com
-0.0.0.0 cl.ssouy.com
 0.0.0.0 cl.turkishairlines.com
 0.0.0.0 cl.ws000nsxc.cloudns.asia
 0.0.0.0 cl05460.tmweb.ru
@@ -213710,6 +213705,7 @@
 0.0.0.0 dontworry52.000webhostapp.com
 0.0.0.0 donum.ulitron.ru
 0.0.0.0 donut.dedspac.ru
+0.0.0.0 donutbasefinder.com
 0.0.0.0 donutclient.top
 0.0.0.0 donutclients.lol
 0.0.0.0 donutclients.st
@@ -220421,7 +220417,6 @@
 0.0.0.0 ebubxsbsqh.duckdns.org
 0.0.0.0 ebuddynews.com
 0.0.0.0 ebullienceinabundance.com
-0.0.0.0 ebullientlife.in
 0.0.0.0 eburdwanmuktodhara.org.in
 0.0.0.0 eburkhardt.techvalleyabbottabad.pk
 0.0.0.0 eburnean-clogoon.shop
@@ -221396,7 +221391,6 @@
 0.0.0.0 educ.rec.br
 0.0.0.0 educacao.barretos.sp.gov.br
 0.0.0.0 educacioncolaborativa.cl
-0.0.0.0 educacom.com.br
 0.0.0.0 educafacso.facso.cl
 0.0.0.0 educalera.com
 0.0.0.0 educareweb.com.br
@@ -225379,6 +225373,7 @@
 0.0.0.0 en.service-paypal.net
 0.0.0.0 en.smartappweb.org
 0.0.0.0 en.super-cleaning.be
+0.0.0.0 en.taichuan.com
 0.0.0.0 en.talunonexus.shop
 0.0.0.0 en.tanurinexus.shop
 0.0.0.0 en.timerto.ru
@@ -227086,6 +227081,7 @@
 0.0.0.0 epic-wescoff-ced422.netlify.app
 0.0.0.0 epic-williams-ce412e.netlify.app
 0.0.0.0 epic.bortogat.ru
+0.0.0.0 epic.edu.gt
 0.0.0.0 epic.ulitron.ru
 0.0.0.0 epically.sikolar.ru
 0.0.0.0 epicardmatericdc.com
@@ -234847,7 +234843,6 @@
 0.0.0.0 fabricofurnitures.com
 0.0.0.0 fabricpaintings.com
 0.0.0.0 fabrics.chiripalgroup.com
-0.0.0.0 fabrics.lahoreshoes.com
 0.0.0.0 fabrikaistanbul.com
 0.0.0.0 fabrikala.com
 0.0.0.0 fabrisubsea.co.uk
@@ -251254,7 +251249,6 @@
 0.0.0.0 foundation.con-wallet.network
 0.0.0.0 foundational-rating.000webhostapp.com
 0.0.0.0 foundationally.timanar.ru
-0.0.0.0 foundationforwomenshealth.com
 0.0.0.0 foundations-admin-10000005546884950.ml
 0.0.0.0 foundations-admin-10000005546884951.ml
 0.0.0.0 foundations-admin-10000005546884952.ml
@@ -260762,6 +260756,7 @@
 0.0.0.0 gestordepartes.com
 0.0.0.0 gestoriacampalans.com
 0.0.0.0 gestoriaenparaguay.com.py
+0.0.0.0 gestroom.it
 0.0.0.0 gests.virosat.ru
 0.0.0.0 gesundheit-zu-hause.com
 0.0.0.0 gesx.top
@@ -337178,7 +337173,6 @@
 0.0.0.0 livingemeraldjayne.com
 0.0.0.0 livingfreeintl.com
 0.0.0.0 livinginjupfl.com
-0.0.0.0 livinginpurpose.co.za
 0.0.0.0 livinglawsociety.org
 0.0.0.0 livinglocal.homes
 0.0.0.0 livingmybosslifeacademy.com
@@ -338767,6 +338761,7 @@
 0.0.0.0 loanemicalculators.com
 0.0.0.0 loanme.pl
 0.0.0.0 loanmone23.com
+0.0.0.0 loanoffer.co.in
 0.0.0.0 loanserver.mayocoo.com
 0.0.0.0 loanservice.vip
 0.0.0.0 loanthali.com
@@ -342006,6 +342001,7 @@
 0.0.0.0 londamiachels.tk
 0.0.0.0 london-delight.ga
 0.0.0.0 london-healthcare.com
+0.0.0.0 londonairportstransfer.co.uk
 0.0.0.0 londoncamerahireservices.co.uk
 0.0.0.0 londondanceschool.com
 0.0.0.0 londonfreweb.website.cv
@@ -353575,6 +353571,7 @@
 0.0.0.0 main.exoclick.com
 0.0.0.0 main.exosrv.com
 0.0.0.0 main.fbmmnsnnsm-6061949153.1oxjkps3ah-yjr3oxzrm31m.p.runcloud.link
+0.0.0.0 main.lahoreshoes.com
 0.0.0.0 main.lancefiber.net
 0.0.0.0 main.museumofwesternco.live
 0.0.0.0 main.paylessautoz.de
@@ -359323,6 +359320,7 @@
 0.0.0.0 medibaad.com
 0.0.0.0 medic.ulitron.ru
 0.0.0.0 medica-lab.com
+0.0.0.0 medica-me.com
 0.0.0.0 medical-devices-purchase-quotation.vercel.app
 0.0.0.0 medical-equipments.vercel.app
 0.0.0.0 medical-jets.com
@@ -359424,6 +359422,7 @@
 0.0.0.0 medli090.000webhostapp.com
 0.0.0.0 medlight.shop
 0.0.0.0 medline-shape-pts-inspector.trycloudflare.com
+0.0.0.0 medlinelab.com
 0.0.0.0 medlinks.ca
 0.0.0.0 medmaskaxtensaion.webflow.io
 0.0.0.0 medmopharma.com
@@ -371381,6 +371380,7 @@
 0.0.0.0 misaky.ae
 0.0.0.0 misally.bortogat.ru
 0.0.0.0 misanancho.casa
+0.0.0.0 misano.gestroom.it
 0.0.0.0 misanoassicurazioni.it
 0.0.0.0 misanthology.com
 0.0.0.0 misanthropically.bortogat.ru
@@ -376917,6 +376917,7 @@
 0.0.0.0 mrstuzzichini.com.au
 0.0.0.0 mrstzfk.bond
 0.0.0.0 mrsumii.github.io
+0.0.0.0 mrsweaterltd.com
 0.0.0.0 mrt-dvstpp.twswst.top
 0.0.0.0 mrt-soft.net
 0.0.0.0 mrt.org
@@ -377432,6 +377433,7 @@
 0.0.0.0 mssolutions.ge
 0.0.0.0 mssql1.heato.ru
 0.0.0.0 mssql2.bibliota.ru
+0.0.0.0 mssqlok.load230713.ru
 0.0.0.0 mssqyjkdewvbyxsttnakuukflvxpmcfvrunf-dot-cryptic-now-290917.ey.r.appspot.com
 0.0.0.0 msss-app-4xj5d.ondigitalocean.app
 0.0.0.0 msss.com.my
@@ -384257,7 +384259,6 @@
 0.0.0.0 nagiefoteczki.cleverapps.io
 0.0.0.0 nagite.ml
 0.0.0.0 nagivfcoixdxdaavyonvxpcfuh-dot-gleowayel400503.uc.r.appspot.com
-0.0.0.0 nagl.com.pg
 0.0.0.0 nagndikbexzrjior-dot-millinium.ey.r.appspot.com
 0.0.0.0 nagore.me
 0.0.0.0 nagoya-central.com
@@ -407275,7 +407276,6 @@
 0.0.0.0 ossified-curse-existence.glitch.me
 0.0.0.0 ossifiedgaited.com
 0.0.0.0 ossifiedongoing.org
-0.0.0.0 osskksuxcb.com
 0.0.0.0 ossnappadev.com
 0.0.0.0 ossosmisservicicerm.web.za
 0.0.0.0 ostacextra.casa
@@ -419493,7 +419493,6 @@
 0.0.0.0 physics.uctm.edu
 0.0.0.0 physicsashok.com
 0.0.0.0 physicsbeckons.com
-0.0.0.0 physicsbyfiziks.org
 0.0.0.0 physimath.com
 0.0.0.0 physio-roesch.de
 0.0.0.0 physiology-anatomy.seo-florida.com
@@ -425109,6 +425108,7 @@
 0.0.0.0 pos.drivrr.com
 0.0.0.0 pos.healthrxbd.com
 0.0.0.0 pos.miebp.com
+0.0.0.0 pos.nittosupport.ca
 0.0.0.0 pos.vfixit.com.au
 0.0.0.0 pos2.usahawan.cc
 0.0.0.0 posadalalucia.com.ar
@@ -431800,7 +431800,6 @@
 0.0.0.0 protexiagpt-digital.pages.dev
 0.0.0.0 protezionecivile.comune.cassola.vi.it
 0.0.0.0 protezioneprofilo.com
-0.0.0.0 protherapycenter.com
 0.0.0.0 protibimbo.org
 0.0.0.0 protikgroup.com
 0.0.0.0 protimas.ru
@@ -469160,7 +469159,6 @@
 0.0.0.0 september.cityads.com
 0.0.0.0 septicidally.timanar.ru
 0.0.0.0 sepume-xokaxu.com
-0.0.0.0 seputartuban.com
 0.0.0.0 seq.ulitron.ru
 0.0.0.0 ser-tribune-require-bodies.trycloudflare.com
 0.0.0.0 ser.adledge.com
@@ -469992,7 +469990,6 @@
 0.0.0.0 sgroup.nhsaportal.com
 0.0.0.0 sgs001.adtech.fr
 0.0.0.0 sgs001.adtech.us
-0.0.0.0 sgskolkata.com
 0.0.0.0 sgsnssdk.com.edgekey.net
 0.0.0.0 sguardo-rendione.org
 0.0.0.0 sguardorendione.digital
@@ -470499,7 +470496,6 @@
 0.0.0.0 shiviislive.github.io
 0.0.0.0 shivmundhe7.github.io
 0.0.0.0 shivshreetravelworld.com
-0.0.0.0 shivsoftwaresolutions.com
 0.0.0.0 shivuu2803.github.io
 0.0.0.0 shizhong.pilot45.com
 0.0.0.0 shjyzxzx.com
@@ -476939,6 +476935,7 @@
 0.0.0.0 static.ifa.empflixlive.com
 0.0.0.0 static.ifa.slutloadlive.com
 0.0.0.0 static.ifa.yobtcams.com
+0.0.0.0 static.ilclock.com
 0.0.0.0 static.innovid.com
 0.0.0.0 static.intentarget.com
 0.0.0.0 static.inviziads.com
@@ -485539,6 +485536,7 @@
 0.0.0.0 tpg-wswhatsapp.cc
 0.0.0.0 tpmedia.online
 0.0.0.0 tpo-yu.xyz
+0.0.0.0 tpp.om-stock.com
 0.0.0.0 tpr.moolin.ru
 0.0.0.0 tps-wlb-uswest.dvgtm.akadns.net
 0.0.0.0 tps.doubleverify.com
@@ -504016,6 +504014,7 @@
 0.0.0.0 www.assxwesno.top
 0.0.0.0 www.astalavista.us
 0.0.0.0 www.astasdhere.shop
+0.0.0.0 www.astenterprises.com.pk
 0.0.0.0 www.aster-capitex.org
 0.0.0.0 www.astercapitex.org
 0.0.0.0 www.asterophic.casa
@@ -504327,7 +504326,6 @@
 0.0.0.0 www.automindgr-pro.pages.dev
 0.0.0.0 www.automindgr.shop
 0.0.0.0 www.automindpy-digital.pages.dev
-0.0.0.0 www.automobile-bk.de
 0.0.0.0 www.automoneygenerator.com
 0.0.0.0 www.automotive-offer.com
 0.0.0.0 www.autonations.com
@@ -511368,6 +511366,7 @@
 0.0.0.0 www.gestion-colocanza.shop
 0.0.0.0 www.gestionale.musikfactory.it
 0.0.0.0 www.gestioncolocanza.click
+0.0.0.0 www.gestroom.it
 0.0.0.0 www.get-avast.com
 0.0.0.0 www.get-derila.com
 0.0.0.0 www.get-express-vpn.com
@@ -522628,6 +522627,7 @@
 0.0.0.0 www.sitononraggiungibile.it
 0.0.0.0 www.sivaroseyonomir.com
 0.0.0.0 www.sivdorgalren.net
+0.0.0.0 www.sivritepeinsaat.com
 0.0.0.0 www.sixekzord-ai.net
 0.0.0.0 www.sixsigmatraffic.com
 0.0.0.0 www.sizecart.com
@@ -528407,7 +528407,6 @@
 0.0.0.0 www.xcmmaazxff.eu.cc
 0.0.0.0 www.xdesimbi.com
 0.0.0.0 www.xdrers.lat
-0.0.0.0 www.xdyx.eu.cc
 0.0.0.0 www.xed.pl
 0.0.0.0 www.xelmuro.com
 0.0.0.0 www.xelumi.shop
@@ -528715,7 +528714,6 @@
 0.0.0.0 www.zaluknij.pl
 0.0.0.0 www.zalzorrizmer.net
 0.0.0.0 www.zamenaro.digital
-0.0.0.0 www.zamilgroups.com
 0.0.0.0 www.zamora.axiatraders.com
 0.0.0.0 www.zamow-id985234.cfd
 0.0.0.0 www.zamowienie-id09421452.cfd
@@ -530743,6 +530741,7 @@
 0.0.0.0 yeicotjj.github.io
 0.0.0.0 yejur.e3wr4s.pics
 0.0.0.0 yekhazdcxk.duckdns.org
+0.0.0.0 yektamehr.com
 0.0.0.0 yelahaye.surf
 0.0.0.0 yeld.ulitron.ru
 0.0.0.0 yell.ulitron.ru
@@ -531657,12 +531656,10 @@
 0.0.0.0 zamaniwa.ru
 0.0.0.0 zamaniwa.zanulor.ru
 0.0.0.0 zamanto.ru
-0.0.0.0 zamatours.net
 0.0.0.0 zamekpotstejn.cz
 0.0.0.0 zamenaro.digital
 0.0.0.0 zamia.dedspac.ru
 0.0.0.0 zamia.virosat.ru
-0.0.0.0 zamilgroups.com
 0.0.0.0 zamithcoffee.pt
 0.0.0.0 zamora.axiatraders.com
 0.0.0.0 zamow-id985234.cfd
