@@ -1,0 +1,125 @@
+# Curator submission - LostTrust (MetaEncryptor) / Eclipse-linked crew, SOCRadar 2026-11-26
+# NEW CAMPAIGN: no `LostTrust` row exists on the mirror of 2027-01-01; the loader creates it.
+# Scope: adjacent ransomware crew, curator decision of 2027-01-01.
+# Normalizations and deliberate choices:
+#   - `Eclipse` is NOT listed in apt_groups: SOCRadar does not say the two brands are one group,
+#     and every apt_groups[1:] entry becomes an alias (contract rule 6).
+#   - customerlop.top is the registrable apex of the reported host www.customerlop.top
+#     (context anchor; WHOIS created 2026-05-22).
+#   - sunnygardendz.com, mimarjewellery.com and lojo2.com are aged domains (2021, 2017, 2014):
+#     ownership not established, filed under compromised_domains (kept out of blocklists).
+#   - Left out: 95.179.140.183 (suspected only), 185.42.61.67 (egress address of the test lab),
+#     two .onion leak-site addresses (project policy), 13 SHA-256 (no hash field).
+author: APTWatch Curator
+source: https://socradar.io/blog/losttrust-revival-eclipse-ransomware-targets-us/
+source_name: SOCRadar Research - LostTrust Revival Tied to Eclipse Ransomware Targets US
+
+apt_groups:
+  - LostTrust
+  - MetaEncryptor
+
+description: >
+  NEW CAMPAIGN PROPOSED: LostTrust, the extortion platform also known as
+  MetaEncryptor (SOCRadar writes "MetaEncryptor/LostTrust"; the live leak site
+  titles itself "Metaencrypter"). Brought into the adjacent-crew scope by
+  curator decision of 2027-01-01. Discovery vector: The Hacker News ThreatsDay
+  bulletin of 2027-01-01. Source: SOCRadar Research, published 2026-11-26,
+  updated 2026-12-03, an analysis of material from the operators' own
+  infrastructure (three servers, about 35 binaries). ORIGIN: the operators
+  are Russian-speaking (AI prompts, working notes, a certificate field and an
+  AI session title are in Russian); SOCRadar states that its analysis "makes
+  no assessment of where the operators are located", while its actor profiles
+  list Russia as the origin of LostTrust and Eclipse. Suggested
+  origin_country: unknown, threat_actor_type: ecrime (ransomware / extortion
+  platform with affiliates, Russian-speaking). Do not record a Russian origin
+  without a second source. LINK TO ECLIPSE: the build server that holds the
+  implant builds also carries the MetaEncryptor/LostTrust deployment scripts,
+  and five artefacts (developer handle malcolmbetruger, the Rust implant
+  framework "Streamer", the control plane nodejs-hypersocks3-v3, masquerading
+  as a security vendor, a macOS ARM build host) match a server that the Atos
+  Threat Research Center attributed to Eclipse ransomware in October 2026.
+  SOCRadar links the developer and toolkit to Eclipse with high confidence
+  but does not know whether Eclipse and LostTrust are one group or two
+  operations supplied by the same developer; Eclipse is therefore NOT an
+  alias here. SOCRadar advises treating these indicators as relevant to both
+  brands. The Atos report was not read (not found); a supplement may be
+  needed. VICTIMS: 17 organizations named in the operators' material, 14 in
+  the United States (a federal agency, three energy cooperatives, a
+  healthcare provider); none is listed here. INFRASTRUCTURE ROLES per
+  SOCRadar: 146.70.101.162 C2, build and storage server; 151.236.22.111
+  operations host; 104.238.140.55 staging server; 149.28.253.84 C2 callback
+  for clubown.com; 151.236.19.63 C2 callback for sunnygardendz.com;
+  23.106.39.48 operator test host, source address of test implants.
+  clubown.com (registered 2026-05-30, NameSilo), bssrzwkhugoi.net (WHOIS
+  created 2026-08-25, Njalla name servers) and mimarjewellery.com are C2
+  callbacks embedded in Streamer builds; lojo2.com is the HTSOCKS tunnel C2
+  from the decrypted configuration; www.customerlop.top is the Linux agent
+  C2 on port 443 (customerlop.top WHOIS created 2026-05-22, Gname);
+  rasedy.com is a ScreenConnect relay on port 8041 (registered 2026-05-02,
+  Namecheap) that changed hosting in mid-November 2026. OWNERSHIP TRIAGE:
+  sunnygardendz.com (created 2021-03-10), mimarjewellery.com (created
+  2017-07-06) and lojo2.com (created 2014-04-14) predate the operation by
+  years. SOCRadar lists them as C2 without saying whether they were bought
+  or hijacked, so they are filed as compromised_domains. All three use the
+  Namecheap shared-hosting name servers although registered at three
+  different registrars: a lead for common control, not proof. DELIBERATELY
+  EXCLUDED: 95.179.140.183 ("suspected C2 front end", seen only in a lab
+  firewall allow-list); 185.42.61.67 (external address of the operators'
+  test lab, possibly a shared egress); the two .onion leak-site addresses
+  (project policy); public tools (Chisel, ScreenConnect, Inveigh, WinPEAS).
+  Infrastructure status reflects mid to late November 2026; SOCRadar says
+  "validate before enforcing". CVEs are those SOCRadar lists as used by the
+  operators: ZeroLogon, Drupal core RCE, SAP SAPControl RCE (SOCRadar writes
+  "CVE-2022-22536 or CVE-2020-6287", both listed), ProxyLogon, ProxyShell
+  and an IDURAR path traversal. TTPs: exploitation of public-facing
+  applications (T1190), web shell (T1505.003), DLL side-loading through
+  signed Microsoft binaries such as MpCmdRun.exe (T1574.001), masquerading
+  (T1036.005), own malware development tested in the operators' Microsoft
+  Defender for Endpoint lab (T1587.001), OneDrive / Microsoft Graph C2, AI
+  agent driving 57 C2 tools under human direction. Not representable in this
+  schema: 13 SHA-256 (Streamer implant
+  020db89d41e277f9e3825d71fe61dda6473d62eca1bc8b019c2cfe5c49412fc3, HTSOCKS
+  library 422893c72755d769b499f4e677221cfbe4209edc8768526a6bba8c118c0151f8,
+  Linux agent
+  a04a732678f95f80a6361ef95312b995b0336898cb66d9ffce63b9ed7803d096), the
+  code-signing certificate CN=HTSOCKS Build Signing (serial
+  1dfdb8c353d0dba64f5f837cb7ebb868) and the SSH key fingerprint
+  SHA256:MwicNxZp8tYhrsB4bX+aIuHVOEacXQ6EHgqAk32c5QU (comment tunnel3-node).
+  APT Watch batch lookups qry_01MB8JPQZSYJV7BGXVW5351RNB and
+  qry_01MBA95ATW0Z3MPMJQYFD891SV (2027-01-01, min_confidence low): 0 matches
+  for every address and domain. Four CVEs are already in the database from
+  other reports (CVE-2020-1472, CVE-2021-26855, CVE-2021-27065,
+  CVE-2021-34473) and are kept because this report adds their use by this
+  crew.
+
+ipv4:
+  - 146.70.101.162
+  - 151.236.22.111
+  - 104.238.140.55
+  - 149.28.253.84
+  - 151.236.19.63
+  - 23.106.39.48
+
+domains:
+  - clubown.com
+  - bssrzwkhugoi.net
+  - www.customerlop.top
+  - customerlop.top
+  - rasedy.com
+
+compromised_domains:
+  - sunnygardendz.com
+  - mimarjewellery.com
+  - lojo2.com
+
+cves:
+  - CVE-2020-1472
+  - CVE-2019-6340
+  - CVE-2022-22536
+  - CVE-2020-6287
+  - CVE-2021-26855
+  - CVE-2021-27065
+  - CVE-2021-34473
+  - CVE-2021-34523
+  - CVE-2021-31207
+  - CVE-2024-47769

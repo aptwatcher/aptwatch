@@ -262,6 +262,11 @@ IN_SCOPE_ACTORS = [
     #     operation for Russia's war in Ukraine (Anthropic / OpenAI / Meta, 2026-12-15), filed
     #     as a recruitment operation. Bare "skala" is deliberately absent (common word).
     "gtg-23003", "oneclickvisa", "relocare", "skala technologies",
+    # --- 2027-01-01 scope addition (curator decision): LostTrust / MetaEncryptor extortion
+    #     platform and the Eclipse-linked crew behind the Rust "Streamer" implant (SOCRadar,
+    #     2026-11-26). THN's ThreatsDay of 01-01 carried it without a matching title. Bare
+    #     "eclipse" and "streamer" are deliberately absent (common words).
+    "losttrust", "metaencryptor", "eclipse ransomware",
 ]
 
 # Keywords that flag likely Russian-linked / relevant ops even without a named
