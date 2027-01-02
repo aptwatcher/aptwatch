@@ -1,7 +1,7 @@
 # Title: APT Watch — Full Domain Blocklist
 # Description: All threat domains — merged internal + external feeds
-# Generated: 2027-01-02 00:34:34
-# Entries: 532727
+# Generated: 2027-01-02 06:05:43
+# Entries: 532724
 # Homepage: https://aptwatch.org
 # Sources: APT Watch + StevenBlack (base) + URLhaus + Phishing.Database + CoinBlockerLists
 #
@@ -89112,7 +89112,6 @@
 0.0.0.0 apk-trust.org
 0.0.0.0 apk.adflex.vn
 0.0.0.0 apk.amanatgold.work
-0.0.0.0 apk.ayodati.app
 0.0.0.0 apk.worldsmentors.org
 0.0.0.0 apk02.telegramzh-cn.org
 0.0.0.0 apk04.cn-telegrame.org
@@ -150313,13 +150312,11 @@
 0.0.0.0 bnehomeimprovement.com
 0.0.0.0 bnert-106161.weeblysite.com
 0.0.0.0 bnes-andyanes.firebaseapp.com
-0.0.0.0 bnet-api.playm8ru.win
 0.0.0.0 bnet.aaplumb.org
 0.0.0.0 bnet.becomingmyownboss.biz
 0.0.0.0 bnet.dinevenice.com
 0.0.0.0 bnet.donnaleejones.com
 0.0.0.0 bnet.growitgirlfriendsociety.com
-0.0.0.0 bnet.playm8ru.win
 0.0.0.0 bnet.sellstatemillenniumrealty.com
 0.0.0.0 bnet.unveilinghealth.me
 0.0.0.0 bneviugerl.wixsite.com
@@ -157731,6 +157728,7 @@
 0.0.0.0 bssc.se
 0.0.0.0 bssegq6ka7w0.qwo231sdx.club
 0.0.0.0 bsspbd.com
+0.0.0.0 bssrzwkhugoi.net
 0.0.0.0 bssskqwkjctplluk-dot-millinium.ey.r.appspot.com
 0.0.0.0 bsswapp.com
 0.0.0.0 bstar.gencrm.com
@@ -169808,6 +169806,7 @@
 0.0.0.0 cdn.exelator.com
 0.0.0.0 cdn.ezca.asia
 0.0.0.0 cdn.fastclick.net
+0.0.0.0 cdn.file6.goodid.com
 0.0.0.0 cdn.firstimpression.io
 0.0.0.0 cdn.firstlook.com
 0.0.0.0 cdn.fivecdm.com
@@ -176786,6 +176785,7 @@
 0.0.0.0 cl.s10.exct.net
 0.0.0.0 cl.selfhost.co.in
 0.0.0.0 cl.serveirc.com
+0.0.0.0 cl.ssouy.com
 0.0.0.0 cl.turkishairlines.com
 0.0.0.0 cl.ws000nsxc.cloudns.asia
 0.0.0.0 cl05460.tmweb.ru
@@ -180035,6 +180035,7 @@
 0.0.0.0 clubmom.122.2o7.net
 0.0.0.0 clubmutili.casa
 0.0.0.0 cluborlov.blogspot.ca
+0.0.0.0 clubown.com
 0.0.0.0 clubprincess.click
 0.0.0.0 clubrenaultsport.com
 0.0.0.0 clubs.hilotras.ru
@@ -195001,6 +195002,7 @@
 0.0.0.0 customerevents.netflix.com
 0.0.0.0 customerinfo-paypal.com
 0.0.0.0 customerinfo.ddns.net
+0.0.0.0 customerlop.top
 0.0.0.0 customermailfile.000webhostapp.com
 0.0.0.0 customernsonline.serveuser.com
 0.0.0.0 customeronline.hopto.org
@@ -210978,6 +210980,7 @@
 0.0.0.0 dl-islamic-concentration-thu.trycloudflare.com
 0.0.0.0 dl-tornj.ir
 0.0.0.0 dl-trustwallet.com
+0.0.0.0 dl.1003b.56a.com
 0.0.0.0 dl.310939468.workers.dev
 0.0.0.0 dl.4ooi.net
 0.0.0.0 dl.apppash.com
@@ -214188,6 +214191,7 @@
 0.0.0.0 down.irntoken-zf.biz
 0.0.0.0 down.metamask-us.cc
 0.0.0.0 down.pcclear.com
+0.0.0.0 down.qqfarmer.com.cn
 0.0.0.0 down.rmsitexzweb.cc
 0.0.0.0 down.sqlnetcat.com
 0.0.0.0 down.t0kanpoaket.biz
@@ -224771,7 +224775,6 @@
 0.0.0.0 emotionduvin.be
 0.0.0.0 emotionjohn.com
 0.0.0.0 emotionoftime.com
-0.0.0.0 emoto.mk
 0.0.0.0 emotrash.net
 0.0.0.0 emp-game.com
 0.0.0.0 empackaged.sa.com
@@ -246245,7 +246248,6 @@
 0.0.0.0 file.sharedd-project-document.workers.dev
 0.0.0.0 file.srfreightbd.com
 0.0.0.0 file.timanar.ru
-0.0.0.0 file.uhsea.com
 0.0.0.0 file.ulitron.ru
 0.0.0.0 file.zeahezea.sa.com
 0.0.0.0 file.ziyu.net
@@ -246449,7 +246451,6 @@
 0.0.0.0 filestation.nocoshop.ru
 0.0.0.0 filestation.uploadbox.world
 0.0.0.0 filestorage-v3.cloud
-0.0.0.0 filestoragenterprise.com
 0.0.0.0 filestore.gq
 0.0.0.0 filestrue.com
 0.0.0.0 filesupsend.com
@@ -260748,7 +260749,6 @@
 0.0.0.0 gestordepartes.com
 0.0.0.0 gestoriacampalans.com
 0.0.0.0 gestoriaenparaguay.com.py
-0.0.0.0 gestroom.it
 0.0.0.0 gests.virosat.ru
 0.0.0.0 gesundheit-zu-hause.com
 0.0.0.0 gesx.top
@@ -288927,7 +288927,6 @@
 0.0.0.0 htcsupport.webhop.me
 0.0.0.0 htd.com.np
 0.0.0.0 htd5.vip
-0.0.0.0 htdentshop.com
 0.0.0.0 htdf-id.xyz
 0.0.0.0 htdjhdetjethbsdhrhgaehrehsge-h288.vercel.app
 0.0.0.0 htdocs-bn2.pages.dev
@@ -317038,7 +317037,6 @@
 0.0.0.0 julyneeds.com
 0.0.0.0 jum7590-o.weebly.com
 0.0.0.0 jumabijuterias.com.br
-0.0.0.0 jumalputty.com
 0.0.0.0 jumangserspk.com
 0.0.0.0 jumanji222.xyz
 0.0.0.0 jumba.virosat.ru
@@ -376519,8 +376517,6 @@
 0.0.0.0 mparivahan-nextgen.org
 0.0.0.0 mparivahan-nx1gen.org
 0.0.0.0 mparivahan-nxtgen.org
-0.0.0.0 mparivahangovt.org
-0.0.0.0 mparivahannextgen-m.org
 0.0.0.0 mparivahannextgenm.org
 0.0.0.0 mparivahannxtgen-m.org
 0.0.0.0 mparivahannxtgen-mm.net
@@ -390938,7 +390934,6 @@
 0.0.0.0 nextgenerationoceans.org
 0.0.0.0 nextgenerators.club
 0.0.0.0 nextgenexp.com
-0.0.0.0 nextgenmparivahan.qpon
 0.0.0.0 nextgenstats.com
 0.0.0.0 nextgenstocks-ai.com
 0.0.0.0 nextgenstudio.com.mx
@@ -394470,6 +394465,7 @@
 0.0.0.0 northernriverspestcontrol.com.au
 0.0.0.0 northernsafety-dot-exceldownloads.uk.r.appspot.com
 0.0.0.0 northernshieldai.digital
+0.0.0.0 northernvirginiaeyeassociates.com
 0.0.0.0 northfacepolska.pl
 0.0.0.0 northfacewyprzedaz.org
 0.0.0.0 northga.rocks
@@ -446707,6 +446703,7 @@
 0.0.0.0 rasctronline.pro
 0.0.0.0 rase.dedspac.ru
 0.0.0.0 rase1089.odns.fr
+0.0.0.0 rasedy.com
 0.0.0.0 rasejubasu-5122.vercel.app
 0.0.0.0 raselovels.live
 0.0.0.0 raseluhd.wpenginepowered.com
@@ -447426,6 +447423,7 @@
 0.0.0.0 rbx255k.blogspot.tw
 0.0.0.0 rbx4fre.netlify.app
 0.0.0.0 rbx4yoouu.netlify.app
+0.0.0.0 rbxaim.cc
 0.0.0.0 rbxcdn.vercel.app
 0.0.0.0 rbxdedw.vercel.app
 0.0.0.0 rbxew.blogspot.com
@@ -470805,6 +470803,7 @@
 0.0.0.0 shredform.com
 0.0.0.0 shredova.ru
 0.0.0.0 shreenath1696.github.io
+0.0.0.0 shreesaiseva.org
 0.0.0.0 shreeyadhawal.com
 0.0.0.0 shreeyash1204.github.io
 0.0.0.0 shrek.6.cn
@@ -472891,7 +472890,6 @@
 0.0.0.0 smt.kojj.shop
 0.0.0.0 smt.sdlmd.bid
 0.0.0.0 smt.wtryr.bid
-0.0.0.0 smthemebazar.com
 0.0.0.0 smtisoki.shop
 0.0.0.0 smtisokip.shop
 0.0.0.0 smtp-in.mdcomp.com.au
@@ -476916,7 +476914,6 @@
 0.0.0.0 static.ifa.empflixlive.com
 0.0.0.0 static.ifa.slutloadlive.com
 0.0.0.0 static.ifa.yobtcams.com
-0.0.0.0 static.ilclock.com
 0.0.0.0 static.innovid.com
 0.0.0.0 static.intentarget.com
 0.0.0.0 static.inviziads.com
@@ -476987,6 +476984,7 @@
 0.0.0.0 static.target2sell.com
 0.0.0.0 static.tebrand.asia
 0.0.0.0 static.tebrand.vn
+0.0.0.0 static.topxgun.com
 0.0.0.0 static.track.omguk.com
 0.0.0.0 static.trackedweb.net
 0.0.0.0 static.tracking202.com
@@ -479994,7 +479992,6 @@
 0.0.0.0 swiftdryblowdryers.org
 0.0.0.0 swiftearn.click
 0.0.0.0 swiftfieldxc.vercel.app
-0.0.0.0 swiftfusion.tech
 0.0.0.0 swiftnodeaccessrefix.pages.dev
 0.0.0.0 swiftnoderessolves.pages.dev
 0.0.0.0 swiftonyx16.com
@@ -507568,6 +507565,7 @@
 0.0.0.0 www.custodostra-ai.com
 0.0.0.0 www.custodostra-jp.com
 0.0.0.0 www.custodostraai.com
+0.0.0.0 www.customerlop.top
 0.0.0.0 www.customersupporthelp.com
 0.0.0.0 www.custovalori.org
 0.0.0.0 www.custuimmut.casa
@@ -530718,7 +530716,6 @@
 0.0.0.0 yeicotjj.github.io
 0.0.0.0 yejur.e3wr4s.pics
 0.0.0.0 yekhazdcxk.duckdns.org
-0.0.0.0 yektamehr.com
 0.0.0.0 yelahaye.surf
 0.0.0.0 yeld.ulitron.ru
 0.0.0.0 yell.ulitron.ru
