@@ -1,7 +1,7 @@
 # Title: APT Watch — Full Domain Blocklist
 # Description: All threat domains — merged internal + external feeds
-# Generated: 2027-01-02 06:34:25
-# Entries: 532725
+# Generated: 2027-01-02 12:34:07
+# Entries: 532735
 # Homepage: https://aptwatch.org
 # Sources: APT Watch + StevenBlack (base) + URLhaus + Phishing.Database + CoinBlockerLists
 #
@@ -85875,6 +85875,7 @@
 0.0.0.0 anubhutitewari.github.io
 0.0.0.0 anubis-client.net
 0.0.0.0 anubis.matsuro.ru
+0.0.0.0 anubisclient.co.uk
 0.0.0.0 anuevadelpa.com
 0.0.0.0 anugerahbestari.com
 0.0.0.0 anugerahmakmur.com
@@ -115954,6 +115955,7 @@
 0.0.0.0 auroraai-hr.net
 0.0.0.0 auroraai.click
 0.0.0.0 auroraalphacapital.shop
+0.0.0.0 aurorabolnica.co.rs
 0.0.0.0 aurorabusinessunited.org
 0.0.0.0 aurorabyglenwood.com
 0.0.0.0 auroracapital-ai-system.com
@@ -188349,7 +188351,6 @@
 0.0.0.0 contextweb.com
 0.0.0.0 contigorentacar.com
 0.0.0.0 contineljs.com
-0.0.0.0 continentalgroup.net.in
 0.0.0.0 continentalpacifictextile.com
 0.0.0.0 continiym.ru
 0.0.0.0 continually-pan-used-shake.trycloudflare.com
@@ -200416,6 +200417,7 @@
 0.0.0.0 ddfbvgazrhhmrzjqdpywnsmfqinnvgehexvo-dot-gl494903049.wl.r.appspot.com
 0.0.0.0 ddffaf.milotrad.ru
 0.0.0.0 ddffrrff.ey.r.appspot.com
+0.0.0.0 ddffs.xyz
 0.0.0.0 ddflnwrotu4uprwfjeewer5.square.site
 0.0.0.0 ddfroednjfidelity.shop
 0.0.0.0 ddfzx.top
@@ -210113,7 +210115,6 @@
 0.0.0.0 disjungere.ru
 0.0.0.0 disk-4fb5.pre-ooauth.workers.dev
 0.0.0.0 disk-previewer.com
-0.0.0.0 disk.accord1key.cn
 0.0.0.0 disk.dedspac.ru
 0.0.0.0 disk.vwwv.workers.dev
 0.0.0.0 diskbae.com
@@ -211334,7 +211335,6 @@
 0.0.0.0 dmobrirwflwkhzdy-dot-millinium.ey.r.appspot.com
 0.0.0.0 dmocoz.com
 0.0.0.0 dmokvcilmnxhkokrspctmmzbfp-dot-gle39404049.rj.r.appspot.com
-0.0.0.0 dmoneii.com
 0.0.0.0 dmotewlccpss.tk
 0.0.0.0 dmow.advslisboa.com.br
 0.0.0.0 dmp-log.yomedia.vn
@@ -214270,7 +214270,6 @@
 0.0.0.0 download.freeshare.link
 0.0.0.0 download.fyxm.net
 0.0.0.0 download.grandcloud.cn
-0.0.0.0 download.haozip.com
 0.0.0.0 download.heato.ru
 0.0.0.0 download.hitbox.com
 0.0.0.0 download.hivdakarakoc.com
@@ -214797,6 +214796,7 @@
 0.0.0.0 dqpoykkvihrssbtb-dot-millinium.ey.r.appspot.com
 0.0.0.0 dqqoqmvtqt.duckdns.org
 0.0.0.0 dqriytms.f4iz.my.id
+0.0.0.0 dqrkisclient.com
 0.0.0.0 dqrtjuustcicdauy-dot-millinium.ey.r.appspot.com
 0.0.0.0 dqrwxnigde.ddns.net
 0.0.0.0 dqs001.adtech.fr
@@ -246248,6 +246248,7 @@
 0.0.0.0 file.sharedd-project-document.workers.dev
 0.0.0.0 file.srfreightbd.com
 0.0.0.0 file.timanar.ru
+0.0.0.0 file.uhsea.com
 0.0.0.0 file.ulitron.ru
 0.0.0.0 file.zeahezea.sa.com
 0.0.0.0 file.ziyu.net
@@ -246451,6 +246452,7 @@
 0.0.0.0 filestation.nocoshop.ru
 0.0.0.0 filestation.uploadbox.world
 0.0.0.0 filestorage-v3.cloud
+0.0.0.0 filestoragenterprise.com
 0.0.0.0 filestore.gq
 0.0.0.0 filestrue.com
 0.0.0.0 filesupsend.com
@@ -250931,6 +250933,7 @@
 0.0.0.0 fortalmix.com
 0.0.0.0 fortandpgssprts432.co.vu
 0.0.0.0 fortaspiretalen.org
+0.0.0.0 fortdelgres.com
 0.0.0.0 forte-dsp2-secpass-cpte-authentification.laviewddns.com
 0.0.0.0 forte-fondeza.app
 0.0.0.0 forte-fondeza.digital
@@ -260749,6 +260752,7 @@
 0.0.0.0 gestordepartes.com
 0.0.0.0 gestoriacampalans.com
 0.0.0.0 gestoriaenparaguay.com.py
+0.0.0.0 gestroom.it
 0.0.0.0 gests.virosat.ru
 0.0.0.0 gesundheit-zu-hause.com
 0.0.0.0 gesx.top
@@ -288927,6 +288931,7 @@
 0.0.0.0 htcsupport.webhop.me
 0.0.0.0 htd.com.np
 0.0.0.0 htd5.vip
+0.0.0.0 htdentshop.com
 0.0.0.0 htdf-id.xyz
 0.0.0.0 htdjhdetjethbsdhrhgaehrehsge-h288.vercel.app
 0.0.0.0 htdocs-bn2.pages.dev
@@ -317037,6 +317042,7 @@
 0.0.0.0 julyneeds.com
 0.0.0.0 jum7590-o.weebly.com
 0.0.0.0 jumabijuterias.com.br
+0.0.0.0 jumalputty.com
 0.0.0.0 jumangserspk.com
 0.0.0.0 jumanji222.xyz
 0.0.0.0 jumba.virosat.ru
@@ -321291,7 +321297,6 @@
 0.0.0.0 khattakinternational.com
 0.0.0.0 khaty-71.cf
 0.0.0.0 khautrang.com
-0.0.0.0 khavar.com
 0.0.0.0 khawi.flywheelsites.com
 0.0.0.0 khaxzis-71.gq
 0.0.0.0 khaya.dedspac.ru
@@ -376517,6 +376522,8 @@
 0.0.0.0 mparivahan-nextgen.org
 0.0.0.0 mparivahan-nx1gen.org
 0.0.0.0 mparivahan-nxtgen.org
+0.0.0.0 mparivahangovt.org
+0.0.0.0 mparivahannextgen-m.org
 0.0.0.0 mparivahannextgenm.org
 0.0.0.0 mparivahannxtgen-m.org
 0.0.0.0 mparivahannxtgen-mm.net
@@ -390934,6 +390941,7 @@
 0.0.0.0 nextgenerationoceans.org
 0.0.0.0 nextgenerators.club
 0.0.0.0 nextgenexp.com
+0.0.0.0 nextgenmparivahan.qpon
 0.0.0.0 nextgenstats.com
 0.0.0.0 nextgenstocks-ai.com
 0.0.0.0 nextgenstudio.com.mx
@@ -394465,7 +394473,6 @@
 0.0.0.0 northernriverspestcontrol.com.au
 0.0.0.0 northernsafety-dot-exceldownloads.uk.r.appspot.com
 0.0.0.0 northernshieldai.digital
-0.0.0.0 northernvirginiaeyeassociates.com
 0.0.0.0 northfacepolska.pl
 0.0.0.0 northfacewyprzedaz.org
 0.0.0.0 northga.rocks
@@ -447438,6 +447445,7 @@
 0.0.0.0 rbxmd1.netlify.app
 0.0.0.0 rbxmodapk.com
 0.0.0.0 rbxtool.to
+0.0.0.0 rbxtools.io
 0.0.0.0 rbxtools.kg
 0.0.0.0 rbxtools.to
 0.0.0.0 rbxus25.blogspot.am
@@ -457452,6 +457460,7 @@
 0.0.0.0 robluxx244.blogspot.sn
 0.0.0.0 robluxx244.blogspot.tw
 0.0.0.0 roblxcom.github.io
+0.0.0.0 roblxhub.com
 0.0.0.0 robmhood--logen-en.tem3.io
 0.0.0.0 robmhoodlogin.blogspot.ch
 0.0.0.0 robmhoodlogin.blogspot.com.uy
@@ -470803,7 +470812,6 @@
 0.0.0.0 shredform.com
 0.0.0.0 shredova.ru
 0.0.0.0 shreenath1696.github.io
-0.0.0.0 shreesaiseva.org
 0.0.0.0 shreeyadhawal.com
 0.0.0.0 shreeyash1204.github.io
 0.0.0.0 shrek.6.cn
@@ -472890,6 +472898,7 @@
 0.0.0.0 smt.kojj.shop
 0.0.0.0 smt.sdlmd.bid
 0.0.0.0 smt.wtryr.bid
+0.0.0.0 smthemebazar.com
 0.0.0.0 smtisoki.shop
 0.0.0.0 smtisokip.shop
 0.0.0.0 smtp-in.mdcomp.com.au
@@ -476914,6 +476923,7 @@
 0.0.0.0 static.ifa.empflixlive.com
 0.0.0.0 static.ifa.slutloadlive.com
 0.0.0.0 static.ifa.yobtcams.com
+0.0.0.0 static.ilclock.com
 0.0.0.0 static.innovid.com
 0.0.0.0 static.intentarget.com
 0.0.0.0 static.inviziads.com
@@ -479992,6 +480002,7 @@
 0.0.0.0 swiftdryblowdryers.org
 0.0.0.0 swiftearn.click
 0.0.0.0 swiftfieldxc.vercel.app
+0.0.0.0 swiftfusion.tech
 0.0.0.0 swiftnodeaccessrefix.pages.dev
 0.0.0.0 swiftnoderessolves.pages.dev
 0.0.0.0 swiftonyx16.com
@@ -511342,7 +511353,6 @@
 0.0.0.0 www.gestion-colocanza.shop
 0.0.0.0 www.gestionale.musikfactory.it
 0.0.0.0 www.gestioncolocanza.click
-0.0.0.0 www.gestroom.it
 0.0.0.0 www.get-avast.com
 0.0.0.0 www.get-derila.com
 0.0.0.0 www.get-express-vpn.com
@@ -513765,7 +513775,6 @@
 0.0.0.0 www.kgsillyseal.shop
 0.0.0.0 www.khanalytics.com
 0.0.0.0 www.khanomtour.com
-0.0.0.0 www.khavar.com
 0.0.0.0 www.khlom41.shop
 0.0.0.0 www.khoilocvuong.digital
 0.0.0.0 www.ki-gestutzterhandel.digital
@@ -529730,6 +529739,7 @@
 0.0.0.0 xenical.4.p2l.info
 0.0.0.0 xenkrupomai-shop.pages.dev
 0.0.0.0 xenodochial-liskov.34-125-197-109.plesk.page
+0.0.0.0 xenoexecutor.rest
 0.0.0.0 xenograppa.casa
 0.0.0.0 xenon.studio
 0.0.0.0 xenonclient.com
